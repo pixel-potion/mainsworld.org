@@ -317,4 +317,9 @@ you like from the moment's edit screen, which instantly kills every copy of the
 link. The details live in
 **[the worlds & privacy](/how-it-works/the-worlds)**.
 
+When you paste either kind of link into a chat app, it shows a preview: the
+moment's caption, its first photo, and the day and city it happened in. It never
+names who posted it. A revoked or expired special link, or a LAND or DEEP moment
+shared without one, shows only a plain Main's World card.
+
 Next: **[Vibes](/how-it-works/vibes)** — when moments become a gathering.
