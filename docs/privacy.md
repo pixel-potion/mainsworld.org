@@ -93,14 +93,13 @@ reacting, and other actions require the applicable account and authorization.
 
 Special links may last 1 hour, 1 day, 7 days, or 30 days (7 days by default),
 and a Vibe link cannot last beyond 24 hours after the event ends. Links can be
-revoked, expire, or be invalidated when the underlying content is deleted. Deleting a moment
-deletes its photos and videos from our storage, and removing a photo from a
-moment deletes that photo, so links to them stop working. Do
-not share a special link publicly if its content is sensitive. When a SKY
-moment's link or a valid special link is pasted into a messaging app, that app
-fetches a preview showing the moment's caption, first photo, day and city, and
-may keep its own copy of that preview after the link is revoked or the moment is
-deleted.
+revoked, expire, or be invalidated when the underlying content is deleted.
+Deleting a moment deletes its photos and videos from our storage, and removing a
+photo from a moment deletes that photo, so links to them stop working. Do not
+share a special link publicly if its content is sensitive. When a SKY moment's
+link or a valid special link is pasted into a messaging app, that app fetches a
+preview showing the moment's caption, first photo, day and city, and may keep
+its own copy of that preview after the link is revoked or the moment is deleted.
 
 ## 4. AI-assisted safety and privacy warnings
 
