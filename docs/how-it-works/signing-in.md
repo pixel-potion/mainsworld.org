@@ -31,7 +31,8 @@ your phone, the computer asks your phone to vouch for it.
 
 Here's how it goes:
 
-1. Open [mains.world](https://mains.world) in your browser and choose **LOG IN**.
+1. Open [mains.world](https://mains.world) in your browser, choose **EXPLORE THE MAP**,
+   then **LOG IN**.
    A card appears with a **square code** (a QR code) and a short **four-character
    code** underneath it.
 2. Scan the square with World Money on your phone.

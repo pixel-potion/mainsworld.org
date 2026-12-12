@@ -136,10 +136,13 @@ thing.
 
 ## Browse what's happening
 
-The VIBES list works like a small agenda. It keeps nearby gatherings together
-before the global list. Inside each group, it separates gatherings that are live
-now from ones happening today and ones coming later. Planned vibes stay in start
-time order, so an RSVP does not make the list jump around.
+When your location is available, choose **NEARBY** for gatherings around
+you or **ALL** to include gatherings farther away. Without a location, you
+get one agenda. You can still browse live and planned vibes.
+
+The agenda separates live vibes from those starting later today or on
+another day. Planned vibes stay in start time order, so an RSVP does
+not make the list jump around.
 
 A planned vibe shows its start time and world before you open it, plus its
 distance from you when location is available.

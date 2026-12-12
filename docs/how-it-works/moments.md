@@ -28,8 +28,8 @@ That's why Main's World is a map you can travel through. The rewind button at
 the bottom of the screen unfolds a **tape deck** — playback controls for the
 map itself. Drag the dial (or press anywhere on its timeline) to scrub back
 through time, skip from moment to moment, or jump straight back to the very
-first one; eject and you're back at now, still looking at the same place and
-zoom. Use the location button when you want to return to where you are.
+first one. Choose **NOW** to return to the present at the same place and zoom.
+Use the location button when you want to return to where you are.
 The app calls all of this **time travel**, marked ◀◀: revisit what happened
 somewhere earlier — your own story,
 and the shared story of a place.
@@ -130,23 +130,21 @@ those changes, so an accidental close does not quietly lose your work.
 
 ## Finding a moment
 
-The bar at the bottom of the app holds three things: **moments**, the camera
-button, and **vibes**. Tapping moments slides up a list of everything you're
-allowed to see, newest first, across all three privacy worlds and any visible
-external-app sources.
+Choose **MOMENTS** at the bottom of the map to browse the moments you can
+see, newest first. The list respects your world filters and includes visible
+moments from connected apps.
 
 Reading a moment from the ordinary feed keeps the map where you left it.
 Choose **Locate** when you want to travel to its place, time, and world.
 
-**Search** sits at the top of that list. Type a word and the list keeps only
-the moments whose label contains it. You are only ever searching what you could
-already see.
+With location on, choose **NEARBY** for moments around you or **ALL** for
+everything you can see, including nearby moments. If there’s nothing nearby,
+the list opens on **ALL**. Without a location, you get one list.
 
-The list also **groups itself**. Whatever is around you rises to the top under
-a NEARBY heading, and everything else sits below it under GLOBAL. Folding the
-nearby group away is the quick route down to the rest of the world. Nothing is
-hidden by this — it is an ordering, not a filter — and when everything happens
-to be in one group or the other, there are no headings at all.
+Tap a stack on the map to see just its moments. Choose **Full feed** to
+leave the stack, or close the drawer to see the map. If you switch to
+**VIBES** and come back, the full feed remembers where you were as long
+as your filters stay the same.
 
 If moments fail to load, the list shows a retry action. An empty
 list means the load succeeded and there are no moments matching the current
