@@ -94,6 +94,18 @@ distance. That idea still needs its own audience, moderation, lifecycle, and
 map design. It is not part of today's connected-app SPACE and would not silently
 replace SKY, LAND, or DEEP as the privacy model.
 
+## Exploring the map through Moments
+
+**Planned.** A photo on the welcome globe will take you to the place where
+someone captured that public Moment. If its pin has faded, the map will open
+at the time of the photo. You’ll also be able to explore the map directly
+without starting a demo.
+
+A filmstrip will show the Moments you can open in the area on your screen,
+in date order. Choose a frame to see the map at that time, or move the map
+to explore another place. **Now** will bring you back to the present and
+keep that place in view.
+
 ## Crews
 
 Basic **[crews](/how-it-works/crews)** are live: create one, invite people, join,
