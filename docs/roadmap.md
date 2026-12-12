@@ -22,6 +22,11 @@ days, with the same audience rules; their moments stay inside the gathering.
 
 What's still ahead:
 
+- **REWIND highlights (in development).** After a vibe ends, you’ll be able
+  to choose whether to send a video you published in its story, including its
+  audio, to OpenAI. It will pick a short excerpt. People who can already see
+  the recap will be able to play those excerpts in order. You’ll be able to
+  remove your highlight and keep the original video in the full story.
 - **Invite beyond your Mains.** Hold a spot for someone who hasn't joined Main's
   World yet.
 
