@@ -1,14 +1,25 @@
 ---
 sidebar_position: 0
 title: Getting started
-description: Explore the public map as a guest, try the demo, or sign in with World Money.
+description: Explore the public map as a guest, choose a city, or sign in with World Money.
 ---
 
 # Getting started
 
 Open [mains.world](https://mains.world) in a browser and choose **EXPLORE
-THE MAP** to browse public moments and vibes. Choose **PLAY DEMO** for a
-guided tour. You can try either without an account.
+THE MAP** to browse public moments and vibes without signing in.
+
+To start in a particular city, drag the globe or turn it with the arrow keys.
+Choose a pin to open an illustrated postcard. Use the arrows to browse cities,
+then choose **SHOW ON MAP**. The map opens at that city even if you haven't
+shared your location. The illustration is a preview of the place. What you
+see on the map depends on what people have shared there.
+
+## If someone sends you a demo tape
+
+Open the link and press **PLAY THE MOVIE**. Moving the map pauses the movie.
+You can explore at your own pace, resume playback or eject the tape. Changes
+you make in a demo stay in that session.
 
 ## When you want to sign in
 
