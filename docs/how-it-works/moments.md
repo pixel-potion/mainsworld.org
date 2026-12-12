@@ -24,15 +24,18 @@ pair of coordinates. If nothing can name the spot — far out at sea, or somewhe
 genuinely remote — the moment simply has no name attached, and is counted as an
 unknown location rather than guessed at.
 
-That's why Main's World is a map you can travel through. The rewind button at
-the bottom of the screen unfolds a **tape deck** — playback controls for the
-map itself. Drag the dial (or press anywhere on its timeline) to scrub back
-through time, skip from moment to moment, or jump straight back to the very
-first one; eject and you're back at now, still looking at the same place and
-zoom. Use the location button when you want to return to where you are.
-The app calls all of this **time travel**, marked ◀◀: revisit what happened
-somewhere earlier — your own story,
-and the shared story of a place.
+## Time travel
+
+To see what happened in a place, move the map there and tap the filmstrip
+button near the bottom right. The frames run from oldest to newest and
+change as you move the map.
+
+Drag across the filmstrip or use the arrows to move through time. The date
+above the frames tells you when the selected moment happened. Tap a frame
+to see the map at that time. Tap the selected moment again to open it.
+
+Choose **NOW** to return to the present at the same place and zoom. The
+location button takes you back to where you are.
 
 ## What the shared totals show
 
@@ -73,7 +76,7 @@ feels like flipping through a box of photos, not scrolling a feed.
 When you tap a moment's pin, a small card opens at the bottom of the map. Swipe
 that card sideways to move to the moment just before or after it in time, among
 the moments that were on the map when you opened it. The map moves with you and
-the time dial follows. At the first or the last moment, the card springs back
+the date follows. At the first or the last moment, the card springs back
 instead of wrapping around.
 
 On a computer, an open moment card also has arrow buttons, and the left and
@@ -94,7 +97,7 @@ next photo and the left side for the one before. After the last photo, a tap
 moves on to the next moment in time.
 
 Swipe sideways to go straight to the moment just before or after it, the same
-way the small card does; the map and the time dial follow. A moment you opened
+way the small card does. The map and date follow. A moment you opened
 from a stack moves through that stack, and one you opened from the Moments list
 moves through that list and leaves the map where it was. Swipe down to close the
 moment.
@@ -130,23 +133,21 @@ those changes, so an accidental close does not quietly lose your work.
 
 ## Finding a moment
 
-The bar at the bottom of the app holds three things: **moments**, the camera
-button, and **vibes**. Tapping moments slides up a list of everything you're
-allowed to see, newest first, across all three privacy worlds and any visible
-external-app sources.
+Choose **MOMENTS** at the bottom of the map to browse the moments you can
+see, newest first. The list respects your world filters and includes visible
+moments from connected apps.
 
 Reading a moment from the ordinary feed keeps the map where you left it.
 Choose **Locate** when you want to travel to its place, time, and world.
 
-**Search** sits at the top of that list. Type a word and the list keeps only
-the moments whose label contains it. You are only ever searching what you could
-already see.
+With location on, choose **NEARBY** for moments around you or **ALL** for
+everything you can see, including nearby moments. If there’s nothing nearby,
+the list opens on **ALL**. Without a location, you get one list.
 
-The list also **groups itself**. Whatever is around you rises to the top under
-a NEARBY heading, and everything else sits below it under GLOBAL. Folding the
-nearby group away is the quick route down to the rest of the world. Nothing is
-hidden by this — it is an ordering, not a filter — and when everything happens
-to be in one group or the other, there are no headings at all.
+Tap a stack on the map to see just its moments. Choose **Full feed** to
+leave the stack, or close the drawer to see the map. If you switch to
+**VIBES** and come back, the full feed remembers where you were as long
+as your filters stay the same.
 
 If moments fail to load, the list shows a retry action. An empty
 list means the load succeeded and there are no moments matching the current
@@ -223,9 +224,8 @@ happened.
 
 You don't have to go looking for it. When you post a throwback, the map
 **rewinds itself** to the photo's date and flies to its spot, so the new moment
-is right there in front of you. The rewind button turns red while you're away
-from now, and the clock in the corner of the map shows the date you're looking
-at; tap the rewind button to eject back to now. If the photo is older than the
+is right there in front of you. The clock in the corner shows the date you're viewing.
+Choose **NOW** to return to the present. If the photo is older than the
 map's window, the app says so before you post, so nothing comes as a surprise.
 And if the post doesn't go through and you dismiss the error, the map comes
 back to now on its own.

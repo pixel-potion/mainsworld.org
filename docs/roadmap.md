@@ -35,10 +35,9 @@ LAND, or DEEP.
 
 ### Discovering apps in SPACE
 
-**In development.** The proposed **Discover apps in SPACE** button opens a
-searchable directory from the map drawer. Guests can explore it before
-connecting an account. The SPACE visibility filter stays separate, so you can
-browse apps without changing what appears on your map.
+Open the map filters and choose **Discover apps in SPACE** to search the
+directory. Guests can browse before connecting an account. Browsing leaves
+your map filters unchanged.
 
 Each listing tells you where it stands. **Available** means you can use the
 feature today. **Planned** means it is on the roadmap. **Wishlist** marks an
@@ -50,8 +49,8 @@ see them together. The photo stays on your device until you close the preview.
 This does not link a Photos account. No preview publishes a moment, spends
 energy, or changes your settings.
 
-The six-track lightshow gets its own **Play lightshow** button. You choose
-when the music starts.
+Tap the music note to start the six-track lightshow. You can keep browsing
+apps while the music plays.
 
 ### Connected apps today
 
