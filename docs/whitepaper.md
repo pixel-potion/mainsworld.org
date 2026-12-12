@@ -151,13 +151,10 @@ The map has independent SKY, LAND, and DEEP privacy-world filters, so you can
 show any combination of worlds you are allowed to see. Each moment keeps its
 world's color, and the filters never change who can open a moment.
 
-SPACE is the confirmed fourth client-facing world, but not a fourth privacy
-world. It gathers authorized content supplied by external apps and layers that
-content onto the same Earth map. A connected-app moment still belongs to SKY,
-LAND, or THE DEEP; SPACE can organize whether it appears in the current view,
-never who is allowed to open it. The existing Space experience is where apps are
-discovered and managed. Its new fourth-world map navigation and visibility
-controls are being redesigned and are not live today.
+SPACE gathers content from apps you authorize. An imported moment appears on
+the same Earth map as a moment you create yourself. SKY, LAND, or THE DEEP
+determines who can open it. The SPACE filter controls whether you see imported
+moments in your current view. You can explore and manage apps in SPACE.
 
 ### Moments
 
@@ -281,8 +278,8 @@ for Orb-verified wallets; and vibes — including vibes planned ahead, with a
 start, an end, and a place.
 
 **Coming:** invites for people who have not joined Main's World yet; richer Vibe
-themes; crew shared ownership, wallets, and member-approved splits; a simpler
-fourth-world presentation for SPACE; more app connections; and a possible
+themes; crew shared ownership, wallets, and member-approved splits; a searchable
+[SPACE directory with sample previews](/roadmap); more app connections; and a possible
 future expansion of SPACE for placeless virtual gatherings, where distance
 becomes social rather than physical. That gathering model is not live and still
 needs its own audience and moderation rules.

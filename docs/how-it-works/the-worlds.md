@@ -45,10 +45,8 @@ its SKY, LAND, or DEEP privacy world. Moving between Space and the map does not
 connect or disconnect an app, change a moment's privacy world, or delete
 anything already published.
 
-The first fixed four-world rail, nested visibility tree, and fixed
-**SPACE/EARTH switcher** were rolled back on August 29, 2026 after live mobile
-review. A smaller filter drawer now replaces that interface on mobile and
-desktop. The product decision above remains unchanged.
+The [roadmap](/roadmap) covers the planned app
+directory, sample previews, and a separate way to start the lightshow.
 
 ### Map filter drawer
 

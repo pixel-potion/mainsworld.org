@@ -33,9 +33,27 @@ external apps, not a new privacy setting. SPACE remains the place to review and
 manage apps, and authorized app moments can appear on the Earth map under SKY,
 LAND, or DEEP.
 
-The first fixed four-world rail, SPACE/EARTH switcher, and nested visibility
-tree were rolled back on August 29, 2026 after live mobile review. The smaller
-filter drawer replaces that interface on mobile and desktop.
+### Discovering apps in SPACE
+
+**In development.** The proposed **Discover apps in SPACE** button opens a
+searchable directory from the map drawer. Guests can explore it before
+connecting an account. The SPACE visibility filter stays separate, so you can
+browse apps without changing what appears on your map.
+
+Each listing tells you where it stands. **Available** means you can use the
+feature today. **Planned** means it is on the roadmap. **Wishlist** marks an
+idea under consideration. A link to an app opens its listing.
+
+Try a sample RunPal route or change the radius of a sample Safety Alerts area.
+In the photo concept, add one picture from your device to the sample run to
+see them together. The photo stays on your device until you close the preview.
+This does not link a Photos account. No preview publishes a moment, spends
+energy, or changes your settings.
+
+The six-track lightshow gets its own **Play lightshow** button. You choose
+when the music starts.
+
+### Connected apps today
 
 **RunPal, a running app, is the first — and it is live.** Once connected, a
 finished run arrives as a moment with its route drawn on the map, so something

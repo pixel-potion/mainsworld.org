@@ -1,7 +1,7 @@
 ---
 sidebar_position: 0
 title: Getting started
-description: Explore the public map as a guest, choose a city, or sign in with World Money.
+description: Explore the public map as a guest, choose a photo, or sign in with World Money.
 ---
 
 # Getting started
@@ -9,11 +9,13 @@ description: Explore the public map as a guest, choose a city, or sign in with W
 Open [mains.world](https://mains.world) in a browser and choose **EXPLORE
 THE MAP** to browse public moments and vibes without signing in.
 
-To start in a particular city, drag the globe or turn it with the arrow keys.
-Choose a pin to open an illustrated postcard. Use the arrows to browse cities,
-then choose **SHOW ON MAP**. The map opens at that city even if you haven't
-shared your location. The illustration is a preview of the place. What you
-see on the map depends on what people have shared there.
+Each photo on the globe is a public moment someone shared. Drag the globe
+or use the arrow keys to turn it. Choose a photo to fly to the spot where it
+was taken. If the pin has faded, the map goes back to the date of the photo.
+
+The **filmstrip** shows moments from the area in view.
+Choose another frame to see that place at a different time. Choose **NOW**
+to return to the present without moving the map.
 
 ## If someone sends you a demo tape
 
