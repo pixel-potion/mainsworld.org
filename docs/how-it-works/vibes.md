@@ -188,6 +188,17 @@ as read-only guests, so they can see the same vibe context an authorized viewer
 can see: live or sealed moments, media, map and time details, comments, and
 the overall reaction totals.
 
+To share in person, open **Get Mains In** and **Share the Vibe**. Choose
+**Browser invite + QR**, pick how long the link should last, then tap
+**Create link**. Let someone scan the code on your screen or send them the
+link. Both open the same invitation. The separate **Join in World App** code
+takes someone straight to the Mini App.
+
+Anyone who gets a copy of the browser code can use it while the link is
+valid. Share it only with people you want to invite. Closing the window hides
+the code on your phone. A host can revoke the links to stop other copies
+from working.
+
 Guests can watch, but every write — including posting, commenting, or reacting
 — needs a World App sign-in. The sign-in handoff keeps the same vibe and moment
 context, but it never posts the action someone had started. If the visitor was
