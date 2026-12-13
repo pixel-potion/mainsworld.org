@@ -24,6 +24,16 @@ pair of coordinates. If nothing can name the spot — far out at sea, or somewhe
 genuinely remote — the moment simply has no name attached, and is counted as an
 unknown location rather than guessed at.
 
+## Recording a video
+
+Open the camera, allow camera and microphone access, then select **Video**.
+Tap the shutter to start recording and tap again to stop. Choose your lens
+before you start. A recording stops automatically at two minutes.
+
+If the microphone is unavailable or disconnects during a take, check the
+app's microphone permission and record again. Play the clip with sound
+before posting if the audio matters to you.
+
 ## Time travel
 
 To see what happened in a place, move the map there and tap the filmstrip

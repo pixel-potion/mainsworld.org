@@ -42,22 +42,23 @@ None of that changes the rules of a gathering itself:
 
 ## Moments feed the vibe
 
-When you're at a vibe, the moments you record become part of its story, and they
-take on the vibe's world (SKY, LAND, or DEEP). A vibe is the shared thread; the
-moments are the beads on it.
+Open a live vibe and tap **Feed it** to add a moment. The camera opens
+for that gathering. When you post or cancel, you return to the same room.
+A video can keep uploading while you browse the story. If the upload fails,
+use **Try again** while the app is still open.
 
-They stay **inside** the vibe, both while it is running and afterward. Everyone
-at the gathering
-sees them in its live story, and a valid Vibe invite lets its holder read that
-live story too. They don't go out onto the map, and an ordinary Moment link
-cannot open sealed contributions. Publishing a Moment later adds it to the
-vibe's story; it never creates a separate Moment pin on the map.
+Each moment takes on the vibe's world (SKY, LAND, or DEEP). Its story has
+its own list, separate from the Moments feed and the map. Open a clip and
+tap the vibe's name at the top to get back. If the host hasn't chosen a
+poster, recent photos and videos you can see help shape the live cover.
 
-When the Vibe ends, each sealed moment is visible only to its author in the
-close-out review. The author can publish it inside the vibe or bin it. Until then
-it
-is not part of the recap and cannot be opened through the Vibe's link; the link
-shows published moments only after the gathering has ended.
+While the vibe is live, members and anyone with a valid Vibe invite can see
+its sealed moments. A link to an individual moment cannot open a sealed
+contribution.
+
+When the vibe ends, only the author can see a sealed moment in the close-out
+review. The author can publish it inside the vibe or bin it. The recap and
+its links show only published moments.
 
 ## The heart and the vibe talk
 
