@@ -20,8 +20,8 @@ Main within ten minutes to go live. Tap **LEAVE VIBE** when you leave.
 The Vibe ends when the last person leaves, its end time arrives or about
 two hours pass without activity.
 
-The map footprint grows with attendance. The Vibe keeps its story after it
-ends.
+The map footprint grows with attendance. Afterward, you can revisit
+the published story.
 
 <a id="hosted-never-owned" />
 
@@ -41,13 +41,16 @@ Hosting gives those housekeeping powers and any host share described in
 
 Open a live Vibe and tap **ADD MOMENT**. The camera opens for that gathering.
 Post or cancel to return to the Vibe. A video can finish uploading while you browse
-the story. Use **Try again** if an upload fails.
+the story. If an upload fails, choose **Try again** while the app is open.
+When watching a clip, tap the Vibe name at the top to return to the story.
+If the host hasn't chosen a cover, the story can show recent photos and
+videos you have access to.
 
 Each Moment takes the Vibe's world. A Vibe Moment stays in the Vibe story and
 does not become a separate map pin or ordinary Moments-list entry.
 
-While the Vibe is live, sealed Moments are visible only to Vibe members and
-people with a valid Vibe invite link. A link to one Moment cannot open a sealed
+While the Vibe is live, unpublished Moments are visible only to Vibe members and
+people with a valid Vibe invite link. A link to one Moment cannot open an unpublished
 contribution.
 
 ## When it ends, choose what to publish
@@ -115,8 +118,8 @@ open your phone's maps app for directions. Calendar entries use the same place.
 
 Any Vibe member can create a **Vibe invite link**. It opens the Vibe in a
 browser for a signed-out, read-only visitor. The visitor can see the exact
-location, time, live or published Moments, media,
-comments, and aggregate reactions.
+location, time, live or published Moments, media, comments and reaction
+counts.
 
 Choose **INVITE MAINS**, **Share the Vibe**, then **Browser invite + QR**. Pick
 the expiry and create the link. A QR code and the web link use the same invite.

@@ -1,13 +1,13 @@
 ---
 sidebar_position: 2
 title: Moments
-description: A Moment is a caption, photo, or video recorded where and when you are.
+description: A Moment is a caption, photo, or video tied to a time and place.
 ---
 
 # Moments
 
-A **Moment** is a caption, photo, or video recorded where and when you are. It
-keeps a place and a time so you can return to it on the map.
+A **Moment** is a caption, photo, or video tied to a time and place.
+You can return to it on the map.
 
 ## Every moment has a place and a time
 
@@ -29,6 +29,8 @@ Read [The worlds & privacy](/how-it-works/the-worlds) for the full access rules.
 Allow camera and microphone access, choose your lens and select **Video**.
 Tap the shutter to start and again to stop. Recording stops automatically
 at two minutes. Play the clip back to check the sound before posting.
+If the microphone disconnects or the clip is silent, check microphone
+permissions and record again.
 
 ## Time travel
 
@@ -103,7 +105,7 @@ The week grid uses the local time where each Moment was recorded.
 
 ## How long a moment stays on the map
 
-A Moment stays on the current map for 60 days. Thumbs ups can extend that time
+A Moment stays on the current map for 60 days. Reactions can extend its stay
 to a maximum of 120 days. Leaving the current map does not delete the Moment.
 Time travel can still find it at its original place and time.
 
@@ -113,10 +115,10 @@ A **throwback** is a Moment posted from your photo gallery after the event. Its
 timestamp comes from when the photo was taken. The Moment is marked
 **THROWBACK**.
 
-If the file contains a date or place, Main's World uses it. If it has neither,
-you choose the date and place before posting. You can search for a place, use
-your current location, or move the map crosshair. A stored date or place is
-read-only. Open-water location data gets a warning before posting.
+Main's World uses the date and place stored in the photo and asks you for
+anything missing. To set a missing location, search for a place, use your
+current location or move the map crosshair. If the location points to open
+water, you can confirm it or pick another spot.
 
 Photo data can be edited, so it is not proof of when or where a photo was made.
 The map measures a throwback's stay from the capture time. If the date is
