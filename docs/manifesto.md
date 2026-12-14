@@ -6,15 +6,18 @@ description: Everyone is a Main. We want technology to help people see how they 
 
 # Manifesto
 
-Imagine two photos. In the first, two friends sit in a boat surrounded by dry grass.
-In the second, they're out on the water. Same place. Same friends.
+Two photos of a community garden, taken through the same gap in the fence.
 
-The water is what you notice first. Then you remember who kept calling,
-who got the boat ready and how many times you almost didn't go.
+In March, a row of wooden stakes and a spool of string. In July, tomato
+vines so thick you can barely see the stakes.
 
-**Everyone is a Main.** The friend beside you has a whole life of their own.
-So does the person who first introduced you, even if they're in neither photo.
-There are no background characters here.
+There's nobody in either picture. But you know who saved the seeds, who
+watered while you were away and who gave you your first taste of a tomato
+still warm from the sun.
+
+**Everyone is a Main.** The neighbor who taught you to grow tomatoes has
+a story of their own. So does the person who taught them. There are no
+background characters here.
 
 ## What we believe
 
