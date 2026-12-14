@@ -19,9 +19,10 @@ to return to the present without moving the map.
 
 ## If someone sends you a demo tape
 
-Open the link and press **PLAY THE MOVIE**. Moving the map pauses the movie.
-You can explore at your own pace, resume playback or eject the tape. Changes
-you make in a demo stay in that session.
+Open the link and press the play button beside **DEMO**. Moving the map
+pauses the movie. Press play again to resume, or open **DEMO** to choose
+another tape, copy a link or eject. Changes you make in a demo stay in
+that session.
 
 ## When you want to sign in
 
