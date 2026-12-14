@@ -24,6 +24,10 @@ Choose a world for the Moment:
 
 Read [The worlds & privacy](/how-it-works/the-worlds) for the full access rules.
 
+If you close a new Moment with unsaved changes, choose **Keep editing** to return to
+your draft or **Discard** to clear it. This protects your work while the
+app is open. Closing the app can still erase an unfinished Moment.
+
 ## Recording a video
 
 Allow camera and microphone access, choose your lens and select **Video**.

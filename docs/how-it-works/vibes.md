@@ -134,6 +134,13 @@ A signed-in visitor joins automatically when opening a valid invite before
 the Vibe ends. A guest who signs in from the invite joins then. An ended
 Vibe opens as a recap.
 
+If the invitation fails to load, choose **Try again**. If the invitation is
+unavailable, ask the host for a new link. You may still be able to see a
+public Vibe after its invite link stops working.
+
+If the app can't confirm that you joined, check the Vibe before trying
+again. Your name may already be on the guest list.
+
 An invite preview can show the Vibe name, cover, local start time, and place.
 Share it where that announcement is welcome. A public SKY Vibe uses a public
 link. Ended Vibes and revoked links return to a plain preview.
