@@ -2,47 +2,40 @@
 slug: /
 sidebar_position: 1
 title: Main's World
-description: The trusted, community-editable knowledge base for Main's World and for SHIP — a Secure Human Interaction Protocol.
+description: Explore places through the people who shared them. Learn how to find a Moment, join a Vibe and choose who can see what you share.
 ---
 
 # Main's World
 
-**Travel the map through time and space to find your people.**
+**Who was there with you the last time you stood here?**
 
-Welcome to the Main's World knowledge base: the open, community-editable source
-of truth for what Main's World is, how it works, and the idea it's built on —
-**SHIP, a Secure Human Interaction Protocol.**
-
-Main's World is a new kind of app. Not a social network, not a maps app, not an
-events app — the first of a new class, built around sharing places, time, and
-appreciation while keeping your personal details out of the app.
+Visit [mains.world](https://mains.world), choose **EXPLORE THE MAP** and find a place you know. Choose a
+frame on the filmstrip to see what people shared there at another time. You can
+explore the public map without an account.
 
 ## Start here
 
-- **[Getting started](/how-it-works/getting-started)** — Main's World runs inside
-  World App. How to get it and open the map for the first time.
-- **[What is SHIP?](/what-is-ship)** — the idea in plain language, and why it's a
-  category of its own.
-- **[Manifesto](/manifesto)** — what we believe and the world we're building.
-- **[How Main's World works](/how-it-works/the-worlds)** — the worlds, moments,
-  vibes, and crews.
-- **[The economy](/the-economy)** — how appreciation between Mains is the
-  only thing of value.
+- [Share a Moment](/how-it-works/moments). Put a photo, video or a few words
+  on the map at a particular time and place.
+- [Choose who can see it](/how-it-works/the-worlds). Check what changes when
+  you tag someone, share a link or post in public.
+- [Join a Vibe](/how-it-works/vibes). Gather in one place and see the day
+  through each other's eyes. Each person chooses what stays in the recap.
+- [Connect an app](/connect-your-app). Bring a run from RunPal onto your map
+  without posting it twice.
+- [Get started](/how-it-works/getting-started) on your phone or computer.
+
+## Why we built it
+
+Everyone you meet has a story of their own. We call each person a **Main**.
+We want to make it easier to see where your stories cross, give someone credit
+and stay in touch on your own terms.
+
+Read the [Manifesto](/manifesto), learn about [SHIP](/what-is-ship) or see
+[how appreciation works](/the-economy).
 
 ## Find us
 
-- **[Request a feature or report a bug](https://mainsworld.featurebase.app/)** —
-  the public board. Post an idea, vote on someone else's, and watch it move
-  across the [roadmap](https://mainsworld.featurebase.app/dashboard/roadmap).
-- **[@itsamainsworld on X](https://x.com/itsamainsworld)** — where we ship notes.
-- **[Open Main's World](https://mains.world)** — the app itself, inside World App.
-
-## This is a living document
-
-Everything here can be improved by the community. See a mistake or a gap? Every
-page has an **Edit this page** link at the bottom that takes you straight to
-GitHub. Read the **[Contribute](/contribute)** guide to get started.
-
-> This site is a public knowledge base. It intentionally leaves out internal
-> product specs, security details, and anything not yet live — see
-> [How we keep this accurate](/contribute#what-belongs-here).
+[Suggest a feature or report a bug](https://mainsworld.featurebase.app/),
+[follow updates on X](https://x.com/itsamainsworld) or
+[help improve these guides](/contribute).

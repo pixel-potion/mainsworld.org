@@ -6,15 +6,9 @@ description: How to help improve the Main's World knowledge base.
 
 # Contribute
 
-This knowledge base belongs to the community. If you can read it, you can help
-make it better.
-
-## The quickest way: Edit this page
-
-Every page has an **Edit this page** link at the bottom. Click it and you'll land
-in the GitHub editor for that exact file. Make your change, describe it, and
-propose it. That's a pull request — a suggested edit the maintainers can review
-and merge. You don't need to install anything.
+Choose **Edit this page** at the bottom of a guide. Make your change on
+GitHub, explain what you changed and open a pull request. The team will
+review your suggestion. You can do this from your browser.
 
 ## Working on it locally
 
@@ -32,26 +26,16 @@ and the page updates as you save. When you're happy, open a pull request.
 
 ## What belongs here
 
-This site is a **public, trusted knowledge base**. To keep it trustworthy, please
-keep contributions:
-
-- **Accurate.** Describe how things actually work. If something is planned but not
-  live, say so clearly (the [Roadmap](/roadmap) is the place for what's ahead).
-- **Plain.** Write for everyone. Explain any technical term the first time you use
-  it. If your grandparent couldn't follow it, simplify.
-- **Calm and kind.** The tone here is warm, clear, and honest — not hype.
-- **Public-appropriate.** This site deliberately leaves out internal product
-  specs, security details, private roadmaps, and anything not yet shipped stated
-  as if it were. Please don't add those.
+Describe what a person can do today and use the names they see on screen.
+Put future work on the [Roadmap](/roadmap) and label it clearly. Leave out
+private plans, personal details, credentials and internal specifications.
 
 ## Style notes
 
-- Say **moments** (not posts), **Mains** (accounts), **vibes**, **crews**, and the
-  three privacy worlds **SKY / LAND / DEEP**. **SPACE** is the confirmed
-  connected-app world, but its new fourth-world map controls are being
-  redesigned and must not be described as live. The [Glossary](/glossary) is
-  the reference.
-- Prefer short sentences and concrete words.
-- Link generously to other pages so readers can find their way.
-
-Thank you for helping make this a source the whole world can trust.
+- Start with the reader's question. Give a short answer and a concrete example.
+- Explain unfamiliar terms the first time you use them.
+- Use **Moment** for a post, **Main** for a person, **Vibe** for a gathering
+  and **Crew** for a group. Check the [Glossary](/glossary) if you're unsure.
+- Distinguish the audience (**SKY**, **LAND**, **THE DEEP**) from the source
+  of imported Moments (**SPACE**).
+- Link to the guide that explains the next step.

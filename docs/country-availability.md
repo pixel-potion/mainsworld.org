@@ -48,11 +48,8 @@ table shows what is confirmed today.
 - **Check locator** — no current location is confirmed here; check the live
   [Orb locator](https://world.org/find-orb) before traveling.
 - **Uniswap** — a public MAIN/USDC market is live on Uniswap on World Chain.
-  You can trade it from inside World App using a swap mini app, or from any
-  wallet that supports World Chain; see [Your $MAIN on-chain](/your-main-on-chain)
-  for how. World App's **own built-in Swap** carries a fixed four-token list
-  that does not include MAIN, so that particular screen will not find it — this
-  is not a country restriction.
+  Support varies by wallet and swap app. See
+  [Your $MAIN on-chain](/your-main-on-chain) for details.
 - **Provider** — regulated local providers exist, but direct support for USDC on
   World Chain has not been confirmed. Ask the provider which network it accepts.
 - **Unconfirmed** — we do not have a verified local withdrawal route.
@@ -64,7 +61,7 @@ World Chain to a provider unless it explicitly supports USDC on World Chain.
 ## Sources
 
 Availability changes. We check World's
-[World App page](https://world.org/world-app),
+[World Money page](https://world.org/world-money),
 [Orb locator](https://world.org/find-orb), and
 [local withdrawal documentation](https://support.world.org/hc/en-us/articles/44413326159635-What-is-a-Virtual-Account),
 plus official regulator lists:

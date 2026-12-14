@@ -5,67 +5,48 @@ description: How Main's World finds nearby weather, earthquake and disaster info
 
 # Safety Alerts
 
-Safety Alerts is an optional connector that adds current weather, earthquake
-and major-disaster information to the map. It also checks one selected area for
-nearby alerts in your feed. It is separate from Moments: alerts have no author,
-reactions, energy cost or $MAIN reward.
+Safety Alerts shows current weather warnings, earthquakes and disaster
+reports while Main's World is open. **Alerts can be late or incomplete.**
+Keep your local emergency alerts enabled. An empty map doesn't mean you're safe.
 
-This first version works **only while Main's World is open**. It does not send
-background emergency notifications.
+## Choose which alerts you see
 
-## Turn it on
+Open the map settings at the top right and choose **Safety Alerts**. Severe
+and Extreme alerts are on by default, including for guests. You can include
+lower severities, change categories or turn alerts off.
 
-Open **Backstage → App Connections → Safety Alerts** and switch it on.
+The map shows matching alerts worldwide where the source provides a location
+or an area. Nearby alerts appear above the Moments list. The radius affects
+nearby results only. Hiding the map overlay leaves nearby alerts on.
+Rewinding the map hides current alerts.
 
-The settings show the one area used for nearby matching:
+## Location and privacy
 
-- **Live while MW is open** follows the phone's current location. MW rounds the
-  coordinate to about 1 km and does not save it to your Main.
-- **Saved** keeps one rounded area in your connector settings until you update
-  it, switch back to live location or turn off the connector.
+As a guest, you get a cached public list. If your browser already knows your
+location, it checks for nearby alerts on your device. The public alerts
+request doesn't send your location.
 
-Choose the nearby radius, minimum severity and alert types you want in the
-nearby feed. The radius is a filter, not a claim that an incident affects the
-whole circle.
+When you sign in, nearby matching can also check weather zones. Choose one area.
 
-## What appears on the map
-
-The top-right world switcher controls a worldwide Safety Alerts overlay. When
-it is on, MW draws all current records with usable map geometry from the
-connected sources—not only records near your selected area. You can explore an
-earthquake or disaster on the other side of the world without subscribing to
-that place.
-
-Your selected area, radius, severity and alert-type settings control the nearby
-feed. They do not hide records from the worldwide map. Turning the map overlay
-off does not turn the connector or its nearby results off.
-
-Only current active data appears today. Current alerts are hidden when you
-rewind the map because historical replay is not available yet.
+- **Live** uses your location while the app is open. The app rounds it to
+  two decimal places (about 1 km) before sending it. The server can cache
+  this lookup for up to 30 minutes without saving it to your profile.
+- **Saved** keeps a rounded area in your settings until you change it,
+  switch to live location or turn off the connection.
 
 ## Where alerts come from
 
 - [National Weather Service](https://www.weather.gov/documentation/services-web-alerts)
-  for active US weather alerts. Some alerts use a warning area; others are
+  for active US weather alerts. Some alerts use a warning area. Others are
   matched to an NWS zone.
 - [USGS](https://earthquake.usgs.gov/earthquakes/feed/) for earthquake event
-  information. A marker is an epicenter, not the full affected area.
+  information. A marker shows only the epicenter.
 - [GDACS](https://www.gdacs.org/) for international disaster assessments
   aggregated from multiple sources. GDACS context is not necessarily a local
   government warning.
 
 Every alert keeps its issuer, time, geography description, attribution and a
 link to the source details.
-
-## Location and privacy
-
-For a live area, MW sends an authenticated request containing a coordinate
-rounded to two decimal places—roughly 1 km. It is used for nearby matching and
-an NWS zone lookup. It is not attached to your Main in storage. A short-lived
-server cache may keep the rounded lookup for up to 30 minutes.
-
-A saved area uses the same precision but remains in your connector preferences
-until you replace or remove it.
 
 ## Important limits
 
@@ -80,27 +61,5 @@ call or text the emergency number for your location.
 This version does not yet include dedicated AMBER alerts, FEMA IPAWS coverage,
 911 dispatch data, responder messaging or civilian photo submissions.
 
-## Planned next
-
-- **Named watch areas:** follow several places such as Home, Parents or School,
-  each with its own radius, alert types, severity and notification settings.
-- **Historical replay:** show source records appropriate to the date and map
-  area being viewed. USGS earthquake history is the clearest starting point;
-  weather and disaster archives have different coverage and delay rules.
-- **Background notifications:** notify only for watched places after MW has
-  durable delivery, deduplication, quiet hours, cancellation handling and an
-  auditable opt-in.
-
-Until those ship, Safety Alerts watches one live or saved area and works only
-while MW is open.
-
-## If your alert area looks wrong
-
-1. Return to **Backstage → App Connections → Safety Alerts**.
-2. Check whether the area says **Live** or **Saved**.
-3. For live matching, return to the map and use its location button.
-4. For a fixed place, stand there and choose **Save this area**, or update the
-   existing saved area to your current location.
-
-Turning the map overlay off hides alert shapes and markers, but the selected
-area remains visible in the connector settings.
+There are no background notifications, multiple watch areas or historical
+alerts. Check the source link on each alert for the latest information.
