@@ -79,21 +79,27 @@ special-link holders receive the complete view allowed for that exact content.
 Do not assume public sharing is anonymous or that a location cannot be inferred
 from other details in a post.
 
-A special link is a scoped bearer secret for a complete read-only view of its
-exact Moment or Vibe. Depending on that content, the view can include precise
-location, comments, otherwise non-public Vibe moments, and a privacy-trimmed
-RunPal route or GPX. A signed-out Vibe-link holder remains a read-only guest. An
-authenticated holder of an exact Vibe link may automatically join that Vibe
-after server validation. Except for that exact-link authenticated Vibe
-auto-join, special links grant no other write access: posting, commenting,
-reacting, and other actions still require the applicable account and
-authorization.
+Anyone with a special link, including someone who receives a forwarded copy,
+can open a complete read-only view of that Moment or Vibe. This can include
+precise location, comments and a privacy-trimmed RunPal route or GPX file.
+While a Vibe is live, viewers with the link can see unpublished Moments in
+its story. Once it ends, the recap shows only Moments their authors publish.
 
-Special links may be issued for 1 hour, 1 day, 7 days, or 30 days (7 days by
-default). Vibe links cannot run beyond 24 hours after the event ends. Links can
-be revoked, expire, and are invalidated when the underlying content is deleted.
-Treat a special-link secret like an API key or private invitation, and do not
-post one publicly when its content is sensitive.
+Signed-out visitors can view the content as guests. A signed-in visitor may
+automatically join the specific Vibe after the link is validated, unless the
+Vibe has ended. Except for that exact-link authenticated Vibe auto-join,
+special links grant no other write access. Posting, commenting and reacting
+require a signed-in account with permission to take that action.
+
+Special links expire 1 hour, 1 day, 7 days or 30 days after creation. The
+default is 7 days. Ending a Vibe does not change a link's expiration date.
+A member can create a new link to a recap. Each link has its own expiration
+date. The Moment author or a Vibe host can revoke all special links for that
+Moment or Vibe. Deleting the linked content also ends access to it through
+those links.
+
+Keep sensitive links private. Revoking a link cannot erase copies that
+someone has already saved or shared.
 
 ## 5. Safety, AI review, and moderation
 

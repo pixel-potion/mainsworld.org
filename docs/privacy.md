@@ -82,18 +82,25 @@ special-link holders receive the complete view allowed for that exact content.
 Public content and profile information may be viewed, copied, or shared by
 others.
 
-A special link is a bearer secret for a complete read-only view of its exact
-Moment or Vibe. Depending on the content, that view can include precise
-location, comments, otherwise non-public Vibe moments, and a privacy-trimmed
-RunPal route or GPX. A signed-out Vibe-link holder remains a read-only guest. An
-authenticated holder of an exact Vibe link may automatically join that Vibe
-after server validation. Except for that exact-link authenticated Vibe
-auto-join, special links grant no other write access; posting, commenting,
-reacting, and other actions require the applicable account and authorization.
+Anyone with a special link, including someone who receives a forwarded copy,
+can open a complete read-only view of that Moment or Vibe. This can include
+precise location, comments and a privacy-trimmed RunPal route or GPX file.
+While a Vibe is live, viewers with the link can see unpublished Moments in
+its story. Once it ends, the recap shows only Moments their authors publish.
 
-Special links may last 1 hour, 1 day, 7 days, or 30 days (7 days by default),
-and a Vibe link cannot last beyond 24 hours after the event ends. Links can be
-revoked, expire, or be invalidated when the underlying content is deleted.
+Signed-out visitors can view the content as guests. A signed-in visitor may
+automatically join the specific Vibe after the link is validated, unless the
+Vibe has ended. Except for that exact-link authenticated Vibe auto-join,
+special links grant no other write access. Posting, commenting and reacting
+require a signed-in account with permission to take that action.
+
+Special links expire 1 hour, 1 day, 7 days or 30 days after creation. The
+default is 7 days. Ending a Vibe does not change a link's expiration date.
+A member can create a new link to a recap. Each link has its own expiration
+date. The Moment author or a Vibe host can revoke all special links for that
+Moment or Vibe. Deleting the linked content also ends access to it through
+those links.
+
 Deleting a moment deletes its photos and videos from our storage, and removing a
 photo from a moment deletes that photo, so links to them stop working. Do not
 share a special link publicly if its content is sensitive. When a SKY moment's
