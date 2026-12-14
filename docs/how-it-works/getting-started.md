@@ -44,21 +44,26 @@ Check the time, place and [audience](/how-it-works/the-worlds) before you
 post. To try it privately, choose **THE DEEP**, leave everyone untagged and
 keep the link to yourself.
 
-## My Journey
+<a id="my-journey" />
 
-Open **Backstage** and choose **My Journey**.
-Only you can see this timeline. Choose **Gave** to find the Moments, Vibes
-and comments you appreciated. Choose **Received** to see when someone showed
-you appreciation. Select the same count again to see all recent activity.
+## My activity
 
-The counts cover posts, comments and appreciation in your latest 50
-transactions. Each action counts once, regardless of the amount. A post can
-still count after you remove it. You can reopen a linked Moment if you still
-have access.
+Open **Backstage** and choose **My activity**. Only you can see this timeline.
 
-Choose a Main to see recent interactions recorded since you connected.
-If the date is missing, that view stays unavailable. Looking back costs
+**All time** counts every recorded post, comment and act of appreciation.
+Your totals stay the same when you take a break. Each action counts once,
+regardless of the amount. A post can still count after you remove it.
+
+Choose **Gave** to find the Moments, Vibes and comments you appreciated.
+Choose **Received** to see when someone appreciated yours. Select the same
+count again to clear the filter. **Show older activity** loads the next page.
+Opening a Moment still requires access to it.
+
+Choose a Main to see recorded interactions since you connected. If the
+connection date is missing, that view stays unavailable. Looking back costs
 nothing and shares nothing.
+
+For the latest 50 changes to your balance, open **Transactions** in Backstage.
 
 ## About the Orb
 
