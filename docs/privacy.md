@@ -88,11 +88,11 @@ precise location, comments and a privacy-trimmed RunPal route or GPX file.
 While a Vibe is live, viewers with the link can see unpublished Moments in
 its story. Once it ends, the recap shows only Moments their authors publish.
 
-Signed-out visitors can view the content as guests. A signed-in visitor may
-automatically join the specific Vibe after the link is validated, unless the
-Vibe has ended. Except for that exact-link authenticated Vibe auto-join,
-special links grant no other write access. Posting, commenting and reacting
-require a signed-in account with permission to take that action.
+If you're signed out, you can only view the shared content. If you're
+signed in and open a valid Vibe link, you may automatically join that Vibe
+unless it has ended. The same applies if you sign in from the invitation.
+Joining that Vibe is the only action the link can authorize. To post,
+comment or react, you must be signed in and have permission to do so.
 
 Special links expire 1 hour, 1 day, 7 days or 30 days after creation. The
 default is 7 days. Ending a Vibe does not change a link's expiration date.

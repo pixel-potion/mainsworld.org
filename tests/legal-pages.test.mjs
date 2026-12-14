@@ -83,10 +83,11 @@ test("publishes current Terms and Privacy routes with legal navigation", () => {
   assert.match(privacy, /precise location/);
   assert.match(privacy, /comments/);
   assert.match(privacy, /privacy-trimmed RunPal route/);
-  assert.match(
-    privacy,
-    /Except for that exact-link authenticated Vibe auto-join.*no other write access/i,
-  );
+  for (const page of [terms, privacy]) {
+    assert.match(page, /signed in and open a valid Vibe link, you may automatically join that Vibe unless it has ended/i);
+    assert.match(page, /Joining that Vibe is the only action the link can authorize/i);
+    assert.match(page, /To post, comment or react, you must be signed in and have permission/i);
+  }
   assert.match(
     privacy,
     /do not maintain a separate archive of deleted content/i,
