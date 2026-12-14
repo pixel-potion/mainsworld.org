@@ -43,6 +43,22 @@ Check the time, place and [audience](/how-it-works/the-worlds) before you
 post. To try it privately, choose **THE DEEP**, leave everyone untagged and
 keep the link to yourself.
 
+## My Journey
+
+Open **Backstage** and choose **My Journey**.
+Only you can see this timeline. Choose **Gave** to find the Moments, Vibes
+and comments you appreciated. Choose **Received** to see when someone showed
+you appreciation. Select the same count again to see all recent activity.
+
+The counts cover posts, comments and appreciation in your latest 50
+transactions. Each action counts once, regardless of the amount. A post can
+still count after you remove it. You can reopen a linked Moment if you still
+have access.
+
+Choose a Main to see recent interactions recorded since you connected.
+If the date is missing, that view stays unavailable. Looking back costs
+nothing and shares nothing.
+
 ## About the Orb
 
 Signing in confirms you control a wallet. Human verification is a separate

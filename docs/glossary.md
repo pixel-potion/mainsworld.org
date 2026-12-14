@@ -28,6 +28,7 @@ description: The words we use in Main's World, in plain language.
 - **Appreciation** — an emoji reaction to a Moment or comment. Your first reaction costs one energy credit and can earn others $MAIN. See [The economy](/the-economy).
 - **Heart** — appreciation for a Vibe or a comment in its thread. The same first-reaction rule applies.
 - **Vibe talk** — the comment thread for a Vibe as a whole. See [Vibes](/how-it-works/vibes).
+- **My Journey** — your private activity timeline in Backstage. You can filter it by action or by a Main you’re connected with.
 - **Energy credits** — the daily fuel for posting, appreciating, and commenting. You receive 10 each day.
 - **Energy burned** — the community total of credits spent on actions. Spent credits leave the system and do not become another person's balance. See [The economy](/the-economy).
 - **App connection** — a link you choose between Main's World and another app. Connected apps are managed in SPACE. RunPal is live and more apps are planned. See [Roadmap](/roadmap).
