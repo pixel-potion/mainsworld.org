@@ -53,6 +53,21 @@ balance.
 with that check on record. A person can have an account without appearing
 in any location's Moment totals.
 
+## Leaderboard
+
+Open **Stats** from the map and choose a view under **Leaderboard**.
+
+- **$MAIN earned** lists the top ten by all the $MAIN they’ve earned.
+  Spending or withdrawing $MAIN leaves your place unchanged.
+- **Reactions given** counts first reactions to Moments and their comments.
+  Giving a reaction counts once, even if several people share the reward.
+  Reactions to Vibes and their comments are outside this count.
+
+The giving view shows how many Mains share each place without listing their
+names. If two Mains tie for first, the next place is third. Sign in to see
+your own place, even outside the top ten. Your first qualifying reaction
+puts you on the giving board. A place carries no reward.
+
 ## Claiming $MAIN
 
 Orb-verified wallets can claim earned $MAIN through the Vault in World Money.
