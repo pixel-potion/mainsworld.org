@@ -12,7 +12,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   title: "Main's World",
   tagline:
-    'A map for sharing moments, gatherings, and appreciation — a SHIP, a Secure Human Interaction Protocol.',
+    'Explore the places and people that shape your life.',
   favicon: 'img/favicon.svg',
 
   // Brand assets are the real ones from the app (public/ in the MW repo), so

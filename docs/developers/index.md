@@ -4,24 +4,21 @@ title: Developers
 
 # Developers
 
-No public Main's World API endpoint is callable today. The current developer
-material is reviewed release documentation: it helps people understand the
-catalog and a possible future contract, but supplies no runtime access,
-credentials, or activation.
+You can propose an app for the SPACE directory and review how future
+connections might work. No public Main's World API endpoint is callable today.
 
 ## What is public now
 
-- [Apps](/developers/apps) is the honest SPACE catalog. A listing is not an
-  integration, grant, or activation.
-- [API preview](/developers/api) records a non-callable Connectives contract and
-  its reviewed snapshots.
+- [Apps](/developers/apps) lists apps and their current status.
+- [API preview](/developers/api) describes the proposed interface and includes
+  snapshots for review.
 - [Submit an app](/developers/submit-an-app) explains how to propose a public
   catalog listing through GitHub.
 
 ## The platform boundary
 
 Main's World keeps identity, authentication, consent, native actions, credits,
-wallet, Vault, and withdrawals inside the World App. A catalog entry or merged
+wallet, Vault, and withdrawals inside the World App (now World Money). A catalog entry or merged
 submission never changes those boundaries.
 
 If you have a partnership question, write to
