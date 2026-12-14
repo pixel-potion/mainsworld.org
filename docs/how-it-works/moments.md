@@ -11,8 +11,9 @@ You can return to it on the map.
 
 ## Every moment has a place and a time
 
-Open the camera to record something now or choose a photo from your
-gallery for a [throwback](#throwbacks). Check the location before posting.
+Tap the camera and choose **Photo** or **Video**. The camera starts with
+filters off. Choose **Upload photo** to pick a picture from your gallery
+for a [throwback](#throwbacks), even if camera access is off. Check the location before posting.
 A Moment can have exact coordinates even if there's no city or country
 name, such as on open water.
 
@@ -38,13 +39,20 @@ permissions and record again.
 
 ## Time travel
 
-Move the map to a place and tap the filmstrip button. The frames run from old
+Move the map to a place and tap the car with raised doors. The frames run from old
 to new. Drag the filmstrip or use its arrows. The date above the frames is the
 selected Moment's date.
 
 Tap a frame to move the map to that time. Tap the selected frame to open it.
 Choose **NOW** to return to the present at that place and zoom. The location
 button returns to your current position.
+
+## Opening a pin
+
+Tap a Moment pin to see its card over the map. The card shows the saved
+city and country when available. You can give a thumbs up, open comments
+or share from the card. Tap the photo or caption for the full Moment.
+Sharing a regular link keeps the existing audience in place.
 
 ## Browsing a busy corner of the map
 

@@ -28,19 +28,30 @@ a recognizable photo of someone else, especially in public.
 
 ## Filtering the map
 
-The map and Moments list have separate filters for SKY, LAND, and DEEP. You can
-also filter by people and by connected apps. These settings change your view on
-your device. They do not change a Moment's world or grant access.
+Open **Filters** at the top right of the map. Tap a world to include or
+hide it, or tap **Only** under LAND to see just LAND. You can also choose
+people and connected apps. **Apply** updates the map, the time travel
+filmstrip, the Moments list and live Vibes. Upcoming events have a separate
+calendar.
 
-The same filters apply to Vibes and to available upcoming items. Choose
-**Apply** to use changes. Choose **Close** to discard changes that are still
-pending. Your choices are remembered on your device.
+Choose **Close** to discard changes. To start over, choose **Clear filters**
+and **Apply**. These choices change what you see on this device. They leave
+the audience of each post alone.
+
+Under **Map display**, try **Pixel** for a game view of real streets,
+buildings and water. You can switch back to **Standard** at any time.
+Changing the artwork keeps your place and filters.
 
 ## SPACE is the connected-app world
 
 Connected-app content has its own **SPACE** label. SPACE tells you where a
 Moment came from. SKY, LAND, or DEEP still decides who can read it. A RunPal
 Moment, for example, can be SPACE content in LAND.
+
+To see that run with other LAND Moments, leave SPACE and RunPal on and
+choose **Only** under LAND. To see just imports from any world you can
+access, turn off all three worlds and leave SPACE on. Switching SPACE off
+keeps your choices for each app.
 
 ## Tagging opens a door
 
