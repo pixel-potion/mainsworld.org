@@ -63,10 +63,14 @@ Open **Stats** from the map and choose a view under **Leaderboard**.
   Giving a reaction counts once, even if several people share the reward.
   Reactions to Vibes and their comments are outside this count.
 
-The giving view shows how many Mains share each place without listing their
-names. If two Mains tie for first, the next place is third. Sign in to see
-your own place, even outside the top ten. Your first qualifying reaction
-puts you on the giving board. A place carries no reward.
+Each list shows up to ten Mains by stage name or handle. Tap a name to open
+that Main’s profile. If two Mains tie for first in giving, both appear in
+first place and the next place is third. Ties don’t add extra names to the
+public list.
+
+Sign in to see your own place. If you’re outside the ten, only you see your
+row. Your first qualifying reaction puts you on the giving board. A place
+carries no reward.
 
 ## Claiming $MAIN
 
