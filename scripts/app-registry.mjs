@@ -309,7 +309,7 @@ const reviewedGeneratedAssetTags = [
 const publicAppNamePattern = /^[A-Za-z0-9]+(?:[ .+'-][A-Za-z0-9]+)*$/;
 const reviewedSemanticDocumentFingerprints = new Map([
   ['api-source', '2effce187b4da6780f2c7f88ddbf5953d61b1ddbec94ceb753f855f06c1d40ad'],
-  ['api-rendered', '297965261dd5671649df9c2a061fbc82e95282cd07c4b23ca369245b5c3e0393'],
+  ['api-rendered', 'b2289f3136025780b597ec76b50fd7c3ce7e9ae2df88f69283a3bdbaeaf539db'],
   ['llms', 'e43269607b667b81416d023ee2d4fd7f1c9fa1eebc3fe38c10a5386bffb166b5'],
   ['llms-full', 'adc4283a21a2cf26d2e529717f457a9c203ab2bbf8d428314260ed8a38e67a78'],
 ]);
