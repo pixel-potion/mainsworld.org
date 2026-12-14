@@ -19,9 +19,10 @@ to return to the present without moving the map.
 
 ## If someone sends you a demo tape
 
-Open the link and press **PLAY THE MOVIE**. Moving the map pauses the movie.
-You can explore at your own pace, resume playback or eject the tape. Changes
-you make in a demo stay in that session.
+Open the link and press the play button beside **DEMO**. Moving the map
+pauses the movie. Press play again to resume, or open **DEMO** to choose
+another tape, copy a link or eject. Changes you make in a demo stay in
+that session.
 
 ## When you want to sign in
 
@@ -42,6 +43,22 @@ Choose the camera on the map. Take a photo or pick one from your gallery.
 Check the time, place and [audience](/how-it-works/the-worlds) before you
 post. To try it privately, choose **THE DEEP**, leave everyone untagged and
 keep the link to yourself.
+
+## My Journey
+
+Open **Backstage** and choose **My Journey**.
+Only you can see this timeline. Choose **Gave** to find the Moments, Vibes
+and comments you appreciated. Choose **Received** to see when someone showed
+you appreciation. Select the same count again to see all recent activity.
+
+The counts cover posts, comments and appreciation in your latest 50
+transactions. Each action counts once, regardless of the amount. A post can
+still count after you remove it. You can reopen a linked Moment if you still
+have access.
+
+Choose a Main to see recent interactions recorded since you connected.
+If the date is missing, that view stays unavailable. Looking back costs
+nothing and shares nothing.
 
 ## About the Orb
 
