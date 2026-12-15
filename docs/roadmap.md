@@ -21,10 +21,6 @@ audience rules. There is no 30-day archive cutoff.
 
 **Planned**
 
-- **Retrying a Vibe action.** If you lose your connection while posting a
-  Vibe comment, giving a heart or liking a comment, retrying the same action
-  in the same browser and account will let you confirm it without spending
-  twice. A new comment will still cost one credit.
 - **REWIND highlights.** After a Vibe ends, a creator will be able to choose a
   published video and its audio for OpenAI to select a short excerpt. People who
   can already view the recap will be able to play the excerpts. This is in
