@@ -35,9 +35,27 @@ the `./build` output). In the Worker's **Settings → Build**:
 - **Root directory:** `/`
 - Node is pinned to 22 via `.node-version`.
 
-Every push to `main` then builds and publishes automatically. Point the
-`mainsworld.org` domain at the Worker under **Domains**. (The default
-`npm run deploy` script targets GitHub Pages and is **not** used here.)
+Cloudflare Workers Builds publishes each push to `main`. The custom domain
+`mainsworld.org` is configured under **Domains**. The default `npm run deploy`
+script targets GitHub Pages. Leave it out of the Cloudflare release process.
+
+### If a production deployment fails
+
+1. Open **Workers Builds: mainsworld-org** on the latest `main` commit in
+   GitHub. Check which step failed. A successful GitHub build or a working
+   branch preview only confirms that the site built or uploaded.
+2. If the upload succeeded, run `npx wrangler deployments status` from this
+   directory with an authenticated Cloudflare account. Compare the active
+   version and traffic share with the build log. A later settings update can
+   fail even after the new version receives traffic.
+3. For a Workers API error, check [Cloudflare Status](https://www.cloudflarestatus.com/).
+   After recovery, confirm the failed commit is still the tip of `main` and
+   no newer deployment has replaced it. Select
+   [**Retry build**](https://developers.cloudflare.com/workers/ci-cd/builds/troubleshoot/)
+   in Cloudflare's build details.
+   Retrying an older commit could undo a newer release.
+4. Confirm the production build succeeded, its version serves 100% of traffic,
+   and the changed page is live on [mainsworld.org](https://mainsworld.org/).
 
 ## Contributing
 
