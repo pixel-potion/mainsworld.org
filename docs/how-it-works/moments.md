@@ -45,6 +45,10 @@ Move the map to a place and tap the car with raised doors. The frames run from o
 to new. Drag the filmstrip or use its arrows. The date above the frames is the
 selected Moment's date.
 
+When two or more visible Moments share the exact same spot, choose **This pin**
+to see just those frames. The years on the photos help you find a past visit.
+Choose **This pin** again to bring the surrounding places back into view.
+
 Tap a frame to move the map to that time. Tap the selected frame to open it.
 Choose **NOW** to return to the present at that place and zoom. The location
 button returns to your current position.

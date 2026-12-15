@@ -69,8 +69,12 @@ Archives remain available after the Vibe ends with no 30-day age cutoff. They
 show published Moments under the same world and audience rules. Deletion and
 moderation still apply.
 
-Open a Moment inside the recap to read it. Previous and next stay within that
-Vibe. The recap's special link opens the Vibe only, with its own selected expiry.
+The recap starts with the first published photo or video you can see, along
+with the name of the person who shared it. Text Moments are included too.
+Tap the center of a Moment to open it. Previous and next stay within that Vibe.
+
+At the end, choose **Replay** to watch again or **Share the reel** to send a
+link to the Vibe. A special link opens that Vibe only and has its own expiry.
 
 ## Plan a vibe ahead
 
