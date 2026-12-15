@@ -34,9 +34,15 @@ people and connected apps. **Apply** updates the map, the time travel
 filmstrip, the Moments list and live Vibes. Upcoming events have a separate
 calendar.
 
-Choose **Close** to discard changes. To start over, choose **Clear filters**
-and **Apply**. These choices change what you see on this device. They leave
-the audience of each post alone.
+The layers on the **Filters** button show which worlds are on. If you
+narrow the people you see, the number beside the person icon counts the
+groups you selected. For example, **2/4** means two of the four groups.
+
+In the panel, choose **Close** to discard changes or **Clear filters** and
+**Apply** to start over. If the map, filmstrip, Moments list or live Vibes
+list is empty, you may see **Clear filters** there too. That button resets
+your view immediately. It keeps your map style and leaves the audience of
+every post unchanged.
 
 Under **Map display**, try **Pixel** for a game view of real streets,
 buildings and water. You can switch back to **Standard** at any time.
