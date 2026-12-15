@@ -64,6 +64,10 @@ Tap a frame to move the map to that time. Tap the selected frame to open it.
 Choose **NOW** to return to the present at that place and zoom. The location
 button returns to your current position.
 
+If you follow a regular link to a Moment that has faded from today's map,
+close the Moment to see its pin on the day it happened. Your map filters
+still apply. Choose **NOW** to see the same place today.
+
 ## Opening a pin
 
 Tap a Moment pin to see its card over the map. The card shows the saved
@@ -97,7 +101,9 @@ detail view names its world and audience.
 
 Moments from a Vibe stay in that Vibe's story. They do not become separate map
 pins or ordinary Moments-list entries. After the Vibe ends, its archive shows
-published Moments only. See [Vibes](/how-it-works/vibes).
+published Moments only. If you follow a link to one of those Moments, close
+the Moment and then the recap to see the Vibe's pin when it began.
+See [Vibes](/how-it-works/vibes).
 
 ## Reading and editing safely
 
