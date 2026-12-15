@@ -35,7 +35,7 @@ description: The words we use in Main's World, in plain language.
 - **$MAIN** — the earned currency created by eligible appreciation. Main's World doesn't sell it. Your own reactions can't earn it. See [The economy](/the-economy).
 - **Special link** — an expiring link to one Moment or Vibe, including its exact location. Guests can view it. Signed-in visitors automatically join a Vibe that hasn't ended. See [link access and revocation](/how-it-works/the-worlds).
 - **Tape deck** — the time-travel controls opened from the map's rewind button. It lets you scrub the timeline, move between Moments, and return to now. See [Moments](/how-it-works/moments).
-- **Time travel** — using the tape deck to revisit earlier Moments.
+- **Time travel** — using the map timeline to revisit Moments and Vibes.
 - **Throwback** — a Moment posted from your gallery after the fact. Its time comes from the photo or the date you supply, and it carries a THROWBACK marker. The map does not independently verify the date or place. See [Moments](/how-it-works/moments).
 - **Ghost dot** — a faint map marker for something outside your current filters or a LAND Moment you cannot open. It reveals no author or content.
 - **Sign-in code** — a one-time code shown on a computer and approved on a phone. It lasts a few minutes and should only be approved from a screen you recognize. See [Signing in](/how-it-works/signing-in).
