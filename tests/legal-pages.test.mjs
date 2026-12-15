@@ -83,10 +83,11 @@ test("publishes current Terms and Privacy routes with legal navigation", () => {
   assert.match(privacy, /precise location/);
   assert.match(privacy, /comments/);
   assert.match(privacy, /privacy-trimmed RunPal route/);
-  assert.match(
-    privacy,
-    /Except for that exact-link authenticated Vibe auto-join.*no other write access/i,
-  );
+  for (const page of [terms, privacy]) {
+    assert.match(page, /signed in and open a valid Vibe link, you may automatically join that Vibe unless it has ended/i);
+    assert.match(page, /Joining that Vibe is the only action the link can authorize/i);
+    assert.match(page, /To post, comment or react, you must be signed in and have permission/i);
+  }
   assert.match(
     privacy,
     /do not maintain a separate archive of deleted content/i,
@@ -113,4 +114,18 @@ test("publishes current Terms and Privacy routes with legal navigation", () => {
 
   const workflow = readFileSync(".github/workflows/build.yml", "utf8");
   assert.match(workflow, /node --test tests\/legal-pages\.test\.mjs/);
+});
+
+test("both notices explain the actual lifetime of a Vibe link", () => {
+  for (const page of ["terms", "privacy"]) {
+    const copy = visibleText(readFileSync(`docs/${page}.md`, "utf8"));
+    assert.match(copy, /1 hour, 1 day, 7 days or 30 days after creation/);
+    assert.match(copy, /Ending a Vibe does not change a link's expiration date/);
+    assert.match(copy, /Effective and last updated: December 15, 2026/);
+    assert.match(copy, /Existing links keep their original expiration dates/);
+    assert.match(copy, /recap shows only Moments their authors publish/);
+    assert.match(copy, /A Vibe host can revoke all special links to that Vibe/);
+    assert.match(copy, /Revoking links does not remove existing members/);
+    assert.doesNotMatch(copy, /24 hours after the event ends/i);
+  }
 });

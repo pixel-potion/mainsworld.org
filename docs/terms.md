@@ -5,10 +5,10 @@ description: The terms that govern use of Main's World.
 
 # Terms of Service
 
-**Effective and last updated: August 24, 2026**
+**Effective and last updated: December 15, 2026**
 
 These Terms of Service (the **Terms**) govern your use of Main's World on
-**mains.world**, **mainsworld.org**, and Main's World within **World App**
+**mains.world**, **mainsworld.org**, and Main's World within **World Money**, formerly **World App**
 (together, the **Service**). The Service is operated by **Pixel Potion Creative
 LLC** ("Pixel Potion," "we," "us," or "our"), based in Austin, Texas, USA.
 Contact us at [hello@mains.world](mailto:hello@mains.world).
@@ -79,21 +79,30 @@ special-link holders receive the complete view allowed for that exact content.
 Do not assume public sharing is anonymous or that a location cannot be inferred
 from other details in a post.
 
-A special link is a scoped bearer secret for a complete read-only view of its
-exact Moment or Vibe. Depending on that content, the view can include precise
-location, comments, otherwise non-public Vibe moments, and a privacy-trimmed
-RunPal route or GPX. A signed-out Vibe-link holder remains a read-only guest. An
-authenticated holder of an exact Vibe link may automatically join that Vibe
-after server validation. Except for that exact-link authenticated Vibe
-auto-join, special links grant no other write access: posting, commenting,
-reacting, and other actions still require the applicable account and
-authorization.
+Anyone with a special link, including someone who receives a forwarded copy,
+can open a complete read-only view of that Moment or Vibe. This can include
+precise location, comments and a privacy-trimmed RunPal route or GPX file.
+While a Vibe is live, viewers with the link can see unpublished Moments in
+its story. Once it ends, the recap shows only Moments their authors publish.
 
-Special links may be issued for 1 hour, 1 day, 7 days, or 30 days (7 days by
-default). Vibe links cannot run beyond 24 hours after the event ends. Links can
-be revoked, expire, and are invalidated when the underlying content is deleted.
-Treat a special-link secret like an API key or private invitation, and do not
-post one publicly when its content is sensitive.
+If you're signed out, you can only view the shared content. If you're
+signed in and open a valid Vibe link, you may automatically join that Vibe
+unless it has ended. The same applies if you sign in from the invitation.
+Joining that Vibe is the only action the link can authorize. To post,
+comment or react, you must be signed in and have permission to do so.
+
+Special links expire 1 hour, 1 day, 7 days or 30 days after creation. The
+default is 7 days. Ending a Vibe does not change a link's expiration date.
+Existing links keep their original expiration dates. A member can create a
+new link to a recap. Each new link has its own expiration date.
+
+A Moment author can revoke all special links to that Moment. A Vibe host
+can revoke all special links to that Vibe, including links other members
+created. Revoking links does not remove existing members. Deleting the
+linked content also ends access to it through those links.
+
+Keep sensitive links private. Revoking a link cannot erase copies that
+someone has already saved or shared.
 
 ## 5. Safety, AI review, and moderation
 
