@@ -9,6 +9,12 @@ description: Where Main's World is headed, with plans clearly marked.
 **Live** features are available today. **Planned** work can change and has
 no promised release date.
 
+## Posting a Moment
+
+**Live** · If your connection drops while you post a
+[Moment](/how-it-works/moments), you can use the saved
+request to check whether it went through. This works inside Vibes too.
+
 ## Vibes
 
 **Live** · You can start a Vibe now or plan a LAND or DEEP Vibe with a start, an optional end, a
