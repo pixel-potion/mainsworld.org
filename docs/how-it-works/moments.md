@@ -13,7 +13,9 @@ You can return to it on the map.
 
 Tap the camera and choose **Photo** or **Video**. The camera starts with
 filters off. Choose **Upload photo** to pick a picture from your gallery
-for a [throwback](#throwbacks), even if camera access is off. Check the location before posting.
+for a [throwback](#throwbacks), even if camera access is off. If you start
+by writing, you can still choose **Photo**, **Video** or **Upload photo**
+from your draft. Check the location before posting.
 A Moment can have exact coordinates even if there's no city or country
 name, such as on open water.
 
@@ -84,7 +86,10 @@ published Moments only. See [Vibes](/how-it-works/vibes).
 
 ## Reading and editing safely
 
-Editing your own Moment returns you to its detail view after you save or cancel.
+Choose the audience in **Edit Moment** just as you would for a new post.
+The audience changes when you save. The original time and place stay the same.
+
+Saving or canceling returns you to the Moment.
 The app asks before you leave with unsaved changes.
 
 ## Finding a moment
@@ -169,8 +174,9 @@ $MAIN for other people. See [how appreciation works](/the-economy).
 
 Anyone can open a public SKY Moment. For a LAND or DEEP Moment, the author
 can create a read-only special link. Anyone who receives it can see the
-Moment, including its exact location and comments. Use **REVOKE ALL LINKS** on the
-edit screen to stop access through the link.
+Moment, including its exact location and comments. To stop access, choose
+**Revoke all links** on the edit screen and confirm.
+**Keep links** leaves every link as it was.
 
 A preview can include the caption, first photo, date and city. Other apps
 may keep a copy after you revoke the link.
