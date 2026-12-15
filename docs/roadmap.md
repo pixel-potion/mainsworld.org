@@ -34,9 +34,33 @@ audience rules. There is no 30-day archive cutoff.
 - **Reserve a spot for a guest.** Hold a place for someone who has not joined
   Main's World yet.
 
-## Moment Studio feedback
+## Moment Studio for Mac
 
-**Planned Mac pilot** · You can try two openings for the same private recap.
+**Private beta** · On an Apple silicon Mac, testers can use Codex or Claude to
+make a private highlight video. Studio is available to testers only. There is
+no public download yet.
+
+In Main's World, open a Moment and choose **Add to Studio**. Review up to
+12 photos and videos in the order you want. On your Mac, open the downloaded
+`Moments.mwstudio` file with Studio. On a phone, choose **Copy for Mac** and
+use **Paste from phone** in Studio if the devices share a clipboard. The file
+or clipboard contains a list of Moment references. Treat it as private and
+delete it when you're done.
+
+Sign in to Studio and review the thumbnails. You can use standalone public
+SKY Moments and your own eligible Moments outside Vibes. For your own tagged
+LAND Moments, confirm that everyone tagged has agreed. Leave tagged Moments
+from THE DEEP out. If a Moment is no longer available, check the selection
+before trying again.
+
+Once you approve the matching code, your agent can see previews for that
+selection. Its provider may receive those previews, including any people or
+places visible in them. Studio saves drafts on your Mac. Nothing is posted
+for you.
+
+### Trying two openings
+
+You can try two openings for the same private recap.
 Watch both, then choose A, B, neither, or skip. Skipping keeps both drafts.
 Choosing to try the comparison does not send a vote.
 
@@ -46,8 +70,7 @@ handles connection information such as your internet address. Once added to
 the totals, a vote cannot be singled out or withdrawn. The team can use those
 totals to decide how future recaps should begin.
 
-Approving an agent to see selected previews is a separate choice. The agent’s
-provider may receive those previews even if you never vote.
+Voting is separate from approving an agent to see previews.
 
 ## Notifications
 

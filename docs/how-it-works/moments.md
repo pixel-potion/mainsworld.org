@@ -50,6 +50,16 @@ at two minutes. Play the clip back to check the sound before posting.
 If the microphone disconnects or the clip is silent, check microphone
 permissions and record again.
 
+## Private recaps on Mac
+
+In the private Moment Studio beta, open a Moment and choose **Add to Studio**.
+You can rearrange up to 12 photos or videos. Download the selection and open
+it in Studio on your Mac. If your phone and Mac share a clipboard, you can
+also choose **Copy for Mac**, then **Paste from phone** in Studio.
+
+Review the thumbnails before approving an agent. Its provider may receive
+those previews. Your finished video stays on your Mac until you share it.
+
 ## Time travel
 
 Move the map to a place and tap the clock with the backward arrow.
