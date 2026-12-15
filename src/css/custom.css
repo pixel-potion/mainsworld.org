@@ -156,3 +156,61 @@ textarea,
 select {
   font-size: max(1rem, 1em);
 }
+
+/* Docusaurus navigation controls keep their familiar compact glyphs, but the
+   hit area must still be comfortable on a phone (DESIGN.md §4). */
+.navbar__toggle,
+.navbar-sidebar__close,
+.navbar-sidebar__back,
+.navbar__link,
+.dropdown__link,
+.menu__link,
+.menu__caret,
+.theme-doc-toc-mobile button,
+.navbar [class*='toggle_'],
+.navbar [class*='toggleButton_'] {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.dropdown__link,
+.navbar-sidebar__close,
+.theme-doc-toc-mobile button {
+  align-items: center;
+  display: flex;
+}
+
+/* Keep the app name in view while reading its other columns. */
+@media (max-width: 996px) {
+  [class~="docs-doc-id-developers/apps"] .theme-doc-markdown table :is(th, td):first-child {
+    position: sticky;
+    left: 0;
+    background-color: var(--ifm-background-surface-color);
+    box-shadow: 1px 0 var(--ifm-table-border-color);
+  }
+
+  [class~="docs-doc-id-developers/api"] .theme-doc-markdown code {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .navbar-sidebar__brand .navbar__title {
+    white-space: normal;
+    line-height: 1;
+    overflow-wrap: normal;
+  }
+
+  .navbar-sidebar__brand .navbar__brand {
+    margin-right: auto;
+  }
+
+  .navbar-sidebar__close {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 359px) {
+  .navbar-sidebar__brand .navbar__title {
+    display: none;
+  }
+}

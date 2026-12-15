@@ -843,6 +843,10 @@ test('loads every approved SPACE app with its honest status and capability mappi
     ),
     { connected: 1, first_party: 1, coming_soon: 6, proposed: 0, wishlist: 10 },
   );
+  assert.equal(
+    apps.find((app) => app.id === 'alerts').website,
+    'https://mainsworld.org/how-it-works/safety-alerts',
+  );
 });
 
 test('validates the pinned non-callable preview platform and its exact snapshot hashes', async () => {

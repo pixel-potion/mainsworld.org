@@ -31,7 +31,7 @@ audience rules. There is no 30-day archive cutoff.
   published video and its audio for OpenAI to select a short excerpt. People who
   can already view the recap will be able to play the excerpts. This is in
   development and requires explicit creator choice.
-- **Invites beyond your Mains.** Hold a place for someone who has not joined
+- **Reserve a spot for a guest.** Hold a place for someone who has not joined
   Main's World yet.
 
 ## Notifications
