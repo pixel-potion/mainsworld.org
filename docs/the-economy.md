@@ -41,6 +41,18 @@ The emoji you choose doesn't change the amount. Changing, removing or
 restoring a reaction is free. Removing it doesn't refund the credit or
 take back a reward.
 
+## If your connection drops in a Vibe
+
+First check whether your heart, comment or comment like appeared. If you
+still need to retry, use the same account and browser. For a comment, send
+the same words again. The app can use the saved request to confirm what
+happened without spending twice.
+
+Clearing browser storage or switching devices can lose that request. If
+you're unsure, check your transaction history before posting again. Once
+the app confirms a comment, a new post costs another credit even if the
+words are identical.
+
 ## Energy burned
 
 The app calls spent energy **energy burned**. The community total tells
