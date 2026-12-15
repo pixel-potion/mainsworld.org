@@ -41,6 +41,12 @@ The emoji you choose doesn't change the amount. Changing, removing or
 restoring a reaction is free. Removing it doesn't refund the credit or
 take back a reward.
 
+## If your connection drops while posting
+
+When you [retry a Moment](/how-it-works/moments) with the
+same saved request, you pay for the post only once. After the app confirms
+it, submitting another Moment costs another credit even if it's identical.
+
 ## If your connection drops in a Vibe
 
 First check whether your heart, comment or comment like appeared. If you
