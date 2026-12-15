@@ -76,7 +76,12 @@ Open **Stats** from the map and choose a view under **Leaderboard**.
   Reactions to Vibes and their comments are outside this count.
 
 Each list shows up to ten Mains by stage name or handle. Tap a name to open
-that Main’s profile. If two Mains tie for first in giving, both appear in
+that Main’s profile. On both lists, the flag shows the country where that
+Main recorded the most Moments with a known country. Moments from all
+three worlds count, except those posted inside a Vibe. A Main with no
+recorded country has no flag. Reacting to a post never gives you its flag.
+
+If two Mains tie for first in giving, both appear in
 first place and the next place is third. Ties don’t add extra names to the
 public list.
 
