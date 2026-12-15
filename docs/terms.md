@@ -5,7 +5,7 @@ description: The terms that govern use of Main's World.
 
 # Terms of Service
 
-**Effective and last updated: August 24, 2026**
+**Effective and last updated: December 15, 2026**
 
 These Terms of Service (the **Terms**) govern your use of Main's World on
 **mains.world**, **mainsworld.org**, and Main's World within **World Money**, formerly **World App**

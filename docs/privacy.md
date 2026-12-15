@@ -5,7 +5,7 @@ description: How Pixel Potion Creative LLC handles information in Main's World.
 
 # Privacy Policy
 
-**Effective and last updated: August 24, 2026**
+**Effective and last updated: December 15, 2026**
 
 This Privacy Policy explains how **Pixel Potion Creative LLC** ("Pixel Potion,"
 "we," "us," or "our"), based in Austin, Texas, USA, handles personal
