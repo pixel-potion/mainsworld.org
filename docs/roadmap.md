@@ -9,6 +9,17 @@ description: Where Main's World is headed, with plans clearly marked.
 **Live** features are available today. **Planned** work can change and has
 no promised release date.
 
+## Posting a Moment
+
+**Planned** · If the connection drops just as you post, the app will check
+whether your [Moment](/how-it-works/moments) went through. Retrying the same
+post from the same account and browser will cost at most one credit. This
+includes Moments posted inside a Vibe.
+
+Clearing browser storage or switching devices can break that link. Check
+your [transaction history](/the-economy) before starting a new post. Once
+a post is confirmed, posting the same thing again costs another credit.
+
 ## Vibes
 
 **Live** · You can start a Vibe now or plan a LAND or DEEP Vibe with a start, an optional end, a
