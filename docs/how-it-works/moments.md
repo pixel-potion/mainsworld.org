@@ -29,6 +29,17 @@ If you close a new Moment with unsaved changes, choose **Keep editing** to retur
 your draft or **Discard** to clear it. This protects your work while the
 app is open. Closing the app can still erase an unfinished Moment.
 
+## Retrying a post
+
+If your connection drops while posting, check for the Moment first. If
+you see **Try again**, use it from the same account and browser. The app
+checks the saved request and can recover a successful post without
+spending another credit. It can do this for a Moment inside a Vibe too.
+
+Changing the caption, media or location can start a new post. Switching
+devices or clearing browser storage can lose the saved request. If you're
+unsure, check your [transaction history](/the-economy) before posting again.
+
 ## Recording a video
 
 Allow camera and microphone access, choose your lens and select **Video**.
