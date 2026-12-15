@@ -321,7 +321,6 @@ const reviewedPublicMachinePaths = new Set([
 const reviewedProductReferences = new Set([
   'https://mains.world',
   'https://mains.world/space',
-  'https://mains.world/how-it-works/safety-alerts',
 ]);
 const reviewedNonHttpDiscoveryReferences = new Set([
   'mailto:hello@mains.world',
@@ -932,6 +931,11 @@ function isAllowedRootReference(reference, allowedBuildPaths) {
   if (target.hash) {
     return new Set([
       '/contribute#what-belongs-here',
+      '/how-it-works/vibes#let-people-watch-from-outside',
+      '/the-economy#two-balances',
+      '/your-main-on-chain#how-to-claim',
+      '/your-main-on-chain#finding-your-balance',
+      '/your-main-on-chain#swapping-main',
       '/the-economy#reading-the-community-numbers',
     ]).has(`${pathname}${target.hash}`);
   }

@@ -37,6 +37,12 @@ If you also create a special link, anyone who gets it can view the Moment,
 including its exact location. Check [who has access](/how-it-works/the-worlds)
 before you share a link or a QR code.
 
+### Does a Vibe invite stop working when the event ends?
+
+The link keeps its original expiry. Until then, anyone with it can open the
+published recap. A host can [revoke all Vibe links](/how-it-works/vibes#let-people-watch-from-outside).
+People who already joined stay members.
+
 ### What happens if I remove a connection?
 
 That person loses access they had solely through your connection. They may
@@ -81,9 +87,23 @@ deletion. You can edit or delete individual Moments in the app.
 
 ### What is $MAIN? Can I cash it out?
 
-You can earn $MAIN when other people appreciate what you share. Claiming it
-moves it to your World Chain wallet. Exchanging it for another currency is
-a separate transaction. See [Your $MAIN on-chain](/your-main-on-chain).
+You earn $MAIN when others appreciate what you share. You can claim it
+to your wallet. Main's World doesn't convert it to cash. A swap depends
+on available buyers or liquidity, and [local withdrawals](/country-availability)
+depend on your provider, location and account.
+
+### Why can't I claim my balance?
+
+Open Main's World in World Money on your phone. You need Orb verification
+and at least 1 earned $MAIN. You can [claim whole amounts](/your-main-on-chain#how-to-claim).
+Energy credits and fractions below 1 aren't available to claim.
+
+### My balance went down. Where is my $MAIN?
+
+Check **Backstage → The Vault → Claim Log** before trying again. A
+**Queued** claim has already reduced your in-app balance. You can cancel
+while it's queued. If it says **Minted** and your wallet doesn't show
+$MAIN, [check the transaction on Worldscan](/your-main-on-chain#finding-your-balance).
 
 ### Can I buy my way to the top?
 

@@ -18,6 +18,17 @@ comment or reacting for the first time to an item costs one credit each.
   contributed to. When you're out of credits, an action can spend earned
   $MAIN instead. Check which balance you're using before you continue.
 
+## Claiming $MAIN
+
+On your phone, open Main's World in World Money and choose **Backstage**
+then **The Vault**. An Orb-verified wallet can claim whole amounts starting
+at 1 earned $MAIN. Energy credits stay in the app.
+
+Once issued on World Chain, $MAIN can't go back into your in-app balance.
+Main's World doesn't sell $MAIN or guarantee its price.
+[How to claim](/your-main-on-chain#how-to-claim) ·
+[Check a claim](/your-main-on-chain#finding-your-balance)
+
 ## How appreciation works
 
 Imagine you share a photo and tag the friend who took you there. Another
@@ -94,10 +105,3 @@ public list.
 Sign in to see your own place. If you’re outside the ten, only you see your
 row. Your first qualifying reaction puts you on the giving board. A place
 carries no reward.
-
-## Claiming $MAIN
-
-Orb-verified wallets can claim earned $MAIN through the Vault in World Money.
-The claim transfers tokens to your wallet on World Chain. Main's World
-doesn't sell $MAIN or guarantee its price.
-[Learn what happens after a claim](/your-main-on-chain).
