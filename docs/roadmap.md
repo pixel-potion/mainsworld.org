@@ -1,118 +1,107 @@
 ---
 sidebar_position: 7
 title: Roadmap
-description: Where Main's World is headed — the big directions, honestly labeled as plans, not promises.
+description: Where Main's World is headed, with plans clearly marked.
 ---
 
 # Roadmap
 
-Here's where Main's World is going. These are **directions, not dated promises** —
-plans evolve as we learn and as the community weighs in. We keep this page honest
-about what's live versus what's still ahead.
+**Live** features are available today. **Planned** work can change and has
+no promised release date.
 
-## Vibes, in full
+## Posting a Moment
 
-Live vibes work today, and so does planning one ahead — with a start, an end,
-and a place, and RSVPs before it begins (see [Vibes](/how-it-works/vibes)). The
-agenda groups nearby and global gatherings by when they happen, shows when your
-Mains are going, and lets people who are in a planned vibe prepare a private
-calendar entry. When a vibe ends, its authors choose which moments to publish
-inside its story. Past vibes remain available through time travel beyond 30
-days, with the same audience rules; their moments stay inside the gathering.
+**Live** · If your connection drops while you post a
+[Moment](/how-it-works/moments), you can use the saved
+request to check whether it went through. This works inside Vibes too.
 
-What's still ahead:
+## Vibes
 
-- **REWIND highlights (in development).** After a vibe ends, you’ll be able
-  to choose whether to send a video you published in its story, including its
-  audio, to OpenAI. It will pick a short excerpt. People who can already see
-  the recap will be able to play those excerpts in order. You’ll be able to
-  remove your highlight and keep the original video in the full story.
-- **Invite beyond your Mains.** Hold a spot for someone who hasn't joined Main's
-  World yet.
+**Live** · You can start a Vibe now or plan a LAND or DEEP Vibe with a start, an optional end, a
+place, and RSVPs. The agenda groups nearby and global gatherings by time, shows
+which Mains are going, and lets members prepare a private calendar entry.
 
-## SPACE and connections to other apps
+When a Vibe ends, its authors choose which Moments to publish in its story.
+Published contributions remain available through time travel with the Vibe's
+audience rules. There is no 30-day archive cutoff.
 
-**The connected-app direction and the smaller map filter drawer are live.**
-SPACE is Main's World's fourth client-facing world for authorized content from
-external apps, not a new privacy setting. SPACE remains the place to review and
-manage apps, and authorized app moments can appear on the Earth map under SKY,
-LAND, or DEEP.
+**Planned**
 
-### Discovering apps in SPACE
+- **REWIND highlights.** After a Vibe ends, a creator will be able to choose a
+  published video and its audio for OpenAI to select a short excerpt. People who
+  can already view the recap will be able to play the excerpts. This is in
+  development and requires explicit creator choice.
+- **Reserve a spot for a guest.** Hold a place for someone who has not joined
+  Main's World yet.
 
-Open the map filters and choose **Discover apps in SPACE** to search the
-directory. Guests can browse before connecting an account. Browsing leaves
-your map filters unchanged.
+## Notifications
 
-Each listing tells you where it stands. **Available** means you can use the
-feature today. **Planned** means it is on the roadmap. **Wishlist** marks an
-idea under consideration. A link to an app opens its listing.
+**Planned** · In Backstage, you’ll be able to choose which updates reach you
+through World App or email. You can set quiet hours and mute individual Vibes.
+Adding an email address for notifications is optional. It won’t sign you in or
+subscribe you to a newsletter.
 
-Try a sample RunPal route or change the radius of a sample Safety Alerts area.
-In the photo concept, add one picture from your device to the sample run to
-see them together. The photo stays on your device until you close the preview.
-This does not link a Photos account. No preview publishes a moment, spends
-energy, or changes your settings.
+A reminder can tell you when a Vibe starts or when plans change. Afterward,
+you can review your own Moments and choose what goes into the recap.
+Opening an invitation from a notification won’t automatically join the Vibe.
+The usual rules about who can see each Moment still apply.
 
-Tap the music note to start the six-track lightshow. You can keep browsing
-apps while the music plays.
+You can also choose a weekly email, a look back at the year, or a reminder
+of a Moment from this day in a past year. Nearby public Vibe alerts use an
+area you choose.
 
-### Connected apps today
+## SPACE and connected apps
 
-**RunPal, a running app, is the first — and it is live.** Once connected, a
-finished run arrives as a moment with its route drawn on the map, so something
-you did somewhere else lands on your map without you retelling it. Nothing
-arrives unless you connect RunPal yourself, and you decide which world its
-moments land in — public SKY, your connections on LAND, or private DEEP. LAND
-is the starting point, so an imported moment is shared with the people you've
-connected with rather than with everyone. As with anything you post, the first
-time a run comes across it costs one energy credit — the daily fuel explained
-in **[The economy](/the-economy)** — and later updates to that same run are
-free. Disconnecting stops anything new arriving, and the moments already on
-your map stay yours.
+**Live** · SPACE is the place to discover and manage authorized apps. Imported
+Moments appear on Earth with their own SKY, LAND, or THE DEEP audience. SPACE
+is also available as a map filter.
 
-More apps are planned. The list is worth arguing about — if there's one you
-want, say so via [Contribute](/contribute).
+In the app directory, **Available** means usable now, **Planned** means on this
+roadmap, and **Wishlist** means under consideration. Guests can browse listings
+and sample previews without changing their map, connecting an account, posting,
+or spending energy. Previewing a photo app does not require access to your photos.
+
+RunPal is the first live connection. After you connect it, a completed run can
+arrive as a Moment with its route. You choose its audience. LAND is the default.
+The first import of a run costs one energy credit. Later updates to that run are
+free. Disconnecting stops new imports, while existing Moments remain.
+
+The music control can start the six-track lightshow while you browse. More app
+connections are planned. Share requests through [Contribute](/contribute).
 
 ### Map filter drawer
 
-One drawer decides what the map and its lists show. It keeps choices together
-without changing what any moment or vibe means:
+The drawer changes your view only. It does not change a record's audience or
+privacy.
 
-- **Visibility** starts with SPACE, then lets you choose SKY, LAND, and DEEP.
-- **People** choices apply to both moments and vibes, plus any released
-  upcoming items that are available to you.
-- **Apps** stay editable even when SPACE is off, so you can set them up before
-  bringing their items into view.
-- **Map style** sits in the same drawer.
+- **Visibility** selects SPACE, SKY, LAND, and THE DEEP.
+- **People** filters Moments and Vibes by people and availability.
+- **Apps** remain editable even when SPACE is hidden.
+- **Map style** is in the same drawer.
 
-Choose **Apply** to use the changes. **Close** discards changes that have not
-been applied. These are view choices only: they never change a record's
-privacy, its audience, or what anyone else can see.
+Choose **Apply** to use changes. **Close** discards changes that were not
+applied.
 
-### Future exploration: gatherings without a place
+### Virtual gatherings
 
-**Not live.** A future expansion could use SPACE for virtual gatherings that
-are not tied to a physical point, with social relationships taking the place of
-distance. That idea still needs its own audience, moderation, lifecycle, and
-map design. It is not part of today's connected-app SPACE and would not silently
-replace SKY, LAND, or DEEP as the privacy model.
+**Under consideration** · SPACE may eventually support gatherings without a
+physical place. That idea still needs its own audience, moderation, lifecycle,
+and map design. It will not change the SKY, LAND, or THE DEEP privacy model.
 
 ## Crews
 
-Basic **[crews](/how-it-works/crews)** are live: create one, invite people, join,
-and bail. Shared ownership, crew wallets, and member-approved earnings splits are
-still ahead.
+**Live** · You can create a [crew](/how-it-works/crews), invite people, join, and
+leave.
+
+**Planned** · Shared ownership, crew wallets, and member-approved earnings
+splits.
 
 ## Light mode
 
-**Not live.** The app is dark on every phone today. A light mode was briefly
-available and was taken back out, because on real phones in real light too many
-screens were harder to read than the dark ones they replaced. It is being worked
-on again, and it will come back when it is genuinely better to look at rather
-than merely available. There is no date.
+**Planned** · The app is dark today. Light mode is being worked on again, with no
+release date.
 
 ---
 
-*Have thoughts on any of this? This roadmap is community-editable — open a
-suggestion via [Contribute](/contribute).*
+Have a suggestion? This roadmap is community-editable. Use
+[Contribute](/contribute).

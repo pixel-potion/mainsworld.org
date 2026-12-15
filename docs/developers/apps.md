@@ -9,7 +9,7 @@ This catalog shows every app represented in SPACE. A listing is not an activated
 | App | Status | API availability | SPACE areas | Summary |
 | --- | --- | --- | --- | --- |
 | [RunPal](https://runpal.fit/) | Connected | None | moments | A connected running partner represented in Moments. |
-| [Safety Alerts](https://mains.world/how-it-works/safety-alerts) | First Party | Not Applicable | mains | A Main's World safety capability represented in Mains. |
+| [Safety Alerts](https://mainsworld.org/how-it-works/safety-alerts) | First Party | Not Applicable | mains | A Main's World safety capability represented in Mains. |
 | [Apple Photos](https://www.icloud.com/photos/) | Coming Soon | None | moments | A future connection for camera-roll memories in Moments. |
 | [Discord](https://discord.com/) | Coming Soon | None | crews | A future connection for Discord communities in Crews. |
 | [Instagram](https://www.instagram.com/) | Coming Soon | None | moments, mains | A future connection for shared photos and posts in Moments and Mains. |

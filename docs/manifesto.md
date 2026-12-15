@@ -1,67 +1,64 @@
 ---
 sidebar_position: 3
 title: Manifesto
-description: What we believe and the world we're building.
+description: Everyone is a Main. We want technology to help people see how they shape each other's lives and choose what they share.
 ---
 
 # Manifesto
 
-Something has quietly gone wrong with being online.
+Two photos of a community garden, taken through the same gap in the fence.
 
-We were promised connection. We got feeds built to keep us scrolling. We were
-promised a global village, and got a place where you can't always tell who's a
-person and who's a machine wearing a person's face. The tools meant to bring us
-together started measuring us instead — counting our attention, selling it, and
-calling that community.
+In March, a row of wooden stakes and a spool of string. In July, tomato
+vines so thick you can barely see the stakes.
 
-It doesn't have to be this way. So we're building something else.
+There's nobody in either picture. But you know who saved the seeds, who
+watered while you were away and who gave you your first taste of a tomato
+still warm from the sun.
+
+**Everyone is a Main.** The neighbor who taught you to grow tomatoes has
+a story of their own. So does the person who taught them. There are no
+background characters here.
 
 ## What we believe
 
-**Everyone online should be a real person.** Not a bot, not a farm, not a
-stranger's second face. Just people.
+We want to see how our lives change because of the people we meet. Where did
+we first cross paths? What did we do together? Who helped me get here, and
+when did I last tell them?
 
-**You can be real and still be private.** You shouldn't have to hand over your
-name, your face, or your data to have a seat at the table. Being anonymous should
-never mean being surrounded by fakes.
+Being expected to keep up with everyone can leave you feeling far away from
+the people you miss. And when a feed keeps showing you more of what held your
+attention yesterday, it gets harder to see beyond your own circle.
 
-**Connecting is the point** — and the kindest thing an app can do is help you
-connect, then let you go live your life. Not keep you.
+We want you to be able to look around a place, hear from someone you wouldn't
+have thought to follow, then put your phone away. **The kindest thing an app
+can do is help you connect, then let you go live your life.**
 
-**A moment matters most when it's true:** a real person, in a real place, at a
-real time. Not content to be optimized. A memory to be kept.
+## Your world is yours to share
 
-**The only thing worth counting is genuine appreciation between people** — and it
-should only ever be given, never taken, and never faked.
+A photo you send to a friend can give away where someone lives. The person
+beside you may have a good reason to stay out of a public picture. We owe each
+other the courtesy of asking.
 
-**Attention is not care. Reach is not friendship. A number is not a life.**
+We owe you a clear answer about who can see what you share. You should be able
+to change your mind, bring things back into a smaller circle and leave without
+having to plead your case.
+
+In a public space, we have a greater responsibility for what we put in front of
+strangers. We want real people sharing things that happened. Being able to
+recognize a person while protecting their privacy matters. So does admitting
+the limits of what we can verify about a photo, its date or its location.
 
 ## The world we're building
 
-Main's World is our answer: a map for moments made by people, with privacy built
-in. We are working toward stronger, privacy-preserving human verification; today
-wallet sign-in proves wallet control, and verification is recorded separately. A
-place you visit to find your people — across time, across distance — not a place
-designed to hold on to you.
+Your friends already have their own ways of staying in touch. Your runs,
+photos and plans may live in different apps. Main's World is our attempt to
+bring the pieces you choose together, without asking your circle to move first.
 
-We call this kind of place a **SHIP: a Secure Human Interaction Protocol.** It's a
-small idea with a large consequence. If people can be recognized as human without
-giving up privacy, everything built on top of that can be warmer, calmer, and more
-honest.
+We call the principles behind that idea [SHIP](/what-is-ship). We hope other
+people build on them, too.
 
-None of this is nostalgia for an internet that never existed. It's a wager that
-the next one can be better — quieter where it should be quiet, generous where it
-should be generous, and human all the way down.
+If you open the map, remember who made a difference and call them, that's a
+good day for Main's World.
 
-## Come as you are
-
-The internet can be good for people again. We think that's worth building, and
-worth building in the open — which is why even these words are yours to improve.
-
-If any of this sounds like the world you want to be part of, there's a place for
-you here. You're a Main. Welcome.
-
----
-
-*This manifesto is community-editable, like everything on this site. Help shape
-it — see [Contribute](/contribute).*
+[See how sharing works today](/how-it-works/the-worlds) or
+[help shape this manifesto](/contribute).

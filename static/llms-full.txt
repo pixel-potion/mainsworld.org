@@ -40,7 +40,7 @@ A merged manifest changes a public listing only. It never grants credentials, ca
 ## SPACE catalog (2026-08-29)
 
 - RunPal (runpal): Connected; API: None; SPACE: moments; https://runpal.fit/
-- Safety Alerts (alerts): First Party; API: Not Applicable; SPACE: mains; https://mains.world/how-it-works/safety-alerts
+- Safety Alerts (alerts): First Party; API: Not Applicable; SPACE: mains; https://mainsworld.org/how-it-works/safety-alerts
 - Apple Photos (photos): Coming Soon; API: None; SPACE: moments; https://www.icloud.com/photos/
 - Discord (discord): Coming Soon; API: None; SPACE: crews; https://discord.com/
 - Instagram (instagram): Coming Soon; API: None; SPACE: moments, mains; https://www.instagram.com/

@@ -388,7 +388,7 @@ test('rejects private machine targets while preserving reviewed public and human
     'approved.md': [
       '[Open Main\'s World](https://mains.world)',
       '[Open SPACE](https://mains.world/space)',
-      '[Safety](https://mains.world/how-it-works/safety-alerts)',
+      '[Safety](https://mainsworld.org/how-it-works/safety-alerts)',
       '[Developer guide](https://mainsworld.org/developers/api)',
       '[OpenAPI](/api/connectives/v1/openapi.json)',
       '[Discord example](/api/connectives/v1/discord-connected-group-membership.json)',
@@ -423,7 +423,9 @@ test('applies a default-private product and root-relative route allowlist', () =
     'https://mains.world/map?lat=41.88&lng=-87.63',
     'https://mains.world/?private=1',
     'https://mains.world/space#today',
+    'https://mains.world/how-it-works/safety-alerts',
     'https://mains.world/how-it-works/safety-alerts/',
+    '/your-main-on-chain#unreviewed',
     'https://mains.world.:443/space',
     'https://user@mains.world/space',
     'wss://mains.world/connectives/v1',
@@ -445,7 +447,7 @@ test('applies a default-private product and root-relative route allowlist', () =
     'approved.md': [
       '[Product](https://mains.world)',
       '[SPACE](https://mains.world/space)',
-      '[Safety](https://mains.world/how-it-works/safety-alerts)',
+      '[Safety](https://mainsworld.org/how-it-works/safety-alerts)',
       '[Contribute](/contribute#what-belongs-here)',
       `[Built asset](${publicBuildPaths().find((path) => path.startsWith('/assets/'))})`,
       '[Snapshot](/api/connectives/v1/openapi.json)',

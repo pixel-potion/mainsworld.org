@@ -1,0 +1,120 @@
+[
+  {
+    "country": "Argentina",
+    "reference": "https://www.argentina.gob.ar/cnv/registro-de-proveedores-de-servicios-de-activos-virtuales",
+    "ripio": true
+  },
+  {
+    "country": "Australia",
+    "reference": "https://www.austrac.gov.au/industry-and-business/austrac-online/austrac-online-guides-and-resources/austrac-online-user-guides/user-guide-register-us"
+  },
+  {
+    "country": "Brazil",
+    "reference": "https://www.bcb.gov.br/detalhenoticia/20918/nota?s=08"
+  },
+  {
+    "country": "Canada",
+    "reference": "https://info.securities-administrators.ca/nrsmobile/nrssearch.aspx"
+  },
+  {
+    "country": "Chile",
+    "reference": "https://www.cmfchile.cl/cmf/principal/Entidades-Fiscalizadas/Fintec/Registro-de-Prestadores-de-Servicios-Financieros/"
+  },
+  {
+    "country": "Colombia",
+    "reference": "https://www.superfinanciera.gov.co/publicaciones/10115324/que-son-los-activos-digitales-o-criptoactivos/",
+    "ripio": true
+  },
+  {
+    "country": "France",
+    "reference": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica"
+  },
+  {
+    "country": "Germany",
+    "reference": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica"
+  },
+  {
+    "country": "Ghana",
+    "reference": "https://sec.gov.gh/press-release-official-announcement-of-virtual-asset-sandbox-participants/"
+  },
+  {
+    "country": "India",
+    "reference": "https://fiuindia.gov.in/"
+  },
+  {
+    "country": "Indonesia",
+    "reference": "https://ojk.go.id/en/fungsi-utama/itsk/perizinan-itsk-aset-keuangan-digital-aset-kripto/default.aspx"
+  },
+  {
+    "country": "Italy",
+    "reference": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica"
+  },
+  {
+    "country": "Japan",
+    "reference": "https://www.fsa.go.jp/en/regulated/licensed/en_kasoutuka.pdf"
+  },
+  {
+    "country": "Kenya",
+    "reference": "https://www.cma.or.ke/tbuilder-layout-part/regulatory-framework-regulations/"
+  },
+  {
+    "country": "Malaysia",
+    "reference": "https://www.sc.com.my/regulation/guidelines/recognizedmarkets/list-of-registered-digital-asset-exchanges"
+  },
+  {
+    "country": "Mexico",
+    "reference": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRITF.pdf",
+    "ripio": true
+  },
+  {
+    "country": "Nigeria",
+    "reference": "https://www.sec.gov.ng/for-investors/sec-nigeria-clears-additional-vasps-for-accelerated-regulatory-incubation-programme/"
+  },
+  {
+    "country": "Peru",
+    "reference": "https://www.smv.gob.pe/Uploads/COMUNICADO_Criptomoneda_ICO2021.pdf"
+  },
+  {
+    "country": "Philippines",
+    "reference": "https://www.bsp.gov.ph/lists/directories/attachments/19/vasp.pdf"
+  },
+  {
+    "country": "Poland",
+    "reference": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica"
+  },
+  {
+    "country": "Portugal",
+    "reference": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica"
+  },
+  {
+    "country": "Singapore",
+    "reference": "https://eservices.mas.gov.sg/fid/institution?activity=Digital+Payment+Token+Service"
+  },
+  {
+    "country": "South Africa",
+    "reference": "https://www.fsca.co.za/"
+  },
+  {
+    "country": "South Korea",
+    "reference": "https://www.fsc.go.kr/eng/pr010101/86533"
+  },
+  {
+    "country": "Spain",
+    "reference": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica"
+  },
+  {
+    "country": "Uganda",
+    "reference": "https://fia.go.ug/list-of-registered-accountable-persons/"
+  },
+  {
+    "country": "United Arab Emirates",
+    "reference": "https://www.vara.ae/en/licenses-and-register/public-register/"
+  },
+  {
+    "country": "United Kingdom",
+    "reference": "https://www.fca.org.uk/firms/cryptoassets/who-needs-register"
+  },
+  {
+    "country": "United States"
+  }
+]

@@ -1,213 +1,145 @@
 ---
 sidebar_position: 6
 title: Your $MAIN on-chain
-description: What happens after you claim $MAIN to your wallet — seeing it, swapping it, sending it, and using it outside Main's World.
+description: Claim earned $MAIN from the Vault, check a pending claim and verify the official World Chain addresses.
 ---
+
+import CopyValue from '@site/src/components/CopyValue';
 
 # Your $MAIN on-chain
 
-Claiming turns the $MAIN you earned inside Main's World into a real token in
-your own wallet, on a public blockchain called World Chain. From that moment it
-is yours in the fullest sense: Main's World cannot take it back, freeze it, or
-see anything special about it. It also means Main's World can no longer help
-you if it goes somewhere you didn't intend — on a blockchain there is no "undo"
-and no customer support line that can reverse a transfer.
+Claiming moves earned $MAIN from Main's World to your World Money wallet on
+World Chain. You can keep it there. Selling it or withdrawing local currency
+takes separate steps and may be unavailable where you live.
 
-This page is the map for that territory. Everything below is factual and
-verifiable; none of it is financial advice. What you do with your $MAIN —
-spend, save, swap, or simply hold it — is your decision to make, and the point
-of this page is that you make it knowing how the pieces work.
+Once issued, the transfer is public and permanent. You can't deposit the
+tokens back into your in-app balance. [Check the official addresses](#official-addresses)
+before using another app.
 
-## The addresses that matter
+## How to claim
 
-Every fact on this page hangs off a handful of addresses. Verify anything you
-see elsewhere against this table — it is the official source.
+1. Open Main's World in [World Money](/how-it-works/signing-in) on your phone.
+   In **Backstage**, find **Your Energy** and choose **The Vault**.
+2. If prompted, choose **Unlock the Vault**. You need Orb verification on the
+   wallet you signed in with. If the check fails, confirm your verification in
+   World Money and reopen the Vault.
+3. Choose a whole amount of at least 1 earned $MAIN. **Max** selects all
+   available whole units. If you have 2.5 $MAIN and claim 2, you keep 0.5 in
+   the app. [Energy credits](/the-economy#two-balances) stay in the app.
+4. Choose **Claim to Wallet**. Each unit you claim becomes one $MAIN in your
+   own wallet. Main's World charges no claim fee. You never need to enter a
+   destination address to claim.
 
-| Thing | Value |
-| --- | --- |
-| Network | World Chain (chain ID **480**) |
-| $MAIN token contract | `0xe734c938260e5E96088EE36110b0dFf1AeFF528e` |
-| $MAIN decimals | 18 |
-| USDC token contract (bridged; often shown as "USDC.e") | `0x79A02482A880bCE3F13e09Da970dC34db4CD24d1` |
-| USDC decimals | 6 |
-| Block explorer | [worldscan.org](https://worldscan.org/token/0xe734c938260e5E96088EE36110b0dFf1AeFF528e) |
-| Public RPC endpoint | `https://worldchain-mainnet.g.alchemy.com/public` |
+## Finding your balance
 
-A block explorer is a public website that shows every transaction on a
-blockchain. Anyone can look up any address — including yours. That cuts both
-ways, and the privacy section below explains how.
+If your in-app balance went down, reopen **The Vault** and check the
+**Claim Log** before submitting another claim.
 
-## Where your balance lives
+- **Queued** means the amount has left your in-app balance and is waiting
+  to be issued. While it's queued, you can tap the **×** beside the claim
+  to cancel it.
+- **Cancelled** means that amount went back to your earned balance.
+- **Minted** means the Vault has marked the claim as sent. You can no
+  longer cancel it. World Chain may still be confirming the transaction.
+  If **Minted** has a link, tap it to check the status on Worldscan, a
+  public record of activity on World Chain.
 
-**In World App.** Your claimed $MAIN sits in your World App wallet — the same
-wallet you use to sign in to Main's World. Open the Wallet tab to see your
-tokens. World App curates which tokens it displays by name and logo, and a
-newly launched token may appear as an unrecognized token, or not appear in the
-list at all, until World adds it. Your balance is real either way — the wallet
-display is a label, not the ledger.
+A wallet can take time to show a new token or label it unrecognized.
+If there's no transaction link, search for your own wallet address on
+[Worldscan](https://worldscan.org) and compare the token's contract address
+with the [official $MAIN contract](#official-addresses).
 
-**On the explorer.** The ground truth is always the explorer: search for your
-wallet address on [worldscan.org](https://worldscan.org) and the token balance
-is there, whatever any app chooses to display.
+If the transaction failed or you can't account for a claim, contact
+[Main's World support](mailto:hello@mains.world) with the date, amount and
+status. Never send your recovery phrase.
+
+## Can I turn $MAIN into cash?
+
+Main's World doesn't buy back $MAIN or offer bank withdrawals. A **swap**
+trades $MAIN for another token. A **withdrawal** to a bank requires a
+provider that accepts the asset on that network and serves your account.
+Check [country availability](/country-availability) first.
 
 ## Swapping $MAIN
 
-Swapping means trading one token for another through a liquidity pool — a pot
-of two tokens that anyone can trade against, with the price set automatically
-by the ratio between them.
+The [Uniswap pool on World Chain](https://app.uniswap.org/explore/pools/worldchain/0x3bdd52d0f613331250ebedc80746b9f42fe45e0551805443cb487efeace0c45f)
+pairs $MAIN with bridged USD Coin (USDC.e). Uniswap displays it as **USDC**.
+Check both contracts below. Another token with the same name can have a
+different address.
 
-A $MAIN pool exists on Uniswap, the most widely used decentralized exchange:
-
-| Pool | Detail |
-| --- | --- |
-| Pair | MAIN / USDC |
-| Venue | Uniswap v4 on World Chain |
-| Fee tier | 0.038% |
-| Pool ID | `0x3bdd52d0f613331250ebedc80746b9f42fe45e0551805443cb487efeace0c45f` |
-| Live stats | [GeckoTerminal](https://www.geckoterminal.com/world-chain/pools/0x3bdd52d0f613331250ebedc80746b9f42fe45e0551805443cb487efeace0c45f) |
-
-**The one thing to understand before your first swap: this pool is young and
-small.** In a small pool, even a modest trade moves the price against you —
-this is called price impact, and the swap screen shows it before you confirm.
-Swap a little at a time, read the price impact number, and never confirm a
-swap whose received amount surprises you.
-
-Two ways to swap:
-
-- **Inside World App, using a swap mini app.** This works today, and Mains have
-  already done it. World App's own built-in **Swap** will not find $MAIN — that
-  feature carries a fixed list of four tokens (WBTC, WLD, WETH and USDC), gives
-  you nowhere to type a contract address, and cannot reach the kind of pool
-  $MAIN trades in. No amount of waiting changes that screen.
-
-  Other swap mini apps inside World App can reach it, because they accept a
-  contract address and route to the pool directly. **DNA** is the one we have
-  confirmed working — real swaps of $MAIN have gone through it from World App
-  wallets. **Holdstation** also supports the kind of pool $MAIN uses. Open
-  either from the World App store, paste the $MAIN contract address from the
-  table above, and trade as you would any other token.
-
-  If you use a different app, the test is simple: it must let you enter a
-  contract address, and it must show you a price once you do. An app that
-  cannot find $MAIN by address cannot trade it.
-- **On Uniswap directly.** [app.uniswap.org](https://app.uniswap.org) supports
-  World Chain. Connect a wallet, choose World Chain as the network, and paste
-  the $MAIN contract address into the token selector the first time — Uniswap
-  will remember it afterwards.
-
-A mini app that swaps for you is a third party, not Main's World. Check that the
-token you are about to receive is the contract address on this page before you
-confirm anything, and start with an amount you would not mind losing while you
-learn a new tool.
-
-Turning $MAIN into money you can spend generally takes two steps: swap $MAIN
-for USDC (a stablecoin pegged to the US dollar), then move the USDC wherever
-you off-ramp — an exchange, a card, or a service that pays out to your bank.
-Which off-ramp fits you depends on your country and is beyond what this page
-can decide for you; the FAQ's
-[country availability](/country-availability) page is a starting point.
+A pool holds tokens available for trades. When it has little to offer, even
+a small trade can change the price sharply. This is called **price impact**.
+A displayed price doesn't guarantee you can sell your balance. Check the
+minimum you'll receive, fees and price impact before confirming. You can
+lose money.
 
 ## Sending $MAIN
 
-You can send $MAIN to any World Chain address: another Main, your own second
-wallet, or an exchange deposit address.
+**Never send funds to a token contract or pool ID.** Use the recipient's
+wallet or deposit address.
 
-- **From World App**, use the wallet's send flow as you would for any token.
-- **The first time you send to any new address, send a tiny test amount
-  first** and confirm it arrives before sending the rest. A blockchain
-  transfer to a wrong address is gone — there is nobody who can bring it back.
-- **Only send to addresses on World Chain.** An exchange's Ethereum deposit
-  address is not automatically a World Chain address; sending tokens on the
-  wrong network is one of the most common ways people lose them. Check that
-  the destination explicitly supports World Chain before sending.
+- Confirm the recipient accepts **$MAIN on World Chain**. For an exchange,
+  check that its deposit screen explicitly lists both. If either is missing
+  or unclear, stop. The same check applies to USDC.e.
+- Check the address, network and any deposit minimum. Send a small test
+  amount that meets the minimum and confirm it arrived before sending more.
+- Sending the wrong asset or using the wrong address or network can lead
+  to permanent loss.
 
-## Using MetaMask (or another external wallet)
+## Official addresses
 
-MetaMask does not know about World Chain out of the box. Two one-time steps
-fix that: add the network, then import the tokens.
+Use **World Chain** (network ID **480**). A contract address identifies a
+token. Compare the entire value, even when a wallet shows a familiar symbol.
 
-**Add World Chain to MetaMask.** In MetaMask choose *Add network* → *Add a
-network manually* and enter:
+<CopyValue label="$MAIN contract" value="0xe734c938260e5E96088EE36110b0dFf1AeFF528e" />
 
-| Field | Value |
-| --- | --- |
-| Network name | World Chain |
-| RPC URL | `https://worldchain-mainnet.g.alchemy.com/public` |
-| Chain ID | `480` |
-| Currency symbol | `ETH` |
-| Block explorer URL | `https://worldscan.org` |
+[$MAIN on Worldscan](https://worldscan.org/token/0xe734c938260e5E96088EE36110b0dFf1AeFF528e) · 18 decimal places
 
-**Import the tokens.** MetaMask only shows tokens it has been told about. On
-the World Chain network, choose *Import tokens* and paste the $MAIN contract
-address from the table above; the symbol and decimals fill in by themselves.
-Do the same with the USDC address if you plan to hold USDC there. You can
-copy both addresses from this page or from the token's page on
-[worldscan.org](https://worldscan.org/token/0xe734c938260e5E96088EE36110b0dFf1AeFF528e) —
-never from a search result or a message someone sent you.
+<CopyValue label="Bridged USDC (USDC.e) contract" value="0x79A02482A880bCE3F13e09Da970dC34db4CD24d1" />
 
-**Gas.** Transactions on World Chain cost a small fee paid in ETH — the
-network's native currency, listed in the table above. World App covers this
-for you invisibly; an external wallet like MetaMask does not, so you need a
-small amount of ETH on World Chain (a few dollars' worth is plenty) before
-MetaMask can send anything. You can bridge ETH to World Chain with the
-[Superbridge](https://superbridge.app/world-chain) or buy it on an exchange
-that supports World Chain withdrawals.
+[USDC.e on Worldscan](https://worldscan.org/token/0x79A02482A880bCE3F13e09Da970dC34db4CD24d1) · 6 decimal places
 
-## Privacy: what claiming reveals
+## Privacy
 
-Inside Main's World you are only ever a pseudonym — the app never shows anyone
-your wallet address. The blockchain works the other way: **every transfer,
-swap, and balance on World Chain is public, forever, attached to your
-address.** Nobody looking at the chain knows the address is you — until you
-connect it to your identity somewhere, for example by posting it publicly or
-using it with a service that knows your name.
-
-If that matters to you, treat your address like a return address on an
-envelope: fine to share deliberately, unwise to broadcast. Claiming itself
-does not announce anything — but what you do on-chain afterwards is visible
-to anyone who looks.
-
-## Providing liquidity
-
-The MAIN/USDC pool is not owned by anyone — Uniswap pools are open
-infrastructure. Anyone can deposit tokens into the pool and earn a share of
-the 0.038% fee on every swap that routes through it, proportional to their
-share of the pool. Deepening the pool makes prices steadier for everyone:
-the more liquidity, the less any single trade moves the price.
-
-To add liquidity: open [app.uniswap.org](https://app.uniswap.org), switch to
-World Chain, choose *Pool* → *New position*, select USDC and $MAIN (pasting
-the contract addresses from the table the first time), pick the 0.038% fee
-tier to join the existing pool, and choose a price range your deposit will be
-active in.
-
-Understand what you are signing up for before you do:
-
-- **Liquidity providing has its own risk**, separate from simply holding.
-  When the price moves, the pool automatically sells the token that rose and
-  accumulates the one that fell — so you can end up worse off than if you had
-  just held both tokens. This is usually called impermanent loss, and it is
-  larger the more the price moves.
-- **This pool is new and small**, and $MAIN's price history is days old.
-  Fee income depends entirely on trading volume, which nobody can promise.
-- Anyone can also create *additional* pools — other fee tiers, other pairs —
-  permissionlessly on Uniswap. A new pool competes for the same trades, so
-  most tokens are best served by liquidity concentrating in one pool rather
-  than spreading across many.
-
-Main's World itself never mints $MAIN for liquidity and never sells $MAIN —
-every token in every pool was first earned by a Main and claimed. That is
-verifiable on the explorer: the contract's full mint history is public.
+Main's World uses a pseudonym. Anyone who connects your wallet address to
+you can see its public balances and transactions. Deleting an account
+can't remove a blockchain record. Avoid posting your address or transaction
+link in public support threads.
 
 ## Safety checklist
 
-- Your wallet's **recovery phrase is the wallet**. Anyone who has it has your
-  tokens. No app, admin, or support person will ever legitimately ask for it.
-- **Verify contract addresses from this page or the explorer**, never from
-  messages, search ads, or people offering help you didn't ask for. Scam
-  tokens with familiar names are cheap to create.
-- **Test sends with small amounts** to every new address.
-- **Read the price impact** before confirming a swap in a small pool.
-- If someone contacts you first about your $MAIN — to help you claim, swap,
-  or "verify" it — assume it is a scam. Main's World will never contact you
-  about your tokens.
+- Keep your recovery phrase private. Nobody needs it to help with a claim.
+- Ignore unsolicited offers to help you verify, claim or trade.
+- Verify the exact asset, network and recipient before sending anything.
+
+## External wallets
+
+If your wallet needs manual network settings, use **World Chain**, chain
+ID **480**, currency symbol **ETH** (ether) and [Worldscan](https://worldscan.org)
+as the block explorer. The remote procedure call (RPC) endpoint lets your
+wallet connect to the network.
+
+<CopyValue label="Public RPC endpoint" value="https://worldchain-mainnet.g.alchemy.com/public" />
+
+Import the [official contract](#official-addresses) to display the balance
+at that wallet address. Importing a token doesn't move funds between wallets.
+Sending or trading from an external wallet may require ETH on World Chain
+for network fees, also called gas.
+
+## Providing liquidity
+
+The [Uniswap v4 pool](https://app.uniswap.org/explore/pools/worldchain/0x3bdd52d0f613331250ebedc80746b9f42fe45e0551805443cb487efeace0c45f)
+uses a **0.0375%** swap fee. Some services round this figure. Use the pool
+identifier to check that you're looking at the same market.
+
+<CopyValue label="Uniswap v4 pool ID" value="0x3bdd52d0f613331250ebedc80746b9f42fe45e0551805443cb487efeace0c45f" />
+
+Supplying tokens to a pool can earn a share of trading fees. Earnings
+depend on trading volume and your share of active liquidity. A position
+[outside its price range](https://support.uniswap.org/hc/en-us/articles/32514988932877-What-does-out-of-range-liquidity-mean)
+earns no fees. Price changes can leave you with less value than holding
+the two tokens separately, a risk called impermanent loss.
+
+Main's World doesn't sell $MAIN or mint it to fund liquidity. Third-party
+services set their own terms. This guide is for information only and does
+not provide financial advice.

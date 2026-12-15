@@ -1,3 +1,5 @@
+import {existsSync} from 'node:fs';
+import {join, relative, sep} from 'node:path';
 import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
@@ -12,7 +14,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   title: "Main's World",
   tagline:
-    'A map for sharing moments, gatherings, and appreciation — a SHIP, a Secure Human Interaction Protocol.',
+    'Explore the places and people that shape your life.',
   favicon: 'img/favicon.svg',
 
   // Brand assets are the real ones from the app (public/ in the MW repo), so
@@ -46,6 +48,18 @@ const config: Config = {
 
   onBrokenLinks: 'throw',
   markdown: {
+    // Keep generated docs untouched. New topics inherit the site artwork
+    // until a matching cover exists. An editor can still specify an image.
+    async parseFrontMatter({defaultParseFrontMatter, ...params}) {
+      const parsed = await defaultParseFrontMatter(params);
+      const file = relative(join(__dirname, 'docs'), params.filePath);
+      const id = file.split(sep).join('/').replace(/\.mdx?$/, '');
+      const image = `/img/share/${id}-v1.jpg`;
+      if (!id.startsWith('..') && existsSync(join(__dirname, 'static', image))) {
+        parsed.frontMatter.image ??= image;
+      }
+      return parsed;
+    },
     hooks: {
       onBrokenMarkdownLinks: 'warn',
     },
@@ -75,7 +89,7 @@ const config: Config = {
   ],
 
   themeConfig: {
-    image: 'img/og.png',
+    image: 'img/share/index-v1.jpg',
     colorMode: {
       respectPrefersColorScheme: true,
     },

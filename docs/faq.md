@@ -1,130 +1,119 @@
 ---
 sidebar_position: 2
 title: FAQ
-description: Common questions about Main's World, answered plainly.
+description: Quick answers about guest access, sharing, verification, account deletion and energy credits.
 ---
 
 # Frequently asked questions
 
-### Is Main's World free?
+### Do I have to download something?
 
-Yes. You get a fresh batch of energy credits every day at no cost. There's an
-optional small top-up for extra voice on a busy day, but you never have to pay to
-take part.
-
-### Do I have to give my name or email?
-
-No — and you can't, because Main's World never asks. Signing in proves control
-of your World Money wallet without sharing a name or email. See
-[the worlds & privacy](/how-it-works/the-worlds).
-
-### Does signing in verify that every Main is human?
-
-No. Signing in with World Money proves control of a wallet; it does not by itself
-prove personhood or uniqueness. Main's World records verification separately,
-and the stats page distinguishes Orb verification, other recorded verification,
-and wallet sign-in only. Orb verification is required only for Vault claims.
-
-### Can I message people?
-
-Not right now. A button that opened a conversation in **World Chat** — World
-App's end-to-end encrypted messenger — was removed in August 2026, because the
-way it reached World Chat needed rebuilding rather than patching. What hasn't
-changed is the rule it was built on: nobody here can be cold-messaged by a
-stranger. See [the worlds & privacy](/how-it-works/the-worlds).
-
-### Is my data being sold or used for ads?
-
-No. Main's World has no advertisers — the people using it are who it's for, not
-the product being sold. There's no name or email to sell in the first place.
-
-### What makes a "moment" different from a normal post?
-
-A moment is anchored to a real **place** and a real **time**. That's what turns
-Main's World into a map you can travel through — you can rewind to see what
-happened somewhere earlier. See [Moments](/how-it-works/moments).
-
-### Can people post AI-generated pictures?
-
-Not to the public map, if we can tell. Moments headed for the public world are
-checked, and a picture that says in its own file data that a generator made it —
-or that plainly looks generated — is turned away. It can still go to your
-connections or stay private.
-
-It's a filter, not a guarantee: a determined person can strip that data out, and
-no one can tell a generated picture from a real one every time. The honest
-version is that the public map is meaningfully cleaner, not certain. See
-[Moments](/how-it-works/moments).
-
-### What is $MAIN? Can I cash it out?
-
-$MAIN is the currency an eligible thumbs up can earn you on a moment you authored
-or were tagged in, or on a comment you wrote. Orb-verified wallets can claim it
-on-chain through the Vault today. Since August 25, 2026 a first public trading
-pool for $MAIN exists on World Chain, so claimed $MAIN can be swapped — the
-pool is young and small, and [Your $MAIN on-chain](/your-main-on-chain)
-explains what to know before trying it. See [the economy](/the-economy).
-
-### Can I buy my way to the top?
-
-No. You can buy energy credits (voice), but you can't buy $MAIN. You can
-appreciate your own moment, but it never pays **you** $MAIN. If other Mains are
-tagged, they can receive its split; only another Main's appreciation can pay the
-moment's author.
+You can [explore the public map](https://mains.world) in a browser.
+To post, react or join a Vibe, sign in with [World Money](https://world.org/world-money),
+formerly World App. Main's World runs inside it as a mini app.
+[Getting started](/how-it-works/getting-started) takes you through the steps.
 
 ### Can I use Main's World on my computer?
 
-Yes. Open [mains.world](https://mains.world) in a browser and choose **LOG IN**.
-The square code that appears can be scanned with World Money on your phone;
-approve it there and the computer signs in. Topping up credits and the Vault
-stay on your phone, because they need World Money itself. Only ever approve a
-code you can see on your own screen — see [Signing in](/how-it-works/signing-in).
+Yes. Choose **LOG IN** on the map and scan the code with World Money on your
+phone. Only approve a code from your own screen. Check that all four characters
+match. [Signing in](/how-it-works/signing-in) explains which actions require
+your phone.
 
-### Does Main's World have a light mode?
+### Is Main's World free?
 
-Not at the moment. The app is dark whatever your phone is set to, and there is
-no theme setting to change it.
+Yes. You get ten free energy credits a day. You can buy more or wait for the
+next refill. [The economy](/the-economy) explains which actions use credits.
 
-A light mode was briefly available and has been taken back out. It was not
-ready: on real phones, in real light, too many screens were harder to read than
-the dark ones they replaced. Shipping a half-finished version of it would have
-made the app worse for everyone who tried it, so it has gone back to being
-worked on rather than staying available.
+### What makes a Moment different from a normal post?
 
-The dark palette is not only a fallback, though. The worlds are drawn in a night
-palette, and that is the look the map is designed around — the same dark-map
-pairing most map apps offer.
+Each [Moment](/how-it-works/moments) has a place and a time. Find a spot on
+the map and use the filmstrip to see what people shared there over time.
 
-Text and controls are checked against the contrast levels in the Web Content
-Accessibility Guidelines, so labels, counts and timestamps stay readable instead
-of fading into the surface behind them.
+### Can I share with just one friend?
 
-Light mode is on the [Roadmap](/roadmap). There is no date for it.
+For a standalone Moment, choose **THE DEEP** and tag just that friend.
+If you also create a special link, anyone who gets it can view the Moment,
+including its exact location. Check [who has access](/how-it-works/the-worlds)
+before you share a link or a QR code.
 
-### Who runs this knowledge base?
+### Does a Vibe invite stop working when the event ends?
 
-The community. Every page is openly editable on GitHub — see
-[Contribute](/contribute). The app itself is made by the Main's World team.
+The link keeps its original expiry. Until then, anyone with it can open the
+published recap. A host can [revoke all Vibe links](/how-it-works/vibes#let-people-watch-from-outside).
+People who already joined stay members.
 
-### Do I have to download something?
+### What happens if I remove a connection?
 
-Yes, one thing: [World Money](https://world.org/world-money), formerly called
-World App. Main's World is a *mini app*, which means it runs inside World Money
-rather than being installed on its own — there is nothing in an app store called
-"Main's World". World Money is free, and it provides the wallet used to sign in
-without Main's World asking for your name or email. The separate World ID app is
-for identity proofs, not for opening Main's World.
-[Getting started](/how-it-works/getting-started) walks through the whole path.
+That person loses access they had solely through your connection. They may
+still see public Moments, Moments you tagged them in, shared Vibes or content
+they can open with a valid link. Review those separately.
+
+### Can I message people?
+
+Main's World has no direct messages. Comments on a Moment or Vibe are visible
+to other people who can open it.
+
+### Do I have to give my name or email?
+
+Main's World doesn't ask for either when you sign in. You can choose a
+display name. Photos, captions and places can still identify you or others.
+
+### Does signing in verify that every Main is human?
+
+No. Signing in shows that you control a wallet. Human verification is recorded
+separately.
 
 ### Do I need to find an Orb?
 
-No, not to start. Verifying at an Orb unlocks the Vault, where $MAIN is claimed.
-Posting moments, appreciating other people's, the three privacy worlds, SPACE,
-vibes and crews all work without it. See
-[Getting started](/how-it-works/getting-started).
+Only to claim $MAIN through the Vault. You can share Moments, connect with
+people and join Vibes without Orb verification.
 
-### How do I actually use the app?
+### Can people post AI-generated pictures?
 
-Open **[mains.world](https://mains.world)** in World Money to get started. If you
-don't have World Money yet, start with
-[Getting started](/how-it-works/getting-started).
+SKY is for real events. The app checks images for signs of generation, but
+it can miss a fake or reject a real photo. A file's date and location can
+also be wrong. See [Moments](/how-it-works/moments).
+
+### Is my data being sold or used for ads?
+
+No. Read the [Privacy Policy](/privacy) for details on what Main's World
+collects, uses and shares.
+
+### How do I delete my account?
+
+Email [hello@mains.world](mailto:hello@mains.world) to request account
+deletion. You can edit or delete individual Moments in the app.
+
+### What is $MAIN? Can I cash it out?
+
+You earn $MAIN when others appreciate what you share. You can claim it
+to your wallet. Main's World doesn't convert it to cash. A swap depends
+on available buyers or liquidity, and [local withdrawals](/country-availability)
+depend on your provider, location and account.
+
+### Why can't I claim my balance?
+
+Open Main's World in World Money on your phone. You need Orb verification
+and at least 1 earned $MAIN. You can [claim whole amounts](/your-main-on-chain#how-to-claim).
+Energy credits and fractions below 1 aren't available to claim.
+
+### My balance went down. Where is my $MAIN?
+
+Check **Backstage → The Vault → Claim Log** before trying again. A
+**Queued** claim has already reduced your in-app balance. You can cancel
+while it's queued. If it says **Minted** and your wallet doesn't show
+$MAIN, [check the transaction on Worldscan](/your-main-on-chain#finding-your-balance).
+
+### Can I buy my way to the top?
+
+Buying energy credits lets you take more actions. It adds nothing to your
+earned $MAIN balance. Your own reactions can't earn you $MAIN.
+
+### Does Main's World have a light mode?
+
+The app uses a dark theme. Light mode is on the [Roadmap](/roadmap).
+
+### Who runs this knowledge base?
+
+The Main's World team maintains it. Anyone can [suggest edits](/contribute).
