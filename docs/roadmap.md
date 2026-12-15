@@ -34,6 +34,21 @@ audience rules. There is no 30-day archive cutoff.
 - **Reserve a spot for a guest.** Hold a place for someone who has not joined
   Main's World yet.
 
+## Moment Studio feedback
+
+**Planned Mac pilot** · You can try two openings for the same private recap.
+Watch both, then choose A, B, neither, or skip. Skipping keeps both drafts.
+Choosing to try the comparison does not send a vote.
+
+If you send a vote, Main’s World receives your choice and the order you saw.
+The vote contains no account details, Moments, previews, or video. The host
+handles connection information such as your internet address. Once added to
+the totals, a vote cannot be singled out or withdrawn. The team can use those
+totals to decide how future recaps should begin.
+
+Approving an agent to see selected previews is a separate choice. The agent’s
+provider may receive those previews even if you never vote.
+
 ## Notifications
 
 **Planned** · In Backstage, you’ll be able to choose which updates reach you
