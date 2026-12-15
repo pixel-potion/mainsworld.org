@@ -34,6 +34,22 @@ audience rules. There is no 30-day archive cutoff.
 - **Invites beyond your Mains.** Hold a place for someone who has not joined
   Main's World yet.
 
+## Notifications
+
+**Planned** · In Backstage, you’ll be able to choose which updates reach you
+through World App or email. You can set quiet hours and mute individual Vibes.
+Adding an email address for notifications is optional. It won’t sign you in or
+subscribe you to a newsletter.
+
+A reminder can tell you when a Vibe starts or when plans change. Afterward,
+you can review your own Moments and choose what goes into the recap.
+Opening an invitation from a notification won’t automatically join the Vibe.
+The usual rules about who can see each Moment still apply.
+
+You can also choose a weekly email, a look back at the year, or a reminder
+of a Moment from this day in a past year. Nearby public Vibe alerts use an
+area you choose.
+
 ## SPACE and connected apps
 
 **Live** · SPACE is the place to discover and manage authorized apps. Imported
