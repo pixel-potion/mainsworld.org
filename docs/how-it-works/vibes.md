@@ -16,7 +16,9 @@ connections. THE DEEP includes members and invitees. [Special links](/how-it-wor
 can give others access.
 
 Sign in to start or join a Vibe. An immediate Vibe normally needs a second
-Main within ten minutes to go live. Tap **LEAVE VIBE** when you leave.
+Main within ten minutes to go live. Close the room with the **X** to stay a member.
+Choosing **LEAVE VIBE** and confirming removes you from the room and
+its recap from your **Past Vibes** list.
 The Vibe ends when the last person leaves, its end time arrives or about
 two hours pass without activity.
 
@@ -39,9 +41,13 @@ Hosting gives those housekeeping powers and any host share described in
 
 ## Add a Moment
 
-Open a live Vibe and tap **ADD MOMENT**. The camera opens for that gathering.
+Open a live Vibe and tap **ADD MOMENT**. Check the name at the top of
+the camera before recording. Allow the microphone for video. You can still
+take a photo with camera access alone.
 Post or cancel to return to the Vibe. A video can finish uploading while you browse
 the story. If an upload fails, choose **Try again** while the app is open.
+Reloading or quitting can lose the take. If you lose the connection after
+posting, retry the same post so the app can check whether it went through.
 When watching a clip, tap the Vibe name at the top to return to the story.
 If the host hasn't chosen a cover, the story can show recent photos and
 videos you have access to.
@@ -55,15 +61,19 @@ contribution.
 
 ## When it ends, choose what to publish
 
-Ending a Vibe opens each author's unpublished Moments in their close-out review.
+Once a Vibe ends, reopen the app while signed in to review your own Moments.
+Choose **Later** to keep them out of the recap and decide next time.
 Choose **PUBLISH IN THE VIBE** or **DELETE**. Unfinished decisions stay private.
 
 Only published Moments appear in the recap.
 
 ## Return to a past vibe
 
-Use time travel to the Vibe's place and time, then open its recap. Backstage's
-**Past vibes** shelf also lists Vibes you attended.
+Open time travel at the venue, select the Vibe and tap its name. A live
+Vibe opens the room. An ended Vibe opens its recap. Tap **Now** to return
+to the present at the same place.
+You can also open **Backstage**, choose **Past Vibes** and tap **Play**
+for a Vibe you belonged to when it ended.
 
 Archives remain available after the Vibe ends with no 30-day age cutoff. They
 show published Moments under the same world and audience rules. Deletion and
