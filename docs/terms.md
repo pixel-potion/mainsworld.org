@@ -8,7 +8,7 @@ description: The terms that govern use of Main's World.
 **Effective and last updated: August 24, 2026**
 
 These Terms of Service (the **Terms**) govern your use of Main's World on
-**mains.world**, **mainsworld.org**, and Main's World within **World App**
+**mains.world**, **mainsworld.org**, and Main's World within **World Money**, formerly **World App**
 (together, the **Service**). The Service is operated by **Pixel Potion Creative
 LLC** ("Pixel Potion," "we," "us," or "our"), based in Austin, Texas, USA.
 Contact us at [hello@mains.world](mailto:hello@mains.world).
@@ -93,10 +93,13 @@ comment or react, you must be signed in and have permission to do so.
 
 Special links expire 1 hour, 1 day, 7 days or 30 days after creation. The
 default is 7 days. Ending a Vibe does not change a link's expiration date.
-A member can create a new link to a recap. Each link has its own expiration
-date. The Moment author or a Vibe host can revoke all special links for that
-Moment or Vibe. Deleting the linked content also ends access to it through
-those links.
+Existing links keep their original expiration dates. A member can create a
+new link to a recap. Each new link has its own expiration date.
+
+A Moment author can revoke all special links to that Moment. A Vibe host
+can revoke all special links to that Vibe, including links other members
+created. Revoking links does not remove existing members. Deleting the
+linked content also ends access to it through those links.
 
 Keep sensitive links private. Revoking a link cannot erase copies that
 someone has already saved or shared.

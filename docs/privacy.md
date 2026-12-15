@@ -10,7 +10,7 @@ description: How Pixel Potion Creative LLC handles information in Main's World.
 This Privacy Policy explains how **Pixel Potion Creative LLC** ("Pixel Potion,"
 "we," "us," or "our"), based in Austin, Texas, USA, handles personal
 information for Main's World on **mains.world**, **mainsworld.org**, and Main's
-World within **World App** (together, the **Service**). Contact us at
+World within **World Money**, formerly **World App** (together, the **Service**). Contact us at
 [hello@mains.world](mailto:hello@mains.world).
 
 This Policy covers information Pixel Potion handles for the Service. World App,
@@ -96,10 +96,13 @@ comment or react, you must be signed in and have permission to do so.
 
 Special links expire 1 hour, 1 day, 7 days or 30 days after creation. The
 default is 7 days. Ending a Vibe does not change a link's expiration date.
-A member can create a new link to a recap. Each link has its own expiration
-date. The Moment author or a Vibe host can revoke all special links for that
-Moment or Vibe. Deleting the linked content also ends access to it through
-those links.
+Existing links keep their original expiration dates. A member can create a
+new link to a recap. Each new link has its own expiration date.
+
+A Moment author can revoke all special links to that Moment. A Vibe host
+can revoke all special links to that Vibe, including links other members
+created. Revoking links does not remove existing members. Deleting the
+linked content also ends access to it through those links.
 
 Deleting a moment deletes its photos and videos from our storage, and removing a
 photo from a moment deletes that photo, so links to them stop working. Do not
