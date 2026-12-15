@@ -9,6 +9,18 @@ description: Where Main's World is headed, with plans clearly marked.
 **Live** features are available today. **Planned** work can change and has
 no promised release date.
 
+## Vault withdrawal recovery
+
+**Planned** · If the connection drops while you withdraw earned $MAIN,
+the Vault will check the saved request before you try again. Each request
+will have its own receipt so you can confirm what happened without a
+second deduction.
+
+You’ll be able to cancel an eligible request while it’s still waiting.
+Once processing is reserved, cancellation will close. Older requests with
+an uncertain outcome will stay on hold for review. A reservation does
+not mean tokens have reached your wallet.
+
 ## Posting a Moment
 
 **Live** · If your connection drops while you post a
