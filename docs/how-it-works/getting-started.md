@@ -13,7 +13,7 @@ Each photo on the globe is a public moment someone shared. Drag the globe
 or use the arrow keys to turn it. Choose a photo to fly to the spot where it
 was taken. If the pin has faded, the map goes back to the date of the photo.
 
-The **filmstrip** shows moments from the area in view.
+The **filmstrip** shows Moments and Vibes from the area in view.
 Choose another frame to see that place at a different time. Choose **NOW**
 to return to the present without moving the map.
 

@@ -52,17 +52,22 @@ permissions and record again.
 
 ## Time travel
 
-Move the map to a place and tap the car with raised doors. The frames run from old
-to new. Drag the filmstrip or use its arrows. The date above the frames is the
-selected Moment's date.
+Move the map to a place and tap the clock with the backward arrow.
+The filmstrip runs from oldest to newest. Choose what you want to see.
 
-When two or more visible Moments share the exact same spot, choose **This pin**
-to see just those frames. The years on the photos help you find a past visit.
-Choose **This pin** again to bring the surrounding places back into view.
+- **Area** shows Moments and Vibes in view.
+- **This pin** appears when the selected Moment shares its spot with
+  other Moments. Choose it to compare visits to that spot.
+- **Vibes** shows one stop for each gathering in the area. Tap its name
+  to enter the room or watch its recap.
 
-Tap a frame to move the map to that time. Tap the selected frame to open it.
-Choose **NOW** to return to the present at that place and zoom. The location
-button returns to your current position.
+Drag across the frames or step with the arrows. Hold at the edge during a
+drag to keep moving through a long timeline. Tap the selected frame or its
+name to open it. The full date and time appear above the frames.
+
+Choose **Area** to see the surrounding places again. **NOW** returns to the
+present at the same place and zoom. The location button takes you back to
+your current position.
 
 If you follow a regular link to a Moment that has faded from today's map,
 close the Moment to see its pin on the day it happened. Your map filters

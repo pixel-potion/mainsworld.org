@@ -22,6 +22,8 @@ its recap from your **Past Vibes** list.
 The Vibe ends when the last person leaves, its end time arrives or about
 two hours pass without activity.
 
+A clock shows when a planned Vibe starts. A green **LIVE** pin opens a
+room in progress. A play symbol marks a recap.
 The map footprint grows with attendance. Afterward, you can revisit
 the published story.
 
@@ -52,6 +54,10 @@ When watching a clip, tap the Vibe name at the top to return to the story.
 If the host hasn't chosen a cover, the story can show recent photos and
 videos you have access to.
 
+With two or more Moments available, drag the filmstrip in **The story so far**
+or use the arrows. Tap a name to open that Moment. Browsing the story
+leaves your map time in place.
+
 Each Moment takes the Vibe's world. A Vibe Moment stays in the Vibe story and
 does not become a separate map pin or ordinary Moments-list entry.
 
@@ -69,7 +75,7 @@ Only published Moments appear in the recap.
 
 ## Return to a past vibe
 
-Open time travel at the venue, select the Vibe and tap its name. A live
+Open time travel at the venue, choose **Vibes** and tap the selected name. A live
 Vibe opens the room. An ended Vibe opens its recap. Tap **Now** to return
 to the present at the same place.
 You can also open **Backstage**, choose **Past Vibes** and tap **Play**
@@ -106,6 +112,10 @@ start-time order. The agenda shows a planned Vibe's world, start time, and
 distance when available.
 
 ## RSVP with your Mains
+
+From **Backstage**, open **Notifications**. **Invites & live Vibes** keeps
+unanswered invitations and rooms you can enter above **History** even
+after you read them. Tap a row to open that Vibe.
 
 An invited Main can tap **Count me in**. Anyone already on a Vibe can tap
 **INVITE MAINS** to invite their accepted connections. The agenda can show up to two attending
