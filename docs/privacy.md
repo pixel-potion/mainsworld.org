@@ -38,6 +38,14 @@ We may receive information from World or World App when you choose to connect
 or use the Service through them, and from providers that support
 authentication, hosting, payments, security, moderation, and operations.
 
+### REWIND early access
+
+If you request a REWIND update, we keep your email address, language,
+request date and a record of your choice for up to 30 days. We use these
+details for one early access email. You can withdraw by emailing
+[hello@mains.world](mailto:hello@mains.world). Signing up gives us no
+permission to process, broadcast or license your videos.
+
 ## 2. How we use information
 
 We use information to provide and improve the Service; authenticate users;
