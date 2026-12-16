@@ -5,7 +5,7 @@ description: How Pixel Potion Creative LLC handles information in Main's World.
 
 # Privacy Policy
 
-**Effective and last updated: December 15, 2026**
+**Effective and last updated: December 16, 2026**
 
 This Privacy Policy explains how **Pixel Potion Creative LLC** ("Pixel Potion,"
 "we," "us," or "our"), based in Austin, Texas, USA, handles personal
@@ -42,9 +42,8 @@ authentication, hosting, payments, security, moderation, and operations.
 
 If you request a REWIND update, we keep your email address, language,
 request date and a record of your choice for up to 30 days. We use these
-details for one early access email. You can withdraw by emailing
-[hello@mains.world](mailto:hello@mains.world). Signing up gives us no
-permission to process, broadcast or license your videos.
+details for one early access email. Signing up gives us no permission to
+process, broadcast or license your videos.
 
 ## 2. How we use information
 
