@@ -1,14 +1,15 @@
 ---
 sidebar_position: 5
 title: Signing in
-description: Sign in with World Money on your phone or approve a sign-in from your own computer.
+description: Use World Money for full access, or verify an email for a single eligible Vibe photo.
 ---
 
 # Signing in
 
-You can explore the public map as a guest. Signing in uses your
-[World Money](https://world.org/world-money) wallet. Main's World doesn't
-ask for your name, email or a separate password.
+You can explore the public map as a guest. [World Money](https://world.org/world-money)
+is the usual way to sign in. It gives you a Main, daily energy credits and the
+full set of Vibe tools. Main's World does not need your name or a separate
+password for that sign-in.
 
 ## On your phone
 
@@ -23,6 +24,40 @@ see [Getting started](/how-it-works/getting-started).
 2. Scan the QR code with World Money on your phone.
 3. Check the browser name and compare the four characters on both screens.
    Approve only if you recognize the browser and the characters match.
+
+## Email access in an eligible Vibe
+
+Some live SKY Vibes offer **email access** when a host turns on guest photos.
+World Money remains the first choice. If you choose email, enter an address you
+control and confirm the short-lived code we send there.
+
+Email access gives you one eligible photo credit. It does not receive a daily
+refill. Eligible reactions from other Mains can earn $MAIN toward another
+eligible Vibe photo. Entering the code proves you can access that inbox. It does not
+prove that you are a unique human or replace World ID verification.
+
+Your email session can review and delete its own Vibe photos. It cannot spend
+your World Money credits unless you later link the two accounts and explicitly
+allow that access.
+
+## Link email and World Money
+
+**Starting in World Money**
+
+Open **Backstage → Email access**, enter your address and tap **Send code**.
+Check the address shown on the next screen. You can change it or resend the
+code after one minute. Enter the six digits, approve in World Money, then
+review and confirm the link.
+
+**Starting in a browser**
+
+Choose **Connect World Money**, verify the same email again and request a
+browser code. In Main's World in World Money, open **Backstage → Email access**
+and choose **I have a browser code**. Enter the same address and the browser
+code, approve on your phone and finish the review in the original browser.
+
+Linking does not turn on spending from email access. An unused one-photo email
+credit retires when the accounts are linked.
 
 ## Only approve a code you can see yourself
 

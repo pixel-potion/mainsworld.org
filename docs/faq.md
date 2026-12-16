@@ -9,9 +9,17 @@ description: Quick answers about guest access, sharing, verification, account de
 ### Do I have to download something?
 
 You can [explore the public map](https://mains.world) in a browser.
-To post, react or join a Vibe, sign in with [World Money](https://world.org/world-money),
+To start or join a Vibe, sign in with [World Money](https://world.org/world-money),
 formerly World App. Main's World runs inside it as a mini app.
 [Getting started](/how-it-works/getting-started) takes you through the steps.
+
+### Can I use email instead?
+
+When a host enables guest photos in a live SKY Vibe, you can verify an email
+address for one eligible photo credit. Email access has no daily refill. Eligible
+reactions from other Mains can earn $MAIN toward another eligible photo. It is
+not a substitute for a World Money account or World ID verification. See
+[Signing in](/how-it-works/signing-in).
 
 ### Can I use Main's World on my computer?
 
@@ -56,8 +64,9 @@ to other people who can open it.
 
 ### Do I have to give my name or email?
 
-Main's World doesn't ask for either when you sign in. You can choose a
-display name. Photos, captions and places can still identify you or others.
+World Money sign-in does not ask Main's World for either. An eligible Vibe can
+offer optional email access for a guest photo. You can choose a display name.
+Photos, captions and places can still identify you or others.
 
 ### Does signing in verify that every Main is human?
 
