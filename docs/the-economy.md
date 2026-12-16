@@ -6,7 +6,7 @@ description: What posting and reacting cost, how people earn $MAIN and where to 
 
 # The economy
 
-You get **10 free energy credits** each day. Posting a Moment, writing a
+World Money accounts get **10 free energy credits** each day. Posting a Moment, writing a
 comment or reacting for the first time to an item costs one credit each.
 
 ## Two balances
@@ -17,6 +17,14 @@ comment or reacting for the first time to an item costs one credit each.
 - **$MAIN** is what you earn when other people appreciate something you
   contributed to. When you're out of credits, an action can spend earned
   $MAIN instead. Check which balance you're using before you continue.
+
+### Email access in an eligible Vibe
+
+Email access starts with one eligible Vibe photo credit. It has no daily credit
+refill and cannot buy or spend a World Money balance by itself. When other
+Mains give eligible reactions to that photo, the email account can earn $MAIN
+toward another eligible Vibe photo. Linking the email account to World Money
+retires an unused starter credit.
 
 ## Claiming $MAIN
 

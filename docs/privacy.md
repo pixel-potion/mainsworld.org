@@ -34,6 +34,18 @@ Depending on the features you use, we may collect:
 - support messages and the information you include in them; and
 - security, moderation, and operational logs.
 
+### Email access for eligible Vibe photos
+
+If you add email access or use it for a Vibe photo, we collect the email
+address you verify and the information needed to provide that sign-in and send
+its requested codes and account-change notices. We use a delivery provider for
+those transactional messages. We do not use the address for marketing.
+
+We encrypt the address for the active email sign-in. If you delete or unlink
+email access, we remove the address mapping and keep a limited pseudonymous
+eligibility marker until the one-photo offer ends. It helps prevent repeated
+first-photo credits and is separate from the photo and economic record.
+
 We may receive information from World or World App when you choose to connect
 or use the Service through them, and from providers that support
 authentication, hosting, payments, security, moderation, and operations.
@@ -67,7 +79,7 @@ that consent prospectively.
 
 We share information with providers that need it to operate the Service,
 including Cloudflare for hosting and observability, Supabase for application
-services, World and World App where relevant, Anthropic for AI-assisted safety,
+services, Resend for requested transactional email, World and World App where relevant, Anthropic for AI-assisted safety,
 and providers for authentication, payments, security, and support. Each
 provider handles information under its own agreement and privacy terms.
 
