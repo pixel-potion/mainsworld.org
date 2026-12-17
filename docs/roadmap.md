@@ -74,7 +74,7 @@ Voting is separate from approving an agent to see previews.
 
 ## Content licensing (planned)
 
-The Astra reel beta uses only your own eligible Moments. We plan to let
+The private reel beta uses only your own eligible Moments. We plan to let
 creators choose whether to offer their work for use in someone else's edit.
 A public SKY post alone won't make it available in the reel picker.
 
