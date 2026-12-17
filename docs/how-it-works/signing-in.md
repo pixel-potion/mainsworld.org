@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: Signing in
-description: Use World Money for full access, or verify an email for a single eligible Vibe photo.
+description: Sign in to the same Main with World Money or a linked email address.
 ---
 
 # Signing in
@@ -25,13 +25,27 @@ see [Getting started](/how-it-works/getting-started).
 3. Check the browser name and compare the four characters on both screens.
    Approve only if you recognize the browser and the characters match.
 
-## Email access in an eligible Vibe
+## Sign in with a linked email
+
+On the map, choose **Sign in with email** and enter the six-digit code sent to
+your linked address. Open **Backstage** to see your profile, private Moments,
+connections and balances. You can use either sign-in method whenever you return.
+You only need to link your address once.
+
+Use an inbox only you control. Anyone who can sign in with it can see the same
+private content you can. Linking keeps your audience settings in place.
+
+World Money handles purchases, claims, device approvals and changes to how you
+sign in. You can see your balance without approving a payment. Spending credits
+on a guest photo from email requires a separate choice in World Money.
+
+## Start with email in an eligible Vibe
 
 Some live SKY Vibes offer **email access** when a host turns on guest photos.
 World Money remains the first choice. If you choose email, enter an address you
 control and confirm the short-lived code we send there.
 
-Email access gives you one eligible photo credit. It does not receive a daily
+A new guest gets one eligible photo credit. It does not receive a daily
 refill. Eligible reactions from other Mains can earn $MAIN toward another
 eligible Vibe photo. Entering the code proves you can access that inbox. It does not
 prove that you are a unique human or replace World ID verification.
@@ -75,5 +89,5 @@ claims also require Orb verification.
 
 ## How long a computer stays signed in
 
-A computer session lasts about 12 hours. Sign out before you leave a shared
+A computer paired with World Money stays signed in for about 12 hours. Email sign-in stays in the current tab. Sign out before you leave a shared
 computer. You can't sign it out remotely from your phone.
