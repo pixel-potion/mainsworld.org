@@ -60,11 +60,13 @@ World App or pair your computer. Email-only access doesn't work for this beta.
    outside Vibes. One photo works too.
 2. Put your favorite last. The numbers show the order you tapped. Tap a photo
    or clip again to remove it.
-3. Choose **Quick Cut · On this device**. Your browser picks a section of
-   each clip, animates still photos and holds the last shot a little longer
-   when there’s room. This option works without an AI account and sends
-   nothing to Astra.
-4. Keep the tab visible. Preview your silent, credited reel and choose
+3. Under **Music**, keep **Pulse** for a lively beat, try **Drift** for
+   a slower pace, or choose **No music** for a silent reel. Both tracks
+   are original Moment Studio instrumentals. Clip audio stays muted.
+4. Choose **Quick Cut · On this device**. Your browser animates photos
+   and times cuts and fades to the beat when the clips are long enough.
+   Quick Cut is free, needs no AI account and sends nothing to Astra.
+5. Keep the tab visible. Play your credited reel and choose
    **Save private reel** before closing. Your browser determines whether you
    get MP4 or WebM.
 
@@ -72,7 +74,7 @@ World App or pair your computer. Email-only access doesn't work for this beta.
 have permission from everyone shown. Choose **Prepare my brief** and review
 the cropped stills. Copy the brief into your own Astra chat or attach the
 saved image. Ask Astra to “Edit my reel”, paste the single line it returns
-into Main's World and choose **Render private reel**.
+into Main's World and choose **Render private reel**. Astra edits stay silent.
 
 **Starting with gallery photos?** Choose **Add throwback photos to SKY** and
 select several photos together. Review the [date and place](#throwbacks).
