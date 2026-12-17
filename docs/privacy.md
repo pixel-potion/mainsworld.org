@@ -93,7 +93,8 @@ or fraud, or complete a corporate transaction such as a merger, financing, or
 acquisition.
 
 What you share depends on the audience you choose. SKY is public and can include
-precise location. Unauthorized LAND viewers may see only a locked,
+precise location. Video files can contain embedded location information
+even if you move the pin on the map. Unauthorized LAND viewers may see only a locked,
 approximately 110-meter location hint without identity or content; authorized
 LAND viewers receive the full view, including precise location. DEEP provides
 no location hint to unauthorized viewers. Authorized Vibe viewers and valid

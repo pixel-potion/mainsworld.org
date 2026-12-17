@@ -28,7 +28,9 @@ see [Getting started](/how-it-works/getting-started).
 ## Sign in as you post
 
 Capture or choose a photo or video, then review your draft. If you need to
-sign in, choose World Money or enter your email and tap the arrow. Enter the
+sign in, choose World Money for the current audience. To use email for a
+standalone Moment, select **Post publicly with email** or choose SKY.
+Enter your address and tap the arrow. Enter the
 six digits or paste the verification link in the same field. You can also open
 the link, confirm the request and return to your draft. You choose when to post.
 
