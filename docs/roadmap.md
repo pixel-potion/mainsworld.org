@@ -29,11 +29,14 @@ audience rules. There is no 30-day archive cutoff.
 
 - **Gallery video for Moments and Vibes.** You will be able to choose a video
   from your gallery when making a Moment or adding one to a Vibe. In supported
-  browsers, the app will convert an iPhone HEVC video on your device to H.264.
-  Audio can be included as AAC. The planned limit is two minutes and 64 MB per
-  clip. The conversion will not send the video to a remote service. A gallery
-  video will ask you to set its date and place before posting. If your browser
-  cannot convert a clip, try Safari on the iPhone that recorded it.
+  browsers, the app will convert an iPhone HEVC video on your device to H.264
+  and compress an oversized H.264 or HEVC clip automatically. Audio can be
+  included as AAC. The planned upload and output limit is 64 MB per clip.
+  Clips can be up to two minutes long. The app will never shorten a clip
+  automatically. Conversion and compression will not send the video to a
+  remote service. A gallery video will ask you to set its date and place before
+  posting. If your browser cannot process a clip, try Safari on the iPhone that
+  recorded it.
 - **REWIND highlights.** After a Vibe ends, a creator will be able to choose a
   published video and its audio for OpenAI to select a short excerpt. People who
   can already view the recap will be able to play the excerpts. This is in
