@@ -12,16 +12,16 @@ You can return to it on the map.
 ## Every moment has a place and a time
 
 Tap the camera and choose **Photo** or **Video**. The camera starts with
-filters off. Choose **Upload photo** to pick a picture from your gallery
+filters off. Choose the upload option to pick a photo or video from your gallery
 for a [throwback](#throwbacks), even if camera access is off. If you start
-by writing, you can still choose **Photo**, **Video** or **Upload photo**
+by writing, you can still choose **Photo**, **Video** or upload a file
 from your draft. Check the location before posting.
 A Moment can have exact coordinates even if there's no city or country
 name, such as on open water.
 
 Choose a world for the Moment:
 
-- **SKY** is public and receives the public safety and generated-image checks.
+- **SKY** is public and has public safety rules. Photos receive generated-image checks.
 - **LAND** is visible to the author's connections and people tagged in it.
 - **DEEP** is visible to the author and people tagged in it.
 

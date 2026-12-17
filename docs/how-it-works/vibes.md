@@ -16,9 +16,9 @@ connections. THE DEEP includes members and invitees. [Special links](/how-it-wor
 can give others access.
 
 Sign in with World Money to start or join a Vibe. A host can also turn on email
-access for guest photos in a live SKY Vibe. A verified email starts with one
-eligible photo credit and has no daily refill. Eligible reactions from other
-Mains can earn $MAIN toward another eligible photo. Email access does not make
+access for guest photos and videos in a live SKY Vibe. A verified email starts with one
+credit shared with standalone SKY Moments and has no daily refill. Eligible reactions from other
+Mains can earn $MAIN toward another eligible Moment. Email access does not make
 the guest a Vibe member or give it the host's controls. An immediate Vibe normally needs a second
 Main within ten minutes to go live. Close the room with the **X** to stay a member.
 Choosing **LEAVE VIBE** and confirming removes you from the room and
