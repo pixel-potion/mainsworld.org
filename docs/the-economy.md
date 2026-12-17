@@ -18,12 +18,12 @@ comment or reacting for the first time to an item costs one credit each.
   contributed to. When you're out of credits, an action can spend earned
   $MAIN instead. Check which balance you're using before you continue.
 
-### Email access in an eligible Vibe
+### Email access
 
-Email access starts with one eligible Vibe photo credit. It has no daily credit
+Email access starts with one credit shared across eligible standalone and Vibe photos and videos. It has no daily credit
 refill and cannot buy or spend a World Money balance by itself. When other
-Mains give eligible reactions to that photo, the email account can earn $MAIN
-toward another eligible Vibe photo. Linking the email account to World Money
+Mains give eligible reactions to that Moment, the email account can earn $MAIN
+toward another eligible Moment. Linking the email account to World Money
 retires an unused starter credit.
 
 ## Claiming $MAIN

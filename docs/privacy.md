@@ -34,17 +34,17 @@ Depending on the features you use, we may collect:
 - support messages and the information you include in them; and
 - security, moderation, and operational logs.
 
-### Email access for eligible Vibe photos
+### Email access for Moments
 
-If you add email access or use it for a Vibe photo, we collect the email
+If you add email access or use it to post a Moment, we collect the email
 address you verify and the information needed to provide that sign-in and send
 its requested codes and account-change notices. We use a delivery provider for
 those transactional messages. We do not use the address for marketing.
 
-We encrypt the address for the active email sign-in. If you delete or unlink
+We encrypt the address for the active email sign-in. If you replace, delete or unlink
 email access, we remove the address mapping and keep a limited pseudonymous
-eligibility marker until the one-photo offer ends. It helps prevent repeated
-first-photo credits and is separate from the photo and economic record.
+eligibility marker until the starter offer ends. It helps prevent repeated
+starter credits and is separate from the Moment and economic record.
 
 We may receive information from World or World App when you choose to connect
 or use the Service through them, and from providers that support
@@ -93,7 +93,8 @@ or fraud, or complete a corporate transaction such as a merger, financing, or
 acquisition.
 
 What you share depends on the audience you choose. SKY is public and can include
-precise location. Unauthorized LAND viewers may see only a locked,
+precise location. Video files can contain embedded location information
+even if you move the pin on the map. Unauthorized LAND viewers may see only a locked,
 approximately 110-meter location hint without identity or content; authorized
 LAND viewers receive the full view, including precise location. DEEP provides
 no location hint to unauthorized viewers. Authorized Vibe viewers and valid

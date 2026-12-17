@@ -15,9 +15,8 @@ formerly World App. Main's World runs inside it as a mini app.
 
 ### Can I use email instead?
 
-When a host enables guest photos in a live SKY Vibe, you can verify an email
-address for one eligible photo credit. Email access has no daily refill. Eligible
-reactions from other Mains can earn $MAIN toward another eligible photo. It is
+Verify an email address for one starter credit. Use it for a public SKY photo or video on the map or in a live SKY Vibe that accepts guests. Email access has no daily refill. Eligible
+reactions from other Mains can earn $MAIN toward another eligible Moment. It is
 not a substitute for a World Money account or World ID verification. See
 [Signing in](/how-it-works/signing-in).
 
@@ -64,8 +63,7 @@ to other people who can open it.
 
 ### Do I have to give my name or email?
 
-World Money sign-in does not ask Main's World for either. An eligible Vibe can
-offer optional email access for a guest photo. You can choose a display name.
+World Money sign-in does not ask Main's World for either. You can also sign in by email to post an eligible Moment. You can choose a display name.
 Photos, captions and places can still identify you or others.
 
 ### Does signing in verify that every Main is human?

@@ -12,16 +12,16 @@ You can return to it on the map.
 ## Every moment has a place and a time
 
 Tap the camera and choose **Photo** or **Video**. The camera starts with
-filters off. Choose **Upload photo** to pick a picture from your gallery
+filters off. Choose the upload option to pick a photo or video from your gallery
 for a [throwback](#throwbacks), even if camera access is off. If you start
-by writing, you can still choose **Photo**, **Video** or **Upload photo**
+by writing, you can still choose **Photo**, **Video** or upload a file
 from your draft. Check the location before posting.
 A Moment can have exact coordinates even if there's no city or country
 name, such as on open water.
 
 Choose a world for the Moment:
 
-- **SKY** is public and receives the public safety and generated-image checks.
+- **SKY** is public and has public safety rules. Photos receive generated-image checks.
 - **LAND** is visible to the author's connections and people tagged in it.
 - **DEEP** is visible to the author and people tagged in it.
 
@@ -49,6 +49,10 @@ Tap the shutter to start and again to stop. Recording stops automatically
 at two minutes. Play the clip back to check the sound before posting.
 If the microphone disconnects or the clip is silent, check microphone
 permissions and record again.
+
+Gallery videos may retain embedded location details. Check the file before
+sharing. Some devices cannot play HEVC clips. For broader compatibility,
+use H.264 video in an MP4 file.
 
 ## Private recaps on Mac
 
@@ -164,23 +168,24 @@ Time travel can still find it at its original place and time.
 
 ## Throwbacks
 
-A **throwback** is a Moment posted from your photo gallery after the event. Its
-timestamp comes from when the photo was taken. The Moment is marked
+A **throwback** is a Moment posted from your gallery after the event. Its
+timestamp comes from when the photo or video was captured. The Moment is marked
 **THROWBACK**.
 
-Main's World uses the date and place stored in the photo and asks you for
-anything missing. To set a missing location, search for a place, use your
+For gallery videos, choose when and where the clip was recorded. For photos,
+Main's World can use the stored date and place and asks for anything missing. To set a missing location, search for a place, use your
 current location or move the map crosshair. If the location points to open
 water, you can confirm it or pick another spot.
 
 Photo data can be edited, so it is not proof of when or where a photo was made.
 The map measures a throwback's stay from the capture time. If the date is
 outside the current map window, the app tells you before posting and rewinds the
-map to the photo's date after a successful post.
+map to the Moment's date after a successful post.
 
 ## What can go on the public world
 
-SKY Moments pass a public, all-ages safety check. Explicit content, hate, and
+SKY is for all ages. Automated checks cover captions and supported photos.
+They do not review the footage or audio in a video. Explicit content, hate, and
 graphic violence can be refused. Generated-image signals are checked too.
 
 The check applies to SKY. LAND and DEEP follow their audience rules. If a SKY

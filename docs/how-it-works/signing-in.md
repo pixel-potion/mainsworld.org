@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: Signing in
-description: Use World Money for full access, or verify an email for a single eligible Vibe photo.
+description: Use World Money for full access, or verify an email for one eligible Moment.
 ---
 
 # Signing in
@@ -25,38 +25,42 @@ see [Getting started](/how-it-works/getting-started).
 3. Check the browser name and compare the four characters on both screens.
    Approve only if you recognize the browser and the characters match.
 
-## Email access in an eligible Vibe
+## Sign in as you post
 
-Some live SKY Vibes offer **email access** when a host turns on guest photos.
-World Money remains the first choice. If you choose email, enter an address you
-control and confirm the short-lived code we send there.
+Capture or choose a photo or video, then review your draft. If you need to
+sign in, choose World Money for the current audience. To use email for a
+standalone Moment, select **Post publicly with email** or choose SKY.
+Enter your address and tap the arrow. Type or paste the six-digit code in
+the same field. You can edit the address or request another code after a
+minute. Your draft stays open until you choose to post.
 
-Email access gives you one eligible photo credit. It does not receive a daily
-refill. Eligible reactions from other Mains can earn $MAIN toward another
-eligible Vibe photo. Entering the code proves you can access that inbox. It does not
-prove that you are a unique human or replace World ID verification.
+A new email account gets one starter credit across public SKY Moments and
+live SKY Vibes that accept guests. Eligible reactions can earn $MAIN for
+another post. Email has no daily refill. It proves access to your inbox.
+World ID verification is separate.
 
-Your email session can review and delete its own Vibe photos. It cannot spend
-your World Money credits unless you later link the two accounts and explicitly
-allow that access.
+You can review and delete your own Moments. Spending from World Money
+requires linking and separate permission.
 
 ## Link email and World Money
 
 **Starting in World Money**
 
-Open **Backstage → Email access**, enter your address and tap **Send code**.
-Check the address shown on the next screen. You can change it or resend the
-code after one minute. Enter the six digits, approve in World Money, then
-review and confirm the link.
+In **Backstage**, enter or edit **Email sign-in** and tap **Save**. Approve in
+World Money and enter the six-digit code from your inbox. Your previous email
+works until you verify the replacement. If you already have Moments under
+that address, review the link before combining accounts. Verification alone leaves optional email alerts off.
+Open **Email preferences** to choose available topics. Product news is
+a separate choice. You still receive requested codes and account security notices.
 
 **Starting in a browser**
 
 Choose **Connect World Money**, verify the same email again and request a
-browser code. In Main's World in World Money, open **Backstage → Email access**
+browser code. In Main's World in World Money, open **Backstage → Email sign-in**
 and choose **I have a browser code**. Enter the same address and the browser
 code, approve on your phone and finish the review in the original browser.
 
-Linking does not turn on spending from email access. An unused one-photo email
+Linking does not turn on spending from email access. An unused starter email
 credit retires when the accounts are linked.
 
 ## Only approve a code you can see yourself
