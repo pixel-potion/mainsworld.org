@@ -180,6 +180,22 @@ select {
   display: flex;
 }
 
+/* Centre each top-bar label in its 44px hit area. A dropdown (Legal) wraps
+   its link in a padded item, so without this its label sat lower than the
+   plain links beside it. Desktop only: phones hide these items behind
+   the menu button. */
+@media (min-width: 997px) {
+  .navbar__link {
+    align-items: center;
+    display: inline-flex;
+  }
+
+  .navbar__item.dropdown {
+    padding-bottom: 0;
+    padding-top: 0;
+  }
+}
+
 /* Keep the app name in view while reading its other columns. */
 @media (max-width: 996px) {
   [class~="docs-doc-id-developers/apps"] .theme-doc-markdown table :is(th, td):first-child {
