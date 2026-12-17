@@ -50,20 +50,29 @@ at two minutes. Play the clip back to check the sound before posting.
 If the microphone disconnects or the clip is silent, check microphone
 permissions and record again.
 
-## Make a private reel with Astra
+## Make a private reel {/* #make-a-private-reel-with-astra */}
 
-[Open the Astra reel beta](https://mains.world/map?reel=astra) in your browser.
-Sign in with World App or pair your computer. Email-only access doesn't work
-for this beta. You need your own Astra chat and no Mac app.
+[Open the reel maker](https://mains.world/map?reel=astra) or choose
+**Make a private reel** from the film button on the map. Sign in with
+World App or pair your computer. Email-only access doesn't work for this beta.
 
-1. Choose up to six of your own photos or clips from public SKY Moments outside
-   Vibes. Leave out posts with people tagged. One photo works too.
-2. Check that you have permission from everyone shown. Choose **Prepare my
-   brief** and review the cropped stills before sharing them.
-3. Copy the brief into your Astra chat or attach the saved image. Ask Astra
-   to “Edit my reel”. Paste the single line it returns back into Main's World.
-4. Choose **Render private reel**. Keep the tab visible and save the silent
-   video before closing. Your browser determines whether you get MP4 or WebM.
+1. Pick up to six of your own photos or clips from untagged public SKY Moments
+   outside Vibes. One photo works too.
+2. Put your favorite last. The numbers show the order you tapped. Tap a photo
+   or clip again to remove it.
+3. Choose **Quick Cut · On this device**. Your browser picks a section of
+   each clip, animates still photos and holds the last shot a little longer
+   when there’s room. This option works without an AI account and sends
+   nothing to Astra.
+4. Keep the tab visible. Preview your silent, credited reel and choose
+   **Save private reel** before closing. Your browser determines whether you
+   get MP4 or WebM.
+
+**Prefer to edit with Astra?** Open **Edit with Astra**. Check that you
+have permission from everyone shown. Choose **Prepare my brief** and review
+the cropped stills. Copy the brief into your own Astra chat or attach the
+saved image. Ask Astra to “Edit my reel”, paste the single line it returns
+into Main's World and choose **Render private reel**.
 
 **Starting with gallery photos?** Choose **Add throwback photos to SKY** and
 select several photos together. Review the [date and place](#throwbacks).
