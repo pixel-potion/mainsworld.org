@@ -38,7 +38,7 @@ Depending on the features you use, we may collect:
 
 If you add email access or use it to post a Moment, we collect the email
 address you verify and the information needed to provide that sign-in and send
-its requested codes, verification links and account-change notices. We use a delivery provider for
+its requested codes and account-change notices. We use a delivery provider for
 those transactional messages. We do not use the address for marketing.
 
 We encrypt the address for the active email sign-in. If you replace, delete or unlink

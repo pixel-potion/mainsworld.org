@@ -30,9 +30,9 @@ see [Getting started](/how-it-works/getting-started).
 Capture or choose a photo or video, then review your draft. If you need to
 sign in, choose World Money for the current audience. To use email for a
 standalone Moment, select **Post publicly with email** or choose SKY.
-Enter your address and tap the arrow. Enter the
-six digits or paste the verification link in the same field. You can also open
-the link, confirm the request and return to your draft. You choose when to post.
+Enter your address and tap the arrow. Type or paste the six-digit code in
+the same field. You can edit the address or request another code after a
+minute. Your draft stays open until you choose to post.
 
 A new email account gets one starter credit across public SKY Moments and
 live SKY Vibes that accept guests. Eligible reactions can earn $MAIN for
@@ -46,16 +46,17 @@ requires linking and separate permission.
 
 **Starting in World Money**
 
-In **Backstage**, enter or edit **Email** and tap **Save**. Approve in
-World Money and verify the address from your inbox. Your previous email
+In **Backstage**, enter or edit **Email sign-in** and tap **Save**. Approve in
+World Money and enter the six-digit code from your inbox. Your previous email
 works until you verify the replacement. If you already have Moments under
-that address, review the link before combining accounts. Choose email
-notifications separately.
+that address, review the link before combining accounts. Verification alone leaves optional email alerts off.
+Open **Email preferences** to choose available topics. Product news is
+a separate choice. You still receive requested codes and account security notices.
 
 **Starting in a browser**
 
 Choose **Connect World Money**, verify the same email again and request a
-browser code. In Main's World in World Money, open **Backstage → Email**
+browser code. In Main's World in World Money, open **Backstage → Email sign-in**
 and choose **I have a browser code**. Enter the same address and the browser
 code, approve on your phone and finish the review in the original browser.
 
