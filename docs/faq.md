@@ -15,8 +15,12 @@ formerly World App. Main's World runs inside it as a mini app.
 
 ### Can I use email instead?
 
-When a host enables guest photos in a live SKY Vibe, you can verify an email
-address for one eligible photo credit. Email access has no daily refill. Eligible
+Yes. Link your email in Backstage to open the same Main with either email or
+World Money. Both give you access to your private Moments and balances.
+Purchases and claims still require World Money.
+
+If you’re new, a host can enable guest photos in a live SKY Vibe. Verify an email
+address for one eligible photo credit. Guest access has no daily refill. Eligible
 reactions from other Mains can earn $MAIN toward another eligible photo. It is
 not a substitute for a World Money account or World ID verification. See
 [Signing in](/how-it-works/signing-in).

@@ -113,3 +113,8 @@ Main's World doesn't require a real name or email. Human verification is
 separate. Only Vault claims require Orb verification.
 
 [Share a Moment](/how-it-works/moments) or [plan a Vibe](/how-it-works/vibes).
+
+## Signing in to see private Moments
+
+Once you [link your email](/how-it-works/signing-in), you can open the same
+private Moments with email or World Money. Your audience stays the same.
