@@ -321,6 +321,7 @@ const reviewedPublicMachinePaths = new Set([
 const reviewedProductReferences = new Set([
   'https://mains.world',
   'https://mains.world/space',
+  'https://mains.world/map?reel=astra',
 ]);
 const reviewedNonHttpDiscoveryReferences = new Set([
   'mailto:hello@mains.world',

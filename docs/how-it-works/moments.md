@@ -50,6 +50,29 @@ at two minutes. Play the clip back to check the sound before posting.
 If the microphone disconnects or the clip is silent, check microphone
 permissions and record again.
 
+## Make a private reel with Astra
+
+[Open the Astra reel beta](https://mains.world/map?reel=astra) in your browser.
+Sign in with World App or pair your computer. Email-only access doesn't work
+for this beta. You need your own Astra chat and no Mac app.
+
+1. Choose up to six of your own photos or clips from public SKY Moments outside
+   Vibes. Leave out posts with people tagged. One photo works too.
+2. Check that you have permission from everyone shown. Choose **Prepare my
+   brief** and review the cropped stills before sharing them.
+3. Copy the brief into your Astra chat or attach the saved image. Ask Astra
+   to “Edit my reel”. Paste the single line it returns back into Main's World.
+4. Choose **Render private reel**. Keep the tab visible and save the silent
+   video before closing. Your browser determines whether you get MP4 or WebM.
+
+**Starting with gallery photos?** Choose **Add throwback photos to SKY** and
+select several photos together. Review the [date and place](#throwbacks).
+Only choose SKY and post if you want that Moment to be **public**. Normal
+posting credits apply. The reel itself stays private.
+
+Main's World doesn't send the brief automatically. Closing the reel maker
+clears your draft here. It can't remove copies you saved or sent to your chat.
+
 ## Private recaps on Mac
 
 In the private Moment Studio beta, open a Moment and choose **Add to Studio**.
