@@ -27,6 +27,12 @@ audience rules. There is no 30-day archive cutoff.
 
 **Planned**
 
+- **Gallery video for Moments and Vibes.** You will be able to choose a
+  compatible video from your gallery when making a Moment or adding one to a
+  Vibe. The planned first version accepts H.264 MP4 or MOV video, with AAC
+  audio when sound is included, up to two minutes and 64 MB. A gallery video
+  will ask you to set its date and place before posting. Export clips in a
+  compatible format before adding them.
 - **REWIND highlights.** After a Vibe ends, a creator will be able to choose a
   published video and its audio for OpenAI to select a short excerpt. People who
   can already view the recap will be able to play the excerpts. This is in
