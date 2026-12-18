@@ -51,7 +51,9 @@ If the microphone disconnects or the clip is silent, check microphone
 permissions and record again.
 
 Turn your phone sideways for a wide shot. The shutter moves to the right.
-Tap **Filters** on the left to change the look.
+Tap **Filters** on the left to change the look. If the World App camera
+stays upright, tap the curved arrow before recording. Tap again to switch
+sides, or a third time to return to portrait.
 
 ## Adding a video from your gallery
 
@@ -60,7 +62,11 @@ pick a recording longer than two minutes. For a video on its own, enter
 when and where you recorded it. Play it back to check the picture and sound.
 
 Supported browsers convert iPhone videos recorded with High Efficiency Video
-Coding (HEVC) and compress large clips on your device. The prepared video
+Coding (HEVC) and compress large clips on your device. If your clip includes several
+soundtracks, the app keeps one compatible mix. Keep the app open while it
+works. Some phones take the length of the video to prepare it.
+
+The prepared video
 must fit within 50 mebibytes (MiB). Longer videos may lose detail. If a
 video cannot fit, the app leaves it out and keeps your original intact.
 It never trims or splits the recording. If your browser cannot process an
