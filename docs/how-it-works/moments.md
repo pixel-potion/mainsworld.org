@@ -80,10 +80,10 @@ iPhone recording, try Safari on the phone that recorded it.
 Tap a photo pin to see a Moment with the map still in view. Tap the
 photo to enlarge it. Tap the map to go back one step.
 
-Pull up the timeline at the bottom of the map or tap its handle. On a
-larger screen, the timeline opens on the right. The compact ruler fits the
-Moments in the map area. Open it to see nearby times in more detail. A double slash marks a long stretch of empty
-time that takes up less space on the ruler.
+Pull up the Timewheel at the bottom of the map or tap its handle. On a
+larger screen, the Timewheel opens on the right. The compact ruler fits the
+Moments in the map area. Open it to see nearby times in more detail. A double
+slash marks a long stretch of empty time that takes up less space on the ruler.
 
 Turn the wheel, drag the waveform or use the previous and next buttons.
 A number on the waveform groups Moments close together. Tap it to
@@ -95,7 +95,12 @@ Moments you can see in that Vibe. Choose **All Moments** to return to
 where you were on the map timeline.
 
 Choose **NOW** to return to the present. Pull the handle down to fold
-the timeline.
+the Timewheel.
+
+Tap **Moments** above the folded Timewheel to scroll through the feed.
+It includes Moments outside the current map area and follows your world and
+people filters. If you share your location, you can switch between **Nearby**
+and **All**.
 
 Tap the TV icon on the map to watch *Same Sky*. The wheel moves through the film
 in the order the Moments appear. Close the player to return to your
@@ -116,24 +121,26 @@ Sharing a regular link keeps the existing audience in place.
 
 Nearby Moments gather into a stack with a count. Tap the stack to open its list,
 then tap a Moment to open the detail view. Close it to return to the same list.
-The map keeps its selected time and world filters.
+Choose **Full feed** to browse beyond the stack.
 
 ## Stepping from moment to moment
 
-In an open Moment, swipe the card sideways to move through the Moments that were
-in the current view. On a computer, use the arrow buttons or the left and right
-arrow keys while the card has focus. The sequence follows the stack or list you
-opened.
+Use the arrows to move to an older or newer Moment. On a computer you can
+also use the left and right arrow keys while the card has focus. The number
+between the arrows shows your place in the sequence.
+
+If you opened a Moment from the Timewheel, the arrows follow that collection
+even when the map moves. The back arrow returns to the Timewheel. A stack,
+a feed and a Vibe each keep their own sequence.
 
 ## Reading a moment on your phone
 
-On a phone, the map stays above the Moment. The date and the previous and next
-buttons stay at the bottom as you scroll.
-Tap the right or left side to move through its photos and videos. Swipe
-sideways to move to the previous or next Moment. Swipe down to close it.
+The map stays above the Moment. Look for the arrows below the photo or video,
+or above it on short screens. They stay in view as you scroll to the comments.
+Tap **Moments** between the arrows to open the feed or return to your list.
 
-Swipe up or tap comments to open the caption, tags, and comments. A Moment's
-detail view names its world and audience.
+Tap a photo to enlarge it. Pull the handle up to read more or down to close
+the card. Tap the comment button to open the conversation.
 
 ## Moments inside a vibe
 
@@ -153,9 +160,11 @@ The app asks before you leave with unsaved changes.
 
 ## Finding a moment
 
-Move the map to the area you want to explore, then open the timeline.
+Move the map to the area you want to explore, then open the Timewheel.
 Tap a pin to see one Moment or a numbered stack to browse that group,
-newest first. **Locate** moves the map to a Moment's place, time, and world.
+newest first. The map shows the neighborhood around an open Moment. If you
+already zoomed in closer, it keeps your zoom. **Locate** moves the map to a
+Moment's place, time, and world.
 
 If a list fails to load, it shows a retry action. An empty list means the load
 succeeded with no matching Moments.
