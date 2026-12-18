@@ -96,6 +96,10 @@ On a larger screen it opens on the right.
 Swipe across the timeline, turn the dial or use the arrows to browse Moments
 without moving or zooming the map. Each pin points to its time on the ruler.
 
+On the map, square photo pins mark Moments and round pins mark Vibes.
+Tap a number on the map to choose from nearby Moments or Vibes.
+The gold outline follows the selected Moment when its pin is in view.
+
 Tap a numbered group on the ruler to zoom the timeline to those Moments.
 You can swipe through the group or tap a smaller group to look closer.
 If the Moments share the same instant, choose one from the photos.
@@ -177,8 +181,8 @@ The app asks before you leave with unsaved changes.
 ## Finding a moment
 
 Move the map to the area you want to explore, then open the Timewheel.
-Tap a pin on the map to see one Moment or a numbered map stack to browse that group,
-newest first. The map shows the neighborhood around an open Moment. If you
+Tap a photo pin to select a Moment or a numbered stack to browse that
+group, newest first. The map shows the neighborhood around an open Moment. If you
 already zoomed in closer, it keeps your zoom. **Locate** moves the map to a
 Moment's place, time, and world.
 
