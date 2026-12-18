@@ -12,9 +12,9 @@ You can return to it on the map.
 ## Every moment has a place and a time
 
 Tap the camera and choose **Photo** or **Video**. The camera starts with
-filters off. Choose **Upload photo** to pick a picture from your gallery
+filters off. Choose **Gallery** to pick a photo or video
 for a [throwback](#throwbacks), even if camera access is off. If you start
-by writing, you can still choose **Photo**, **Video** or **Upload photo**
+by writing, you can still choose **Photo**, **Video** or **Gallery**
 from your draft. Check the location before posting.
 A Moment can have exact coordinates even if there's no city or country
 name, such as on open water.
@@ -49,6 +49,22 @@ Tap the shutter to start and again to stop. Recording stops automatically
 at two minutes. Play the clip back to check the sound before posting.
 If the microphone disconnects or the clip is silent, check microphone
 permissions and record again.
+
+Turn your phone sideways for a wide shot. The shutter moves to the right.
+Tap **Filters** on the left to change the look.
+
+## Adding a video from your gallery
+
+Choose **Gallery** when you create a Moment or add one to a Vibe. You can
+pick a recording longer than two minutes. For a video on its own, enter
+when and where you recorded it. Play it back to check the picture and sound.
+
+Supported browsers convert iPhone videos recorded with High Efficiency Video
+Coding (HEVC) and compress large clips on your device. The prepared video
+must fit within 50 mebibytes (MiB). Longer videos may lose detail. If a
+video cannot fit, the app leaves it out and keeps your original intact.
+It never trims or splits the recording. If your browser cannot process an
+iPhone recording, try Safari on the phone that recorded it.
 
 ## Make a private reel {/* #make-a-private-reel-with-astra */}
 
@@ -196,8 +212,8 @@ Time travel can still find it at its original place and time.
 
 ## Throwbacks
 
-A **throwback** is a Moment posted from your photo gallery after the event. Its
-timestamp comes from when the photo was taken. The Moment is marked
+A **throwback** is a Moment posted from your gallery after the event.
+Its time comes from the photo or the date you enter. The Moment is marked
 **THROWBACK**.
 
 Main's World uses the date and place stored in the photo and asks you for
@@ -208,7 +224,7 @@ water, you can confirm it or pick another spot.
 Photo data can be edited, so it is not proof of when or where a photo was made.
 The map measures a throwback's stay from the capture time. If the date is
 outside the current map window, the app tells you before posting and rewinds the
-map to the photo's date after a successful post.
+map to the Moment's date after a successful post.
 
 ## What can go on the public world
 
