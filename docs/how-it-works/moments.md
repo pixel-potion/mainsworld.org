@@ -75,48 +75,6 @@ video cannot fit, the app leaves it out and keeps your original intact.
 It never trims or splits the recording. If your browser cannot process an
 iPhone recording, try Safari on the phone that recorded it.
 
-## Make a private reel {/* #make-a-private-reel-with-astra */}
-
-[Open the reel maker](https://mains.world/map?reel=astra) or choose
-**Make a private reel** from the film button on the map. Sign in with
-World App or pair your computer. Email-only access doesn't work for this beta.
-
-1. Pick up to six of your own photos or clips from untagged public SKY Moments
-   outside Vibes. One photo works too.
-2. Put your favorite last. The numbers show the order you tapped. Tap a photo
-   or clip again to remove it.
-3. Choose **Quick Cut · On this device**. Your browser picks a section of
-   each clip, animates still photos and holds the last shot a little longer
-   when there’s room. This option works without an AI account and sends
-   nothing to Astra.
-4. Keep the tab visible. Preview your silent, credited reel and choose
-   **Save private reel** before closing. Your browser determines whether you
-   get MP4 or WebM.
-
-**Prefer to edit with Astra?** Open **Edit with Astra**. Check that you
-have permission from everyone shown. Choose **Prepare my brief** and review
-the cropped stills. Copy the brief into your own Astra chat or attach the
-saved image. Ask Astra to “Edit my reel”, paste the single line it returns
-into Main's World and choose **Render private reel**.
-
-**Starting with gallery photos?** Choose **Add throwback photos to SKY** and
-select several photos together. Review the [date and place](#throwbacks).
-Only choose SKY and post if you want that Moment to be **public**. Normal
-posting credits apply. The reel itself stays private.
-
-Main's World doesn't send the brief automatically. Closing the reel maker
-clears your draft here. It can't remove copies you saved or sent to your chat.
-
-## Private recaps on Mac
-
-In the private Moment Studio beta, open a Moment and choose **Add to Studio**.
-You can rearrange up to 12 photos or videos. Download the selection and open
-it in Studio on your Mac. If your phone and Mac share a clipboard, you can
-also choose **Copy for Mac**, then **Paste from phone** in Studio.
-
-Review the thumbnails before approving an agent. Its provider may receive
-those previews. Your finished video stays on your Mac until you share it.
-
 ## Time travel
 
 Tap a photo pin to see a Moment with the map still in view. Tap the
