@@ -18,15 +18,15 @@ comment or reacting for the first time to an item costs one credit each.
   contributed to. When you're out of credits, an action can spend earned
   $MAIN instead. Check which balance you're using before you continue.
 
-### Email access in an eligible Vibe
+### Starting with email
 
-Email guest access starts with one eligible Vibe photo credit. It has no daily credit
-refill and cannot buy or spend a World Money balance by itself. When other
-Mains give eligible reactions to that photo, the email account can earn $MAIN
-toward another eligible Vibe photo. Linking the email account to World Money
-retires an unused starter credit. After linking, either sign-in shows the same
-balances. You choose separately in World Money whether email sign-in can spend
-energy credits on eligible Vibe photos, including credits you purchased.
+A new email account gets one free credit for a Moment, comment or reaction.
+Eligible reactions to your posts can earn you $MAIN toward your next action.
+
+For a free daily refill, [link your account to World Money](/how-it-works/signing-in).
+Your balance refills up to 10 credits each day. Linking retires any unused
+starter credit. If you've already used today's credits in World Money,
+linking won't refill them a second time.
 
 ## Claiming $MAIN
 

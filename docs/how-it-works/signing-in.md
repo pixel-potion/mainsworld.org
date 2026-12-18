@@ -39,20 +39,19 @@ World Money handles purchases, claims, device approvals and changes to how you
 sign in. You can see your balance without approving a payment. Spending credits
 on a guest photo from email requires a separate choice in World Money.
 
-## Start with email in an eligible Vibe
+## Start with email
 
-Some live SKY Vibes offer **email access** when a host turns on guest photos.
-World Money remains the first choice. If you choose email, enter an address you
-control and confirm the short-lived code we send there.
+Choose **Sign in with email** on the map and enter the six-digit code we send
+you. Your first credit is free. Spend it on a Moment, a comment or a reaction.
+Eligible reactions to your posts can earn you $MAIN to use for more actions.
 
-A new guest gets one eligible photo credit. It does not receive a daily
-refill. Eligible reactions from other Mains can earn $MAIN toward another
-eligible Vibe photo. Entering the code proves you can access that inbox. It does not
-prove that you are a unique human or replace World ID verification.
+Email alone has no daily refill. When you run out, choose **Connect World Money**
+in the Moment editor for up to 10 free credits a day. No purchase is required.
+Verifying an email confirms that you control the inbox. It doesn't verify your
+World ID.
 
-Your email session can review and delete its own Vibe photos. It cannot spend
-your World Money credits unless you later link the two accounts and explicitly
-allow that access.
+Some live SKY Vibes also accept guest photos when a host allows them.
+The same starter credit applies.
 
 ## Link email and World Money
 
@@ -65,13 +64,17 @@ review and confirm the link.
 
 **Starting in a browser**
 
-Choose **Connect World Money**, verify the same email again and request a
-browser code. In Main's World in World Money, open **Backstage → Email access**
-and choose **I have a browser code**. Enter the same address and the browser
-code, approve on your phone and finish the review in the original browser.
+Verify the same email again and request a browser code. Copy the code, then
+choose **Open World Money to approve**. You can also open Main’s World inside
+World Money and go to **Backstage → Email access**.
 
-Linking does not turn on spending from email access. An unused one-photo email
-credit retires when the accounts are linked.
+Choose **I have a browser code**. Enter the same address and the browser code,
+approve on your phone and return to the original tab. Check the profile and
+email before you confirm. If the code expires, request a new one.
+
+Linking retires any unused starter credit. You can use free credits and earned
+$MAIN from either sign-in. Spending purchased credits on guest Vibe photos
+requires separate approval.
 
 ## Only approve a code you can see yourself
 
