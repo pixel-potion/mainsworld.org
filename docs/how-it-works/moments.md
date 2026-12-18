@@ -153,12 +153,9 @@ The app asks before you leave with unsaved changes.
 
 ## Finding a moment
 
-Open the map menu and choose **Moments**. The list shows visible Moments,
-newest first, and follows your world, people, and connected-app filters.
-
-With location available, **NEARBY** shows Moments around you and **ALL** shows
-everything available. Without location, the list has one view. **Locate** moves
-the map to a Moment's place, time, and world.
+Move the map to the area you want to explore, then open the timeline.
+Tap a pin to see one Moment or a numbered stack to browse that group,
+newest first. **Locate** moves the map to a Moment's place, time, and world.
 
 If a list fails to load, it shows a retry action. An empty list means the load
 succeeded with no matching Moments.
