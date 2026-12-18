@@ -11,7 +11,7 @@ You can return to it on the map.
 
 ## Every moment has a place and a time
 
-Tap the camera and choose **Photo** or **Video**. The camera starts with
+Tap **+**, choose **Moment**, then choose **Photo** or **Video**. The camera starts with
 filters off. Choose **Gallery** to pick a photo or video
 for a [throwback](#throwbacks), even if camera access is off. If you start
 by writing, you can still choose **Photo**, **Video** or **Gallery**
@@ -110,10 +110,17 @@ those previews. Your finished video stays on your Mac until you share it.
 
 ## Time travel
 
-Pull up the timeline at the bottom of the map or tap its handle. Turn
-the wheel or drag the waveform to move through time. Use the previous
-and next buttons to step one Moment at a time. Tap the selected photo
-on the map to open it.
+Tap a photo pin to see a Moment with the map still in view. Tap the
+photo to enlarge it. Tap the map to go back one step.
+
+Pull up the timeline at the bottom of the map or tap its handle. On a
+larger screen, the timeline opens on the right. The ruler fits the
+Moments in the map area. A double slash marks a long stretch of empty
+time that takes up less space on the ruler.
+
+Turn the wheel, drag the waveform or use the previous and next buttons.
+A number above the waveform groups Moments close together. Tap it to
+pick one from the strip. Tap the selected photo or its title to open it.
 
 The bars below the waveform show when Vibes took place. Tap a bar to
 open a Vibe. When **View timeline** is available, it shows just the
