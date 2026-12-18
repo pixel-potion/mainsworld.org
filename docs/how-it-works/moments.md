@@ -135,9 +135,9 @@ a feed and a Vibe each keep their own sequence.
 
 ## Reading a moment on your phone
 
-The map stays above the Moment. The arrows sit just below the photo or video
-and stay in view as you scroll down to the comments. Tap **Moments** between
-the arrows to open the feed or return to the list you came from.
+The map stays above the Moment. Look for the arrows below the photo or video,
+or above it on short screens. They stay in view as you scroll to the comments.
+Tap **Moments** between the arrows to open the feed or return to your list.
 
 Tap a photo to enlarge it. Pull the handle up to read more or down to close
 the card. Tap the comment button to open the conversation.
