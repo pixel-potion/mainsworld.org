@@ -64,13 +64,17 @@ review and confirm the link.
 
 **Starting in a browser**
 
-Verify the same email again and request a browser code. Copy the code, then
-choose **Open World Money to approve**. You can also open Main’s World inside
-World Money and go to **Backstage → Email access**.
+Verify your email again and request a browser code. Copy it and choose
+**Open World Money to approve**. Enter the same email and the browser code.
+Approve on your phone, then return to your original tab to review the profile
+and email before you confirm. If the code expires, request a new one.
 
-Choose **I have a browser code**. Enter the same address and the browser code,
-approve on your phone and return to the original tab. Check the profile and
-email before you confirm. If the code expires, request a new one.
+If the form doesn’t open, go to **Backstage → Email access → I have a browser
+code** in Main’s World inside World Money.
+
+If you see **Email already linked**, this profile already has a sign-in
+address. Each profile can use one email. To open that profile in your browser,
+sign in with its linked address. Your accounts stay unchanged.
 
 Linking retires any unused starter credit. You can use free credits and earned
 $MAIN from either sign-in. Spending purchased credits on guest Vibe photos
