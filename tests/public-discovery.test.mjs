@@ -388,7 +388,6 @@ test('rejects private machine targets while preserving reviewed public and human
     'approved.md': [
       '[Open Main\'s World](https://mains.world)',
       '[Open SPACE](https://mains.world/space)',
-      '[Open Astra beta](https://mains.world/map?reel=astra)',
       '[Safety](https://mainsworld.org/how-it-works/safety-alerts)',
       '[Developer guide](https://mainsworld.org/developers/api)',
       '[OpenAPI](/api/connectives/v1/openapi.json)',
@@ -401,6 +400,7 @@ test('rejects private machine targets while preserving reviewed public and human
   for (const target of [
     'https://api.mains.world/oauth/token',
     'https://mains.world/oauth/token',
+    'https://mains.world/map?reel=astra',
     'https://mains.world/map?reel=astra&session=example',
     'https://mains.world/connectives/v1/link-sessions',
     'https://edge.mains.world/mcp/session',
