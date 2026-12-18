@@ -89,21 +89,17 @@ iPhone recording, try Safari on the phone that recorded it.
 Tap a photo pin to see a Moment with the map still in view. Tap the
 photo to enlarge it. Tap the map to go back one step.
 
-Move the map to the area you want to explore, then tap the folded timeline at
-the bottom of the map to open the Timewheel. On a larger screen, the Timewheel
-opens on the right. It keeps the map's current view: opening the Timewheel or
-scrubbing it does not zoom the map to one Moment.
+Move the map to the area you want to explore. Tap the folded timeline at
+the bottom of the map or pull its handle up to open the **Timewheel**.
+On a larger screen it opens on the right.
 
-The ruler shows nearby dates and the Moments in the area currently in view.
-Swipe across the timeline to move between Moments. When several Moments are
-at the same time, they form a stack with a count. Tap the stack to choose a
-Moment. Empty stretches take up less room on the ruler.
+Swipe across the timeline, turn the dial or use the arrows to browse Moments
+without moving or zooming the map. Each pin points to its time on the ruler.
+The spacing keeps neighboring Moments within reach, even across long gaps.
+If several Moments share a time, tap the count to choose one.
 
-Turn the dial, drag the waveform or use the previous and next buttons. A
-number on the waveform groups Moments at the same time; tap it to choose one.
-
-Tap the current Moment's title to open its detail. The **Moments** list remains
-available from the detail view. Tap the map to go back one step.
+Tap the selected photo or its title to open the Moment. Tap the map to go
+back one step.
 
 The bars below the timeline show when Vibes took place. Tap a bar to
 open a Vibe. When **View timeline** is available, it shows just the
@@ -113,8 +109,10 @@ where you were on the map timeline.
 Choose **NOW** to return to the present. Pull the handle down to fold
 the Timewheel.
 
-The list follows your world and people filters. If you share your location,
-you can switch between **Nearby** and **All**.
+Tap **Moments** between the arrows in a Moment's detail view to open the feed.
+It includes Moments outside the current map area and follows your world and
+people filters. If you share your location, you can switch between **Nearby**
+and **All**.
 
 Tap the TV icon on the map to watch *Same Sky*. The wheel moves through the film
 in the order the Moments appear. Close the player to return to your
@@ -151,7 +149,7 @@ a feed and a Vibe each keep their own sequence.
 
 The map stays above the Moment. Look for the arrows below the photo or video,
 or above it on short screens. They stay in view as you scroll to the comments.
-Tap **Moments** between the arrows to return to the list.
+Tap **Moments** between the arrows to open the feed or return to your list.
 
 Tap a photo to enlarge it. Pull the handle up to read more or down to close
 the card. Tap the comment button to open the conversation.
