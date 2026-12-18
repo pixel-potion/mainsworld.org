@@ -95,8 +95,12 @@ On a larger screen it opens on the right.
 
 Swipe across the timeline, turn the dial or use the arrows to browse Moments
 without moving or zooming the map. Each pin points to its time on the ruler.
-The spacing keeps neighboring Moments within reach, even across long gaps.
-If several Moments share a time, tap the count to choose one.
+
+Tap a numbered group on the ruler to zoom the timeline to those Moments.
+You can swipe through the group or tap a smaller group to look closer.
+If the Moments share the same instant, choose one from the photos.
+Tap **Full history** to see the whole timeline again with your Moment
+still selected. The map stays in place.
 
 Tap the selected photo or its title to open the Moment. Tap the map to go
 back one step.
@@ -173,7 +177,7 @@ The app asks before you leave with unsaved changes.
 ## Finding a moment
 
 Move the map to the area you want to explore, then open the Timewheel.
-Tap a pin to see one Moment or a numbered stack to browse that group,
+Tap a pin on the map to see one Moment or a numbered map stack to browse that group,
 newest first. The map shows the neighborhood around an open Moment. If you
 already zoomed in closer, it keeps your zoom. **Locate** moves the map to a
 Moment's place, time, and world.
