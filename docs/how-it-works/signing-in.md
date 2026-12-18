@@ -89,5 +89,13 @@ claims also require Orb verification.
 
 ## How long a computer stays signed in
 
-A computer paired with World Money stays signed in for about 12 hours. Email sign-in stays in the current tab. Sign out before you leave a shared
-computer. You can't sign it out remotely from your phone.
+A computer paired with World Money stays signed in for about 12 hours.
+
+After you sign in with a linked email, you can open Main's World in another
+tab in the same browser profile. Closing the browser doesn’t sign you out.
+You stay signed in until you log out or your session expires. Signing out
+ends that email session across those tabs.
+A guest photo session stays in its original tab.
+
+On a shared device, sign out before you leave. You can't sign the computer out
+remotely from your phone.
