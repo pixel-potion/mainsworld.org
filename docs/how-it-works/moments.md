@@ -110,22 +110,22 @@ those previews. Your finished video stays on your Mac until you share it.
 
 ## Time travel
 
-Move the map to a place and tap the clock with the backward arrow.
-The filmstrip runs from oldest to newest. Choose what you want to see.
+Pull up the timeline at the bottom of the map or tap its handle. Turn
+the wheel or drag the waveform to move through time. Use the previous
+and next buttons to step one Moment at a time. Tap the selected photo
+on the map to open it.
 
-- **Area** shows Moments and Vibes in view.
-- **This pin** appears when the selected Moment shares its spot with
-  other Moments. Choose it to compare visits to that spot.
-- **Vibes** shows one stop for each gathering in the area. Tap its name
-  to enter the room or watch its recap.
+The bars below the waveform show when Vibes took place. Tap a bar to
+open a Vibe. When **View timeline** is available, it shows just the
+Moments you can see in that Vibe. Choose **All Moments** to return to
+where you were on the map timeline.
 
-Drag across the frames or step with the arrows. Hold at the edge during a
-drag to keep moving through a long timeline. Tap the selected frame or its
-name to open it. The full date and time appear above the frames.
+Choose **NOW** to return to the present. Pull the handle down to fold
+the timeline.
 
-Choose **Area** to see the surrounding places again. **NOW** returns to the
-present at the same place and zoom. The location button takes you back to
-your current position.
+When you watch *Same Sky* on the map, the wheel moves through the film
+in the order the Moments appear. Close the player to return to your
+previous place and time.
 
 If you follow a regular link to a Moment that has faded from today's map,
 close the Moment to see its pin on the day it happened. Your map filters
