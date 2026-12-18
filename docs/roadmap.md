@@ -86,6 +86,12 @@ totals to decide how future recaps should begin.
 
 Voting is separate from approving an agent to see previews.
 
+## Content licensing (planned)
+
+The private reel beta uses only your own eligible Moments. We plan to let
+creators choose whether to offer their work for use in someone else's edit.
+A public SKY post alone won't make it available in the reel picker.
+
 ## Notifications
 
 **Planned** · In Backstage, you’ll be able to choose which updates reach you
