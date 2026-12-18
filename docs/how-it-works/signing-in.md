@@ -92,8 +92,9 @@ claims also require Orb verification.
 A computer paired with World Money stays signed in for about 12 hours.
 
 After you sign in with a linked email, you can open Main's World in another
-tab in the same browser profile. You stay signed in until you log out or your
-session expires. Signing out ends that email session across those tabs.
+tab in the same browser profile. Closing the browser doesn’t sign you out.
+You stay signed in until you log out or your session expires. Signing out
+ends that email session across those tabs.
 A guest photo session stays in its original tab.
 
 On a shared device, sign out before you leave. You can't sign the computer out
