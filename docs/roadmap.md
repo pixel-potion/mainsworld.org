@@ -15,6 +15,9 @@ no promised release date.
 [Moment](/how-it-works/moments), you can use the saved
 request to check whether it went through. This works inside Vibes too.
 
+You can add a video from your gallery to a Moment or a Vibe, including
+recordings longer than two minutes.
+
 ## Vibes
 
 **Live** · You can start a Vibe now or plan a LAND or DEEP Vibe with a start, an optional end, a
@@ -27,20 +30,9 @@ audience rules. There is no 30-day archive cutoff.
 
 **Planned**
 
-- **Gallery video for Moments and Vibes.** You will be able to choose a video
-  from your gallery when making a Moment or adding one to a Vibe. In supported
-  browsers, the app will convert an iPhone HEVC video on your device to H.264
-  and compress an oversized H.264 or HEVC clip automatically. Audio can be
-  included as AAC. A demo will preview a prepared upload up to 192 MB per clip.
-  The initial gallery budget will be 50 MB because the project-wide storage
-  limit is currently 50 MB. Longer originals may be saved at lower quality to
-  fit. If the app cannot fit a clip, it will reject it without trimming or
-  splitting it. Conversion and compression will not send the video to a remote
-  service. A gallery video will ask you to set its date and place before
-  posting. A wider rollout still depends on a higher project-wide storage limit
-  and successful device testing of resumable uploads. If your browser cannot
-  process a clip, try Safari on the iPhone that recorded it. The built-in
-  camcorder remains a separate option and is limited to two minutes.
+- **Larger gallery videos.** We plan to raise the size limit for prepared
+  videos so longer recordings can keep more detail. We’re testing uploads
+  that can resume after a connection drops.
 - **REWIND highlights.** After a Vibe ends, a creator will be able to choose a
   published video and its audio for OpenAI to select a short excerpt. People who
   can already view the recap will be able to play the excerpts. This is in
