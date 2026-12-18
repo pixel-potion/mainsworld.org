@@ -19,11 +19,9 @@ Yes. Link your email in Backstage to open the same Main with either email or
 World Money. Both give you access to your private Moments and balances.
 Purchases and claims still require World Money.
 
-If you’re new, a host can enable guest photos in a live SKY Vibe. Verify an email
-address for one eligible photo credit. Guest access has no daily refill. Eligible
-reactions from other Mains can earn $MAIN toward another eligible photo. It is
-not a substitute for a World Money account or World ID verification. See
-[Signing in](/how-it-works/signing-in).
+You can also start with just an email address. Your first credit covers one
+Moment, comment or reaction. [Connect World Money](/how-it-works/signing-in)
+for up to 10 free credits a day. You don’t have to buy credits to keep posting.
 
 ### Can I use Main's World on my computer?
 

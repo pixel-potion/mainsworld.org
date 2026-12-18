@@ -31,6 +31,15 @@ If you close a new Moment with unsaved changes, choose **Keep editing** to retur
 your draft or **Discard** to clear it. This protects your work while the
 app is open. Closing the app can still erase an unfinished Moment.
 
+If you run out of credits and tap **Connect World Money** while composing,
+Main’s World saves a draft in your browser before you leave. Keep the original
+tab open and return to it within 24 hours. If asked, sign in with the same
+email. For a Vibe draft, open the same Vibe again. Check the photo, caption,
+location and audience before you post. Connecting never publishes the draft.
+
+The saved copy is local to that browser. Closing the tab or clearing browser
+data can prevent recovery.
+
 ## Retrying a post
 
 If your connection drops while posting, check for the Moment first. If
