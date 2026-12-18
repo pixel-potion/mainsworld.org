@@ -11,7 +11,7 @@ You can return to it on the map.
 
 ## Every moment has a place and a time
 
-Tap the camera and choose **Photo** or **Video**. The camera starts with
+Tap **+**, choose **Moment**, then choose **Photo** or **Video**. The camera starts with
 filters off. Choose **Gallery** to pick a photo or video
 for a [throwback](#throwbacks), even if camera access is off. If you start
 by writing, you can still choose **Photo**, **Video** or **Gallery**
@@ -119,22 +119,29 @@ those previews. Your finished video stays on your Mac until you share it.
 
 ## Time travel
 
-Move the map to a place and tap the clock with the backward arrow.
-The filmstrip runs from oldest to newest. Choose what you want to see.
+Tap a photo pin to see a Moment with the map still in view. Tap the
+photo to enlarge it. Tap the map to go back one step.
 
-- **Area** shows Moments and Vibes in view.
-- **This pin** appears when the selected Moment shares its spot with
-  other Moments. Choose it to compare visits to that spot.
-- **Vibes** shows one stop for each gathering in the area. Tap its name
-  to enter the room or watch its recap.
+Pull up the timeline at the bottom of the map or tap its handle. On a
+larger screen, the timeline opens on the right. The ruler fits the
+Moments in the map area. A double slash marks a long stretch of empty
+time that takes up less space on the ruler.
 
-Drag across the frames or step with the arrows. Hold at the edge during a
-drag to keep moving through a long timeline. Tap the selected frame or its
-name to open it. The full date and time appear above the frames.
+Turn the wheel, drag the waveform or use the previous and next buttons.
+A number above the waveform groups Moments close together. Tap it to
+pick one from the strip. Tap the selected photo or its title to open it.
 
-Choose **Area** to see the surrounding places again. **NOW** returns to the
-present at the same place and zoom. The location button takes you back to
-your current position.
+The bars below the waveform show when Vibes took place. Tap a bar to
+open a Vibe. When **View timeline** is available, it shows just the
+Moments you can see in that Vibe. Choose **All Moments** to return to
+where you were on the map timeline.
+
+Choose **NOW** to return to the present. Pull the handle down to fold
+the timeline.
+
+When you watch *Same Sky* on the map, the wheel moves through the film
+in the order the Moments appear. Close the player to return to your
+previous place and time.
 
 If you follow a regular link to a Moment that has faded from today's map,
 close the Moment to see its pin on the day it happened. Your map filters

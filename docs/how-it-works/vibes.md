@@ -20,16 +20,17 @@ access for guest photos in a live SKY Vibe. A verified email starts with one
 eligible photo credit and has no daily refill. Eligible reactions from other
 Mains can earn $MAIN toward another eligible photo. Email access does not make
 the guest a Vibe member or give it the host's controls. An immediate Vibe normally needs a second
-Main within ten minutes to go live. Close the room with the **X** to stay a member.
+Main within ten minutes to go live. Choose **Back** or **X** to close the room and stay a member.
 Choosing **LEAVE VIBE** and confirming removes you from the room and
 its recap from your **Past Vibes** list.
 The Vibe ends when the last person leaves, its end time arrives or about
 two hours pass without activity.
 
+To start a Vibe, tap **+** on the map and choose **Vibe**.
 A clock shows when a planned Vibe starts. A green **LIVE** pin opens a
 room in progress. A play symbol marks a recap.
-The map footprint grows with attendance. Afterward, you can revisit
-the published story.
+Choose **View timeline** when available to browse the Moments you can see in that Vibe.
+Choose **All Moments** to return to the map timeline.
 
 <a id="hosted-never-owned" />
 
@@ -79,7 +80,7 @@ Only published Moments appear in the recap.
 
 ## Return to a past vibe
 
-Open time travel at the venue, choose **Vibes** and tap the selected name. A live
+Open the timeline at the venue and tap the Vibe’s bar below the waveform. A live
 Vibe opens the room. An ended Vibe opens its recap. Tap **Now** to return
 to the present at the same place.
 You can also open **Backstage**, choose **Past Vibes** and tap **Play**
