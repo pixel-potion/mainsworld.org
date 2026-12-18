@@ -26,11 +26,12 @@ its recap from your **Past Vibes** list.
 The Vibe ends when the last person leaves, its end time arrives or about
 two hours pass without activity.
 
-To start a Vibe, tap **+** on the map and choose **Vibe**.
+To start a Vibe, tap **+** on the map and choose **Start a Vibe**.
 A clock shows when a planned Vibe starts. A green **LIVE** pin opens a
 room in progress. A play symbol marks a recap.
 Choose **View timeline** when available to browse the Moments you can see in that Vibe.
-Choose **All Moments** to return to the map timeline.
+Tap the map to go back one step. Choose **All Moments** to return straight to
+your spot on the map timeline.
 
 <a id="hosted-never-owned" />
 

@@ -11,7 +11,7 @@ You can return to it on the map.
 
 ## Every moment has a place and a time
 
-Tap **+**, choose **Moment**, then choose **Photo** or **Video**. The camera starts with
+Tap **+**, choose **Capture a Moment**, then choose **Photo** or **Video**. The camera starts with
 filters off. Choose **Gallery** to pick a photo or video
 for a [throwback](#throwbacks), even if camera access is off. If you start
 by writing, you can still choose **Photo**, **Video** or **Gallery**
@@ -81,12 +81,12 @@ Tap a photo pin to see a Moment with the map still in view. Tap the
 photo to enlarge it. Tap the map to go back one step.
 
 Pull up the timeline at the bottom of the map or tap its handle. On a
-larger screen, the timeline opens on the right. The ruler fits the
-Moments in the map area. A double slash marks a long stretch of empty
+larger screen, the timeline opens on the right. The compact ruler fits the
+Moments in the map area. Open it to see nearby times in more detail. A double slash marks a long stretch of empty
 time that takes up less space on the ruler.
 
 Turn the wheel, drag the waveform or use the previous and next buttons.
-A number above the waveform groups Moments close together. Tap it to
+A number on the waveform groups Moments close together. Tap it to
 pick one from the strip. Tap the selected photo or its title to open it.
 
 The bars below the waveform show when Vibes took place. Tap a bar to
@@ -97,7 +97,7 @@ where you were on the map timeline.
 Choose **NOW** to return to the present. Pull the handle down to fold
 the timeline.
 
-When you watch *Same Sky* on the map, the wheel moves through the film
+Tap the TV icon on the map to watch *Same Sky*. The wheel moves through the film
 in the order the Moments appear. Close the player to return to your
 previous place and time.
 
@@ -107,9 +107,9 @@ still apply. Choose **NOW** to see the same place today.
 
 ## Opening a pin
 
-Tap a Moment pin to see its card over the map. The card shows the saved
-city and country when available. You can give a thumbs up, open comments
-or share from the card. Tap the photo or caption for the full Moment.
+Tap a Moment pin to see its card over the map. The pin shows the saved
+city and country when available. You can give a thumbs up or open comments
+on the card. Share is above the map. Tap the photo to enlarge it.
 Sharing a regular link keeps the existing audience in place.
 
 ## Browsing a busy corner of the map
@@ -127,7 +127,8 @@ opened.
 
 ## Reading a moment on your phone
 
-On a phone, the map strip stays at the top while the Moment fills the screen.
+On a phone, the map stays above the Moment. The date and the previous and next
+buttons stay at the bottom as you scroll.
 Tap the right or left side to move through its photos and videos. Swipe
 sideways to move to the previous or next Moment. Swipe down to close it.
 
@@ -152,12 +153,9 @@ The app asks before you leave with unsaved changes.
 
 ## Finding a moment
 
-Choose **MOMENTS** at the bottom of the map. The list shows visible Moments,
-newest first, and follows your world, people, and connected-app filters.
-
-With location available, **NEARBY** shows Moments around you and **ALL** shows
-everything available. Without location, the list has one view. **Locate** moves
-the map to a Moment's place, time, and world.
+Move the map to the area you want to explore, then open the timeline.
+Tap a pin to see one Moment or a numbered stack to browse that group,
+newest first. **Locate** moves the map to a Moment's place, time, and world.
 
 If a list fails to load, it shows a retry action. An empty list means the load
 succeeded with no matching Moments.
@@ -187,7 +185,7 @@ Time travel can still find it at its original place and time.
 ## Throwbacks
 
 A **throwback** is a Moment posted from your gallery after the event.
-Its time comes from the photo or the date you enter. The Moment is marked
+Tap **+** and choose **Post a Throwback**. Its time comes from the photo or the date you enter. The Moment is marked
 **THROWBACK**.
 
 Main's World uses the date and place stored in the photo and asks you for
