@@ -89,16 +89,19 @@ iPhone recording, try Safari on the phone that recorded it.
 Tap a photo pin to see a Moment with the map still in view. Tap the
 photo to enlarge it. Tap the map to go back one step.
 
-Pull up the Timewheel at the bottom of the map or tap its handle. On a
-larger screen, the Timewheel opens on the right. The compact ruler fits the
-Moments in the map area. Open it to see nearby times in more detail. A double
-slash marks a long stretch of empty time that takes up less space on the ruler.
+Move the map to the area you want to explore. Tap the folded timeline at
+the bottom of the map or pull its handle up to open the **Timewheel**.
+On a larger screen it opens on the right.
 
-Turn the wheel, drag the waveform or use the previous and next buttons.
-A number on the waveform groups Moments close together. Tap it to
-pick one from the strip. Tap the selected photo or its title to open it.
+Swipe across the timeline, turn the dial or use the arrows to browse Moments
+without moving or zooming the map. Each pin points to its time on the ruler.
+The spacing keeps neighboring Moments within reach, even across long gaps.
+If several Moments share a time, tap the count to choose one.
 
-The bars below the waveform show when Vibes took place. Tap a bar to
+Tap the selected photo or its title to open the Moment. Tap the map to go
+back one step.
+
+The bars below the timeline show when Vibes took place. Tap a bar to
 open a Vibe. When **View timeline** is available, it shows just the
 Moments you can see in that Vibe. Choose **All Moments** to return to
 where you were on the map timeline.
@@ -106,7 +109,7 @@ where you were on the map timeline.
 Choose **NOW** to return to the present. Pull the handle down to fold
 the Timewheel.
 
-Tap **Moments** above the folded Timewheel to scroll through the feed.
+Tap **Moments** between the arrows in a Moment's detail view to open the feed.
 It includes Moments outside the current map area and follows your world and
 people filters. If you share your location, you can switch between **Nearby**
 and **All**.
