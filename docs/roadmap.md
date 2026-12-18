@@ -15,6 +15,9 @@ no promised release date.
 [Moment](/how-it-works/moments), you can use the saved
 request to check whether it went through. This works inside Vibes too.
 
+You can add a video from your gallery to a Moment or a Vibe, including
+recordings longer than two minutes.
+
 ## Vibes
 
 **Live** · You can start a Vibe now or plan a LAND or DEEP Vibe with a start, an optional end, a
@@ -27,6 +30,9 @@ audience rules. There is no 30-day archive cutoff.
 
 **Planned**
 
+- **Larger gallery videos.** We plan to raise the size limit for prepared
+  videos so longer recordings can keep more detail. We’re testing uploads
+  that can resume after a connection drops.
 - **REWIND highlights.** After a Vibe ends, a creator will be able to choose a
   published video and its audio for OpenAI to select a short excerpt. People who
   can already view the recap will be able to play the excerpts. This is in
