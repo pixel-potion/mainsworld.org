@@ -34,12 +34,16 @@ Depending on the features you use, we may collect:
 - support messages and the information you include in them; and
 - security, moderation, and operational logs.
 
-### Email access for eligible Vibe photos
+### Email sign-in and guest photos
 
 If you add email access or use it for a Vibe photo, we collect the email
 address you verify and the information needed to provide that sign-in and send
 its requested codes and account-change notices. We use a delivery provider for
 those transactional messages. We do not use the address for marketing.
+
+If you sign in with a linked address, other tabs in the same browser profile
+can open your account and private Moments until you sign out or your session
+expires. Always sign out on a shared device.
 
 We encrypt the address for the active email sign-in. If you delete or unlink
 email access, we remove the address mapping and keep a limited pseudonymous
