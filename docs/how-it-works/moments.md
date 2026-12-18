@@ -44,24 +44,33 @@ unsure, check your [transaction history](/the-economy) before posting again.
 
 ## Recording a video
 
-Allow camera and microphone access, choose your lens and select **Video**.
+Choose your lens and tap **Video**. Allow camera and microphone access.
+In World App, the microphone needs permission in two places. Allow World App
+to use it in your phone settings and allow Main’s World to use it in World App.
+If you change either setting, tap **Video** again.
+
 Tap the shutter to start and again to stop. Recording stops automatically
 at two minutes. Play the clip back to check the sound before posting.
 If the microphone disconnects or the clip is silent, check microphone
 permissions and record again.
 
-Turn your phone sideways for a wide shot. The shutter moves to the right.
+If your screen rotates, turn your phone sideways for a wide shot. The shutter moves to the right.
 Tap **Filters** on the left to change the look.
 
 ## Adding a video from your gallery
 
 Choose **Gallery** when you create a Moment or add one to a Vibe. You can
-pick a recording longer than two minutes. For a video on its own, enter
+pick a recording longer than two minutes. On iPhone, **Take Photo or Video**
+opens the phone’s camera. When you accept the recording, it follows the
+same steps as a clip from your library. For a video on its own, enter
 when and where you recorded it. Play it back to check the picture and sound.
 
 Supported browsers convert iPhone videos recorded with High Efficiency Video
-Coding (HEVC) and compress large clips on your device. The prepared video
-must fit within 50 mebibytes (MiB). Longer videos may lose detail. If a
+Coding (HEVC) and compress large clips on your device. If your clip includes several
+soundtracks, the app keeps one compatible mix. Keep the app open while it
+works. Some phones take the length of the video to prepare it.
+
+The prepared video must fit within 50 mebibytes (MiB). Longer videos may lose detail. If a
 video cannot fit, the app leaves it out and keeps your original intact.
 It never trims or splits the recording. If your browser cannot process an
 iPhone recording, try Safari on the phone that recorded it.
