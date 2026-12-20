@@ -29,9 +29,8 @@ two hours pass without activity.
 To start a Vibe, tap **+** on the map and choose **Start a Vibe**.
 A clock shows when a planned Vibe starts. A green **LIVE** pin opens a
 room in progress. A play symbol marks a recap.
-Choose **View timeline** when available to browse the Moments you can see in that Vibe.
-Tap the map to go back one step. Choose **All Moments** to return straight to
-your spot on the map timeline.
+Choose **Browse Moments** when available to see the Vibe’s own timeline.
+Choose **All Moments** to return to your spot on the map timeline.
 
 <a id="hosted-never-owned" />
 
@@ -60,9 +59,9 @@ When watching a clip, tap the Vibe name at the top to return to the story.
 If the host hasn't chosen a cover, the story can show recent photos and
 videos you have access to.
 
-With two or more Moments available, drag the filmstrip in **The story so far**
-or use the arrows. Tap a name to open that Moment. Browsing the story
-leaves your map time in place.
+Tap a photo in **The story so far** to open a Moment. If you see a
+filmstrip, drag it or use the arrows to move through the story.
+Browsing the story leaves your map time in place.
 
 Each Moment takes the Vibe's world. A Vibe Moment stays in the Vibe story and
 does not become a separate map pin or ordinary Moments-list entry.
@@ -81,9 +80,13 @@ Only published Moments appear in the recap.
 
 ## Return to a past vibe
 
-Open the timeline at the venue and tap the Vibe’s bar below the waveform. A live
-Vibe opens the room. An ended Vibe opens its recap. Tap **Now** to return
-to the present at the same place.
+Open the Timewheel at the venue. If several Vibes share a dated group,
+tap the group to see them separately. Tap the Vibe’s bar to open its room.
+
+After the Vibe ends, choose **Play recap** to watch published Moments
+you can see. You can watch beside the map or switch to full screen.
+If there are no published Moments you can see, there is no recap to play.
+Tap **Now** on the Timewheel to return to the present at the same place.
 You can also open **Backstage**, choose **Past Vibes** and tap **Play**
 for a Vibe you belonged to when it ended.
 

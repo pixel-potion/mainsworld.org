@@ -86,33 +86,39 @@ iPhone recording, try Safari on the phone that recorded it.
 
 ## Time travel
 
-Tap a photo pin to see a Moment with the map still in view. Tap the
-photo to enlarge it. Tap the map to go back one step.
+Move the map to the area you want to explore. Tap the handle on the
+folded timeline to open the **Timewheel**. Dates and numbers on the
+folded ruler show where Moments are close together in time.
 
-Move the map to the area you want to explore. Tap the folded timeline at
-the bottom of the map or pull its handle up to open the **Timewheel**.
-On a larger screen it opens on the right.
+On desktop, the Timewheel floats over the map. When you open a
+full-height panel, the map centers in the space beside it.
 
-Swipe across the timeline, turn the dial or use the arrows to browse Moments
+### Explore a time
+
+Swipe across the timeline, turn the dial or use the arrows to browse
 without moving or zooming the map. Each pin points to its time on the ruler.
 
-On the map, square photo pins mark Moments and round pins mark Vibes.
-Tap a number on the map to choose from nearby Moments or Vibes.
-The gold outline follows the selected Moment when its pin is in view.
-
-Tap a numbered group on the ruler to zoom the timeline to those Moments.
+Tap a numbered group on the ruler to see just that part of the timeline.
 You can swipe through the group or tap a smaller group to look closer.
 If the Moments share the same instant, choose one from the photos.
-Tap **Full history** to see the whole timeline again with your Moment
-still selected. The map stays in place.
+Use **Previous range** to go back one level and **Full history** to see
+the whole timeline again.
 
-Tap the selected photo or its title to open the Moment. Tap the map to go
-back one step.
+### Explore a place
 
-The bars below the timeline show when Vibes took place. Tap a bar to
-open a Vibe. When **View timeline** is available, it shows just the
-Moments you can see in that Vibe. Choose **All Moments** to return to
-where you were on the map timeline.
+On the map, square photo pins mark Moments and round pins mark Vibes.
+Tap a numbered stack of Moments to zoom the map to that group. The
+Timewheel shows only those Moments. Tap a smaller stack to narrow the
+area again. Use **Previous area** to go back one level or **All places**
+to return to the original map view.
+
+Tap the selected photo or its title to open a Moment. Use the arrow
+at the top of the Moment to return to the timeline.
+
+The bars below the ruler show when [Vibes](/how-it-works/vibes) took place.
+Tap a dated group to see the Vibes in that range, then tap a bar to open
+a Vibe. Choose **Browse Moments** to explore its story. **All Moments**
+returns you to your place on the map timeline.
 
 Choose **NOW** to return to the present. Pull the handle down to fold
 the Timewheel.
