@@ -143,6 +143,10 @@ city and country when available. You can give a thumbs up or open comments
 on the card. Share is above the map. Tap the photo to enlarge it.
 Sharing a regular link keeps the existing audience in place.
 
+When you open a Moment from a pin or a shared link, tap an empty part
+of the map to close the card. The map keeps its current position and zoom,
+even if you moved it while the card was open.
+
 ## Browsing a busy corner of the map
 
 Nearby Moments gather into a stack with a count. Tap the stack to open its list,
