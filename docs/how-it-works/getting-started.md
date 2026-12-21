@@ -1,7 +1,7 @@
 ---
 sidebar_position: 0
 title: Getting started
-description: Explore the public map as a guest, choose a photo, or sign in with World Money.
+description: Explore the map as a guest or join Main’s World with email or World Money.
 ---
 
 # Getting started
@@ -26,8 +26,19 @@ that session.
 
 ## When you want to sign in
 
-To share a Moment, react or join a Vibe, use **World Money**, the wallet app
-formerly called World App. Main's World is a mini app inside it.
+Choose email or World Money. You can sign up with either one without an Orb.
+
+**With email**
+
+On the map, choose **LOG IN**, then **Sign in with email**.
+Enter your address, choose **Send code** and confirm the six-digit code in your
+inbox. This creates your account the first time. Use the same address when
+you come back. If you already have a Main, use its
+[linked email address](/how-it-works/signing-in).
+
+**With World Money**
+
+Main's World is a mini app inside World Money, formerly called World App.
 
 1. Get World Money from the [App Store](https://apps.apple.com/app/id1560859847)
    or [Google Play](https://play.google.com/store/apps/details?id=com.worldcoin).
@@ -67,9 +78,12 @@ For the latest 50 changes to your balance, open **Transactions** in Backstage.
 
 ## About the Orb
 
-Signing in confirms you control a wallet. Human verification is a separate
-step. You only need Orb verification to [claim $MAIN](/the-economy) through
-the Vault.
+Allow about five minutes to set up World ID on your phone. World ID helps
+protect the community from bots and fake accounts.
+
+[Orb verification](https://world.org/world-id-verify) is a separate in-person
+check. Main's World only requires it to [withdraw $MAIN](/the-economy)
+from the Vault. That keeps withdrawals limited to verified humans.
 
 ## When a step doesn't work
 
