@@ -98,19 +98,21 @@ full-height panel, the map centers in the space beside it.
 Swipe across the timeline, turn the dial or use the arrows to browse
 without moving or zooming the map. Each pin points to its time on the ruler.
 
-Tap a numbered group on the ruler to see just that part of the timeline.
-You can swipe through the group or tap a smaller group to look closer.
-If the Moments share the same instant, choose one from the photos.
-Use **Previous range** to go back one level and **Full history** to see
-the whole timeline again.
+Tap a numbered group on the folded or open ruler. The map zooms to
+fit those Moments, and the Timewheel shows only that group. When the
+Moments are on opposite sides of the globe, the map flattens so you
+can see them together.
 
 ### Explore a place
 
 On the map, square photo pins mark Moments and round pins mark Vibes.
-Tap a numbered stack of Moments to zoom the map to that group. The
-Timewheel shows only those Moments. Tap a smaller stack to narrow the
-area again. Use **Previous area** to go back one level or **All places**
-to return to the original map view.
+Tap a numbered stack of Moments to focus the map and Timewheel on
+that group. You can switch between the map and the ruler as you tap
+smaller groups. Each tap narrows both views together.
+
+Use **Previous range** on the ruler or **Previous area** on the map
+to go back one level. At the first group, **Full history** or
+**All places** brings back the original view.
 
 Tap the selected photo or its title to open a Moment. Use the arrow
 at the top of the Moment to return to the timeline.
@@ -149,9 +151,10 @@ even if you moved it while the card was open.
 
 ## Browsing a busy corner of the map
 
-Nearby Moments gather into a stack with a count. Tap the stack to open its list,
-then tap a Moment to open the detail view. Close it to return to the same list.
-Choose **Full feed** to browse beyond the stack.
+Nearby Moments gather into a stack with a count. Tap the stack to zoom in.
+If the whole group still shares one pin, tap it again to choose a Moment
+from the list. When several Moments share the same instant, you can also
+pick a photo on the ruler.
 
 ## Stepping from moment to moment
 
