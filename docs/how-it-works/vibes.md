@@ -102,8 +102,10 @@ Tap the center of a Moment to open it. Previous and next stay within that Vibe.
 At the end, choose **Replay** to watch again or **Share the reel** to send a
 link to the Vibe. A special link opens that Vibe only and has its own expiry.
 
-When a sign-in prompt opens, the reel pauses. Close the prompt to return
-to the same Moment.
+On the web, tap the heart or send a comment to bring up sign-in if you're
+signed out. Choose **Sign in with email** to create an account or sign in
+with a code, or **Open in World Money**. The reel pauses while you sign in.
+Close the prompt to return to the same Moment.
 
 ## Plan a vibe ahead
 
