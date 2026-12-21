@@ -84,7 +84,7 @@ Open the Timewheel at the venue. If several Vibes share a dated group,
 tap the group to see them separately. Tap the Vibe’s bar to open its room.
 
 After the Vibe ends, choose **Play recap** to watch published Moments
-you can see. You can watch beside the map or switch to full screen.
+you can see. The recap opens in full screen. You can shrink it to see the map.
 If there are no published Moments you can see, there is no recap to play.
 Tap **Now** on the Timewheel to return to the present at the same place.
 You can also open **Backstage**, choose **Past Vibes** and tap **Play**
@@ -100,6 +100,9 @@ Tap the center of a Moment to open it. Previous and next stay within that Vibe.
 
 At the end, choose **Replay** to watch again or **Share the reel** to send a
 link to the Vibe. A special link opens that Vibe only and has its own expiry.
+
+When a sign-in prompt opens, the reel pauses. Close the prompt to return
+to the same Moment.
 
 ## Plan a vibe ahead
 

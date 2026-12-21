@@ -33,10 +33,6 @@ audience rules. There is no 30-day archive cutoff.
 - **Larger gallery videos.** We plan to raise the size limit for prepared
   videos so longer recordings can keep more detail. We’re testing uploads
   that can resume after a connection drops.
-- **REWIND highlights.** After a Vibe ends, a creator will be able to choose a
-  published video and its audio for OpenAI to select a short excerpt. People who
-  can already view the recap will be able to play the excerpts. This is in
-  development and requires explicit creator choice.
 - **Reserve a spot for a guest.** Hold a place for someone who has not joined
   Main's World yet.
 
