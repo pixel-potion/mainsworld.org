@@ -1,15 +1,15 @@
 ---
 sidebar_position: 5
 title: Signing in
-description: Sign in to the same Main with World Money or a linked email address.
+description: Create an account with email or World Money and sign in to the same Main on another device.
 ---
 
 # Signing in
 
-You can explore the public map as a guest. [World Money](https://world.org/world-money)
-is the usual way to sign in. It gives you a Main, daily energy credits and the
-full set of Vibe tools. Main's World does not need your name or a separate
-password for that sign-in.
+You can explore the public map as a guest. To join, [start with email](#start-with-email)
+or use [World Money](https://world.org/world-money). You only need
+[Orb verification](/how-it-works/getting-started) to withdraw
+$MAIN from the Vault.
 
 ## On your phone
 
@@ -27,7 +27,7 @@ see [Getting started](/how-it-works/getting-started).
 
 ## Sign in with a linked email
 
-On the map, choose **Sign in with email** and enter the six-digit code sent to
+On the map, choose **LOG IN**, then **Sign in with email**. Enter the six-digit code sent to
 your linked address. Open **Backstage** to see your profile, private Moments,
 connections and balances. You can use either sign-in method whenever you return.
 You only need to link your address once.
@@ -41,8 +41,12 @@ on a guest photo from email requires a separate choice in World Money.
 
 ## Start with email
 
-Choose **Sign in with email** on the map and enter the six-digit code we send
-you. Your first credit is free. Spend it on a Moment, a comment or a reaction.
+On the map, choose **LOG IN**, then **Sign in with email**. You can also
+choose **Sign in with email** from **Sign-in help**. Enter your email
+address, choose **Send code**, then confirm the six-digit code in your inbox.
+Use the same address to sign in again.
+
+Your first credit is free. Spend it on a Moment, a comment or a reaction.
 Eligible reactions to your posts can earn you $MAIN to use for more actions.
 
 Email alone has no daily refill. When you run out, choose **Connect World Money**
