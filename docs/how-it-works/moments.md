@@ -98,6 +98,10 @@ full-height panel, the map centers in the space beside it.
 Swipe across the timeline, turn the dial or use the arrows to browse
 without moving or zooming the map. Each pin points to its time on the ruler.
 
+Tap a single dot on the folded ruler or a photo on the open timeline.
+The Moment opens and the map zooms to its pin. Use the arrow at the
+top of the Moment to return to the same group and map view.
+
 Tap a numbered group on the folded or open ruler. The map zooms to
 fit those Moments, and the Timewheel shows only that group. When the
 Moments are on opposite sides of the globe, the map flattens so you
@@ -114,8 +118,7 @@ Use **Previous range** on the ruler or **Previous area** on the map
 to go back one level. At the first group, **Full history** or
 **All places** brings back the original view.
 
-Tap the selected photo or its title to open a Moment. Use the arrow
-at the top of the Moment to return to the timeline.
+You can also open the selected Moment by tapping its title.
 
 The bars below the ruler show when [Vibes](/how-it-works/vibes) took place.
 Tap a dated group to see the Vibes in that range, then tap a bar to open
