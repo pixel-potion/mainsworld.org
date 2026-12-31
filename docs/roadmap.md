@@ -18,6 +18,20 @@ request to check whether it went through. This works inside Vibes too.
 You can add a video from your gallery to a Moment or a Vibe, including
 recordings longer than two minutes.
 
+## Timewheel (planned)
+
+What else happened that night? We plan to add two ways to explore the
+[Timewheel](/how-it-works/moments) from a Moment you choose.
+
+- **This night** would show Moments from 6 p.m. to 6 a.m. your time, so you
+  could follow a concert past midnight. For a daytime Moment, **This day**
+  would cover 6 a.m. to 6 p.m.
+- **Same place** would show other Moments at that exact pin, so you could
+  revisit the stage on a different night.
+
+Both views would use only Moments you can already see in the selected
+range. The **Back** arrow would return you to where you started.
+
 ## Vibes
 
 **Live** · You can start a Vibe now or plan a LAND or DEEP Vibe with a start, an optional end, a
