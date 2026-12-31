@@ -107,7 +107,7 @@ fit those Moments, and the Timewheel shows only that group. When the
 Moments are on opposite sides of the globe, the map flattens so you
 can see them together.
 
-See the [roadmap](/roadmap#timewheel-planned) for planned changes to the Timewheel.
+See the [roadmap](/roadmap) for planned changes to the Timewheel.
 
 ### Explore a place
 

@@ -21,7 +21,7 @@ recordings longer than two minutes.
 ## Timewheel (planned)
 
 What else happened that night? We plan to add two ways to explore the
-[Timewheel](/how-it-works/moments#time-travel) from a Moment you choose.
+[Timewheel](/how-it-works/moments) from a Moment you choose.
 
 - **This night** would show Moments from 6 p.m. to 6 a.m. your time, so you
   could follow a concert past midnight. For a daytime Moment, **This day**
