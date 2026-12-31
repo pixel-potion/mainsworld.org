@@ -42,6 +42,21 @@ We plan to let creators choose whether to offer their work for use in
 someone else's edit. Posting a public SKY Moment alone won't grant
 that permission.
 
+## World Fund (planned)
+
+Could a Moment benefit everyone equally, even people who never post? We plan
+to explore that idea with x402, a way for artificial intelligence agents to
+pay for online access. Creators would need to give separate permission for
+an agent to pay to read a public SKY Moment’s label and timestamp.
+
+In the simulation, creators would keep 70% of each completed purchase.
+Main’s World would cover direct costs from its 30%. Half of any remainder
+would go to the World Fund, a shared reserve. Main’s World would keep the
+other half.
+
+The pilot would use test payments only. No real money or $MAIN would
+change hands, and there’s no promise of a payout.
+
 ## Notifications
 
 **Planned** · In Backstage, you’ll be able to choose which updates reach you
